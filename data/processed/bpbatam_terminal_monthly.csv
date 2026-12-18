@@ -1,0 +1,274 @@
+month,table,terminal_key,terminal_name,calls,source,n_sources,spread
+2024-09,cargo_calls,batu_ampar_umum,Terminal Umum Batu Ampar,631.0,direct,1,0.0
+2024-12,cargo_calls,batu_ampar_umum,Terminal Umum Batu Ampar,635.0,direct,1,0.0
+2025-01,cargo_calls,batu_ampar_umum,Terminal Umum Batu Ampar,185997.0,derived,1,0.0
+2025-02,cargo_calls,batu_ampar_umum,Terminal Umum Batu Ampar,251114.0,direct,1,0.0
+2025-08,cargo_calls,batu_ampar_umum,Terminal Umum Batu Ampar,731.0,direct,1,0.0
+2025-09,cargo_calls,batu_ampar_umum,Terminal Umum Batu Ampar,709.0,direct,1,0.0
+2025-10,cargo_calls,batu_ampar_umum,Terminal Umum Batu Ampar,723.0,derived,1,0.0
+2025-11,cargo_calls,batu_ampar_umum,Terminal Umum Batu Ampar,699.0,direct,1,0.0
+2025-12,cargo_calls,batu_ampar_umum,Terminal Umum Batu Ampar,704.0,direct,1,0.0
+2026-01,cargo_calls,batu_ampar_umum,Terminal Umum Batu Ampar,214280.0,direct,1,0.0
+2026-02,cargo_calls,batu_ampar_umum,Terminal Umum Batu Ampar,164447.0,direct,1,0.0
+2024-09,cargo_calls,bintang_99,Terminal Umum Bintang Sembilan-Sembilan,240.0,direct,1,0.0
+2024-12,cargo_calls,bintang_99,Terminal Umum Bintang Sembilan-Sembilan,201.0,direct,1,0.0
+2025-08,cargo_calls,bintang_99,Terminal Umum Bintang Sembilan-Sembilan,227.0,direct,1,0.0
+2025-09,cargo_calls,bintang_99,Terminal Umum Bintang Sembilan-Sembilan,236.0,direct,1,0.0
+2025-10,cargo_calls,bintang_99,Terminal Umum Bintang Sembilan-Sembilan,227.0,derived,1,0.0
+2025-11,cargo_calls,bintang_99,Terminal Umum Bintang Sembilan-Sembilan,260.0,direct,1,0.0
+2025-12,cargo_calls,bintang_99,Terminal Umum Bintang Sembilan-Sembilan,253.0,direct,1,0.0
+2024-09,cargo_calls,citra_nusa_kabil,Terminal Umum Sarana Citra Nusa Kabil,43.0,direct,1,0.0
+2024-12,cargo_calls,citra_nusa_kabil,Terminal Umum Sarana Citra Nusa Kabil,42.0,direct,1,0.0
+2025-08,cargo_calls,citra_nusa_kabil,Terminal Umum Sarana Citra Nusa Kabil,50.0,direct,1,0.0
+2025-09,cargo_calls,citra_nusa_kabil,Terminal Umum Sarana Citra Nusa Kabil,62.0,direct,1,0.0
+2025-10,cargo_calls,citra_nusa_kabil,Terminal Umum Sarana Citra Nusa Kabil,71.0,derived,1,0.0
+2025-11,cargo_calls,citra_nusa_kabil,Terminal Umum Sarana Citra Nusa Kabil,50.0,direct,1,0.0
+2025-12,cargo_calls,citra_nusa_kabil,Terminal Umum Sarana Citra Nusa Kabil,71.0,direct,1,0.0
+2024-09,cargo_calls,curah_cair_kabil,Terminal Umum Curah Cair Kabil,121.0,direct,1,0.0
+2024-12,cargo_calls,curah_cair_kabil,Terminal Umum Curah Cair Kabil,150.0,direct,1,0.0
+2025-08,cargo_calls,curah_cair_kabil,Terminal Umum Curah Cair Kabil,119.0,direct,1,0.0
+2025-09,cargo_calls,curah_cair_kabil,Terminal Umum Curah Cair Kabil,119.0,direct,1,0.0
+2025-10,cargo_calls,curah_cair_kabil,Terminal Umum Curah Cair Kabil,143.0,derived,1,0.0
+2025-11,cargo_calls,curah_cair_kabil,Terminal Umum Curah Cair Kabil,129.0,direct,1,0.0
+2025-12,cargo_calls,curah_cair_kabil,Terminal Umum Curah Cair Kabil,135.0,direct,1,0.0
+2024-09,cargo_calls,kim_batu_ampar,Tersus di Kawasan Industri Martitim Batu Ampar,68.0,direct,1,0.0
+2024-12,cargo_calls,kim_batu_ampar,Tersus di Kawasan Industri Martitim Batu Ampar,54.0,direct,1,0.0
+2025-08,cargo_calls,kim_batu_ampar,Tersus di Kawasan Industri Martitim Batu Ampar,52.0,direct,1,0.0
+2025-09,cargo_calls,kim_batu_ampar,Tersus di Kawasan Industri Martitim Batu Ampar,47.0,direct,1,0.0
+2025-10,cargo_calls,kim_batu_ampar,Tersus di Kawasan Industri Martitim Batu Ampar,54.0,derived,1,0.0
+2025-11,cargo_calls,kim_batu_ampar,Tersus di Kawasan Industri Martitim Batu Ampar,46.0,direct,1,0.0
+2025-12,cargo_calls,kim_batu_ampar,Tersus di Kawasan Industri Martitim Batu Ampar,68.0,direct,1,0.0
+2024-09,cargo_calls,kim_kabil,Tersus di Kawasan Industri Maritim Kabil,284.0,direct,1,0.0
+2024-12,cargo_calls,kim_kabil,Tersus di Kawasan Industri Maritim Kabil,274.0,direct,1,0.0
+2025-08,cargo_calls,kim_kabil,Tersus di Kawasan Industri Maritim Kabil,285.0,direct,1,0.0
+2025-09,cargo_calls,kim_kabil,Tersus di Kawasan Industri Maritim Kabil,255.0,direct,1,0.0
+2025-10,cargo_calls,kim_kabil,Tersus di Kawasan Industri Maritim Kabil,277.0,derived,1,0.0
+2025-11,cargo_calls,kim_kabil,Tersus di Kawasan Industri Maritim Kabil,283.0,direct,1,0.0
+2025-12,cargo_calls,kim_kabil,Tersus di Kawasan Industri Maritim Kabil,299.0,direct,1,0.0
+2024-09,cargo_calls,kim_nongsa_batam_center,Tersus di Kawasan Industri Maritim Nongsa - Batam Center 10 166,20.0,direct,1,0.0
+2025-08,cargo_calls,kim_nongsa_batam_center,Tersus di Kawasan Industri Maritim Nongsa - Batam Center 10 166,8.0,direct,1,0.0
+2025-09,cargo_calls,kim_nongsa_batam_center,Tersus di Kawasan Industri Maritim Nongsa - Batam Center 10 166,4.0,direct,1,0.0
+2024-09,cargo_calls,kim_sekupang_1_6,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,150.0,direct,1,0.0
+2024-12,cargo_calls,kim_sekupang_1_6,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,213.0,direct,1,0.0
+2025-01,cargo_calls,kim_sekupang_1_6,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,23165.0,derived,1,0.0
+2025-02,cargo_calls,kim_sekupang_1_6,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,18387.0,direct,1,0.0
+2025-08,cargo_calls,kim_sekupang_1_6,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,239.0,direct,1,0.0
+2025-09,cargo_calls,kim_sekupang_1_6,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,199.0,direct,1,0.0
+2025-10,cargo_calls,kim_sekupang_1_6,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,228.0,derived,1,0.0
+2025-11,cargo_calls,kim_sekupang_1_6,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,217.0,direct,1,0.0
+2025-12,cargo_calls,kim_sekupang_1_6,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,232.0,direct,1,0.0
+2026-01,cargo_calls,kim_sekupang_1_6,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,31439.0,direct,1,0.0
+2026-02,cargo_calls,kim_sekupang_1_6,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,12898.0,direct,1,0.0
+2024-09,cargo_calls,kim_sekupang_2,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,138.0,direct,1,0.0
+2024-12,cargo_calls,kim_sekupang_2,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,147.0,direct,1,0.0
+2025-08,cargo_calls,kim_sekupang_2,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,111.0,direct,1,0.0
+2025-09,cargo_calls,kim_sekupang_2,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,133.0,direct,1,0.0
+2025-10,cargo_calls,kim_sekupang_2,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,127.0,derived,1,0.0
+2025-11,cargo_calls,kim_sekupang_2,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,116.0,direct,1,0.0
+2025-12,cargo_calls,kim_sekupang_2,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,130.0,direct,1,0.0
+2024-09,cargo_calls,kim_sekupang_3_5,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",293.0,direct,1,0.0
+2024-12,cargo_calls,kim_sekupang_3_5,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",280.0,direct,1,0.0
+2025-08,cargo_calls,kim_sekupang_3_5,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",336.0,direct,1,0.0
+2025-09,cargo_calls,kim_sekupang_3_5,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",310.0,direct,1,0.0
+2025-10,cargo_calls,kim_sekupang_3_5,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",351.0,derived,1,0.0
+2025-11,cargo_calls,kim_sekupang_3_5,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",290.0,direct,1,0.0
+2025-12,cargo_calls,kim_sekupang_3_5,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",333.0,direct,1,0.0
+2024-09,cargo_calls,magcobar,Terminal Umum Magcobar,26.0,direct,1,0.0
+2024-12,cargo_calls,magcobar,Terminal Umum Magcobar,21.0,direct,1,0.0
+2025-01,cargo_calls,magcobar,Terminal Umum Magcobar,988.0,derived,1,0.0
+2025-02,cargo_calls,magcobar,Terminal Umum Magcobar,15366.0,direct,1,0.0
+2025-08,cargo_calls,magcobar,Terminal Umum Magcobar,21.0,direct,1,0.0
+2025-09,cargo_calls,magcobar,Terminal Umum Magcobar,24.0,direct,1,0.0
+2025-10,cargo_calls,magcobar,Terminal Umum Magcobar,22.0,derived,1,0.0
+2025-11,cargo_calls,magcobar,Terminal Umum Magcobar,21.0,direct,1,0.0
+2025-12,cargo_calls,magcobar,Terminal Umum Magcobar,25.0,direct,1,0.0
+2026-01,cargo_calls,magcobar,Terminal Umum Magcobar,10685.0,direct,1,0.0
+2026-02,cargo_calls,magcobar,Terminal Umum Magcobar,11231.0,direct,1,0.0
+2024-09,cargo_calls,perairan,Wilayah Kerja Perairan,154.0,direct,1,0.0
+2024-12,cargo_calls,perairan,Wilayah Kerja Perairan,165.0,direct,1,0.0
+2025-08,cargo_calls,perairan,Wilayah Kerja Perairan,219.0,direct,1,0.0
+2025-09,cargo_calls,perairan,Wilayah Kerja Perairan,220.0,direct,1,0.0
+2025-10,cargo_calls,perairan,Wilayah Kerja Perairan,249.0,derived,1,0.0
+2025-11,cargo_calls,perairan,Wilayah Kerja Perairan,247.0,direct,1,0.0
+2025-12,cargo_calls,perairan,Wilayah Kerja Perairan,266.0,direct,1,0.0
+2024-09,cargo_calls,rempang_galang,Wilayah Kerja Rempang Galang,13.0,direct,1,0.0
+2024-12,cargo_calls,rempang_galang,Wilayah Kerja Rempang Galang,9.0,direct,1,0.0
+2025-08,cargo_calls,rempang_galang,Wilayah Kerja Rempang Galang,16.0,direct,1,0.0
+2025-09,cargo_calls,rempang_galang,Wilayah Kerja Rempang Galang,22.0,direct,1,0.0
+2025-10,cargo_calls,rempang_galang,Wilayah Kerja Rempang Galang,32.0,derived,1,0.0
+2025-11,cargo_calls,rempang_galang,Wilayah Kerja Rempang Galang,12.0,direct,1,0.0
+2025-12,cargo_calls,rempang_galang,Wilayah Kerja Rempang Galang,10.0,direct,1,0.0
+2024-09,cargo_calls,roro_sekupang,Terminal Umum Roro Sekupang 35 35,134.0,direct,1,0.0
+2024-12,cargo_calls,roro_sekupang,Terminal Umum Roro Sekupang 35 35,145.0,direct,1,0.0
+2025-08,cargo_calls,roro_sekupang,Terminal Umum Roro Sekupang 35 35,158.0,direct,1,0.0
+2025-09,cargo_calls,roro_sekupang,Terminal Umum Roro Sekupang 35 35,79.0,direct,1,0.0
+2025-10,cargo_calls,roro_sekupang,Terminal Umum Roro Sekupang 35 35,229.0,derived,1,0.0
+2025-11,cargo_calls,roro_sekupang,Terminal Umum Roro Sekupang 35 35,168.0,direct,1,0.0
+2025-12,cargo_calls,roro_sekupang,Terminal Umum Roro Sekupang 35 35,147.0,direct,1,0.0
+2026-01,cargo_calls,roro_sekupang,Terminal Umum Roro Sekupang 35 35,432.0,direct,1,0.0
+2026-02,cargo_calls,roro_sekupang,Terminal Umum Roro Sekupang 35 35,0.0,derived,1,0.0
+2024-09,cargo_calls,sekupang_umum,Terminal Umum Sekupang,154.0,direct,1,0.0
+2024-12,cargo_calls,sekupang_umum,Terminal Umum Sekupang,138.0,direct,1,0.0
+2025-01,cargo_calls,sekupang_umum,Terminal Umum Sekupang,6549.0,derived,1,0.0
+2025-02,cargo_calls,sekupang_umum,Terminal Umum Sekupang,7641.0,direct,1,0.0
+2025-08,cargo_calls,sekupang_umum,Terminal Umum Sekupang,149.0,direct,1,0.0
+2025-09,cargo_calls,sekupang_umum,Terminal Umum Sekupang,149.0,direct,1,0.0
+2025-10,cargo_calls,sekupang_umum,Terminal Umum Sekupang,140.0,derived,1,0.0
+2025-11,cargo_calls,sekupang_umum,Terminal Umum Sekupang,136.0,direct,1,0.0
+2025-12,cargo_calls,sekupang_umum,Terminal Umum Sekupang,138.0,direct,1,0.0
+2026-01,cargo_calls,sekupang_umum,Terminal Umum Sekupang,8630.0,direct,1,0.0
+2026-02,cargo_calls,sekupang_umum,Terminal Umum Sekupang,10325.0,direct,1,0.0
+2024-09,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,1959.0,direct,1,0.0
+2024-12,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,2165.0,direct,1,0.0
+2025-03,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,2158.0,direct,1,0.0
+2025-04,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,251788.0,direct,1,0.0
+2025-05,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,250054.0,derived,1,0.0
+2025-06,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,311952.0,direct,1,0.0
+2025-08,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,2214.0,direct,1,0.0
+2025-09,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,2143.0,direct,1,0.0
+2025-10,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,2221.0,derived,1,0.0
+2025-11,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,2214.0,direct,1,0.0
+2025-12,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,2402.0,direct,1,0.0
+2026-02,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,2163.0,direct,1,0.0
+2026-03,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,133485.0,direct,2,262332.0
+2026-04,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,218836.0,direct,1,0.0
+2026-05,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,277173.0,direct,1,0.0
+2026-06,passenger_calls,batam_centre_intl,Terminal Umum Penumpang Internasional Batam Centre,298323.0,direct,1,0.0
+2025-03,passenger_calls,gold_coast,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,33.0,direct,1,0.0
+2025-04,passenger_calls,gold_coast,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,2321.0,direct,1,0.0
+2025-05,passenger_calls,gold_coast,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,6028.0,derived,1,0.0
+2025-06,passenger_calls,gold_coast,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,7920.0,direct,1,0.0
+2025-08,passenger_calls,gold_coast,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,122.0,direct,1,0.0
+2025-09,passenger_calls,gold_coast,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,98.0,direct,1,0.0
+2025-10,passenger_calls,gold_coast,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,96.0,derived,1,0.0
+2025-11,passenger_calls,gold_coast,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,101.0,direct,1,0.0
+2025-12,passenger_calls,gold_coast,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,218.0,direct,1,0.0
+2026-02,passenger_calls,gold_coast,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,249.0,direct,1,0.0
+2026-03,passenger_calls,gold_coast,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,5993.5,direct,2,11535.0
+2026-04,passenger_calls,gold_coast,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,8569.0,direct,1,0.0
+2026-05,passenger_calls,gold_coast,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,16998.0,direct,1,0.0
+2026-06,passenger_calls,gold_coast,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,20236.0,direct,1,0.0
+2024-09,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,868.0,direct,1,0.0
+2024-12,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,905.0,direct,1,0.0
+2025-03,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,1028.0,direct,1,0.0
+2025-04,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,158579.0,direct,1,0.0
+2025-05,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,160943.0,derived,1,0.0
+2025-06,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,196032.0,direct,1,0.0
+2025-08,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,1048.0,direct,1,0.0
+2025-09,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,1013.0,direct,1,0.0
+2025-10,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,1054.0,derived,1,0.0
+2025-11,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,1006.0,direct,1,0.0
+2025-12,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,1091.0,direct,1,0.0
+2026-02,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,963.0,direct,1,0.0
+2026-03,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,86357.5,direct,2,170705.0
+2026-04,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,141998.0,direct,1,0.0
+2026-05,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,175387.0,direct,1,0.0
+2026-06,passenger_calls,harbour_bay,Terminal Khusus Penumpang Internasional Harbour Bay,184659.0,direct,1,0.0
+2024-09,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),103.0,direct,1,0.0
+2024-12,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),259.0,direct,1,0.0
+2025-03,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),282.0,direct,1,0.0
+2025-04,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),8698.0,direct,1,0.0
+2025-05,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),10875.0,derived,1,0.0
+2025-06,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),15778.0,direct,1,0.0
+2025-08,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),466.0,direct,1,0.0
+2025-09,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),513.0,direct,1,0.0
+2025-11,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),246.0,direct,1,0.0
+2025-12,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),245.0,direct,1,0.0
+2026-02,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),231.0,direct,1,0.0
+2026-03,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),5631.5,direct,2,10717.0
+2026-04,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),9243.0,direct,1,0.0
+2026-05,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),13840.0,direct,1,0.0
+2026-06,passenger_calls,nongsa_ferry,Terminal Khusus Penumpang Internasional Nongsa (Ferry),14594.0,direct,1,0.0
+2024-09,passenger_calls,nongsa_yacht,Terminal Khusus Penumpang Internasional Nongsa (Yacht),178.0,direct,1,0.0
+2024-12,passenger_calls,nongsa_yacht,Terminal Khusus Penumpang Internasional Nongsa (Yacht),299.0,direct,1,0.0
+2025-03,passenger_calls,nongsa_yacht,Terminal Khusus Penumpang Internasional Nongsa (Yacht),315.0,direct,1,0.0
+2025-08,passenger_calls,nongsa_yacht,Terminal Khusus Penumpang Internasional Nongsa (Yacht),74.0,direct,1,0.0
+2025-09,passenger_calls,nongsa_yacht,Terminal Khusus Penumpang Internasional Nongsa (Yacht),139.0,direct,1,0.0
+2025-10,passenger_calls,nongsa_yacht,Terminal Khusus Penumpang Internasional Nongsa (Yacht),118.0,derived,1,0.0
+2025-11,passenger_calls,nongsa_yacht,Terminal Khusus Penumpang Internasional Nongsa (Yacht),81.0,direct,1,0.0
+2025-12,passenger_calls,nongsa_yacht,Terminal Khusus Penumpang Internasional Nongsa (Yacht),64.0,direct,1,0.0
+2026-01,passenger_calls,nongsa_yacht,Terminal Khusus Penumpang Internasional Nongsa (Yacht),48.0,derived,1,0.0
+2026-02,passenger_calls,nongsa_yacht,Terminal Khusus Penumpang Internasional Nongsa (Yacht),69.0,direct,1,0.0
+2026-03,passenger_calls,nongsa_yacht,Terminal Khusus Penumpang Internasional Nongsa (Yacht),64.0,direct,1,0.0
+2024-09,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),4.0,direct,1,0.0
+2024-12,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),10.0,direct,1,0.0
+2025-03,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),13.0,direct,1,0.0
+2025-04,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),43712.0,direct,1,0.0
+2025-05,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),22749.0,derived,1,0.0
+2025-06,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),34656.0,direct,1,0.0
+2025-08,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),9.0,direct,1,0.0
+2025-09,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),3.0,direct,1,0.0
+2025-10,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),8.0,derived,1,0.0
+2025-11,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),9.0,direct,1,0.0
+2025-12,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),13.0,direct,1,0.0
+2026-02,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),8.0,direct,1,0.0
+2026-03,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),27869.0,direct,2,55712.0
+2026-04,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),41278.0,direct,1,0.0
+2026-05,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),29683.0,direct,1,0.0
+2026-06,passenger_calls,pelni,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),34126.0,direct,1,0.0
+2024-09,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,789.0,direct,1,0.0
+2024-12,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,832.0,direct,1,0.0
+2025-03,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,912.0,direct,1,0.0
+2025-04,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,139777.0,direct,1,0.0
+2025-05,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,79673.0,derived,1,0.0
+2025-06,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,108659.0,direct,1,0.0
+2025-08,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,810.0,direct,1,0.0
+2025-09,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,748.0,direct,1,0.0
+2025-10,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,769.0,derived,1,0.0
+2025-11,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,715.0,direct,1,0.0
+2025-12,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,752.0,direct,1,0.0
+2026-02,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,731.0,direct,1,0.0
+2026-03,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,87067.5,direct,2,172309.0
+2026-04,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,93317.0,direct,1,0.0
+2026-05,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,84778.0,direct,1,0.0
+2026-06,passenger_calls,sekupang_dom,Terminal Umum Penumpang Domestik Sekupang,112578.0,direct,1,0.0
+2024-09,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,400.0,direct,1,0.0
+2024-12,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,429.0,direct,1,0.0
+2025-03,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,424.0,direct,1,0.0
+2025-04,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,30502.0,direct,1,0.0
+2025-05,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,31078.0,derived,1,0.0
+2025-06,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,41814.0,direct,1,0.0
+2025-08,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,600.0,direct,1,0.0
+2025-09,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,570.0,direct,1,0.0
+2025-10,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,548.0,derived,1,0.0
+2025-11,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,426.0,direct,1,0.0
+2025-12,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,440.0,direct,1,0.0
+2026-02,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,393.0,direct,1,0.0
+2026-03,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,18435.5,direct,2,36003.0
+2026-04,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,27896.0,direct,1,0.0
+2026-05,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,32472.0,direct,1,0.0
+2026-06,passenger_calls,sekupang_intl,Terminal Umum Penumpang Internasional Sekupang,38355.0,direct,1,0.0
+2024-09,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,1301.0,direct,1,0.0
+2024-12,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,1379.0,direct,1,0.0
+2025-03,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,1279.0,direct,1,0.0
+2025-04,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,210525.0,direct,1,0.0
+2025-05,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,168087.0,derived,1,0.0
+2025-06,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,187470.0,direct,1,0.0
+2025-08,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,1370.0,direct,1,0.0
+2025-09,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,1319.0,direct,1,0.0
+2025-10,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,1362.0,derived,1,0.0
+2025-11,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,1348.0,direct,1,0.0
+2025-12,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,1404.0,direct,1,0.0
+2026-02,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,1249.0,direct,1,0.0
+2026-03,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,117399.0,direct,2,231692.0
+2026-04,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,179334.0,direct,1,0.0
+2026-05,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,193205.0,direct,1,0.0
+2026-06,passenger_calls,telaga_punggur,Terminal Umum Penumpang Domestik Telaga Punggur,204855.0,direct,1,0.0
+2024-09,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,78.0,direct,1,0.0
+2024-12,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,81.0,direct,1,0.0
+2025-03,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,75.0,direct,1,0.0
+2025-04,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,776.0,direct,1,0.0
+2025-05,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,657.0,derived,1,0.0
+2025-06,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,1191.0,direct,1,0.0
+2025-08,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,74.0,direct,1,0.0
+2025-09,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,68.0,direct,1,0.0
+2025-10,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,76.0,derived,1,0.0
+2025-11,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,74.0,direct,1,0.0
+2025-12,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,86.0,direct,1,0.0
+2026-02,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,70.0,direct,1,0.0
+2026-03,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,322.5,direct,2,507.0
+2026-04,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,667.0,direct,1,0.0
+2026-05,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,829.0,direct,1,0.0
+2026-06,passenger_calls,teluk_senimba,Terminal Khusus Penumpang Internasional Teluk Senimba,942.0,direct,1,0.0
+2026-05,passenger_calls,tritunas_ferry,Terminal Khusus Penumpang Internasional PT. Tritunas Sinar Benua (Ferry),2251.0,direct,1,0.0
+2026-06,passenger_calls,tritunas_ferry,Terminal Khusus Penumpang Internasional PT. Tritunas Sinar Benua (Ferry),2247.0,direct,1,0.0

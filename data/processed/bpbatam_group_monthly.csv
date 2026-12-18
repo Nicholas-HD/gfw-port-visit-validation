@@ -1,0 +1,201 @@
+month,group,table,calls,source,n_sources,spread
+2024-09,Batam Centre,passenger_calls,1959.0,direct,1,0.0
+2024-12,Batam Centre,passenger_calls,2165.0,direct,1,0.0
+2025-01,Batam Centre,passenger_calls,2203.0,direct,1,0.0
+2025-02,Batam Centre,passenger_calls,2006.0,direct,1,0.0
+2025-03,Batam Centre,passenger_calls,2158.0,direct,1,0.0
+2025-04,Batam Centre,passenger_calls,2127.0,direct,1,0.0
+2025-05,Batam Centre,passenger_calls,2163.0,direct,1,0.0
+2025-06,Batam Centre,passenger_calls,2189.0,direct,1,0.0
+2025-07,Batam Centre,passenger_calls,2204.0,derived,1,0.0
+2025-08,Batam Centre,passenger_calls,2214.0,direct,1,0.0
+2025-09,Batam Centre,passenger_calls,2143.0,direct,1,0.0
+2025-10,Batam Centre,passenger_calls,2221.0,derived,1,0.0
+2025-11,Batam Centre,passenger_calls,2214.0,direct,1,0.0
+2025-12,Batam Centre,passenger_calls,2402.0,direct,2,0.0
+2026-01,Batam Centre,passenger_calls,2387.0,direct,2,0.0
+2026-02,Batam Centre,passenger_calls,2163.0,direct,2,0.0
+2026-03,Batam Centre,passenger_calls,2319.0,direct,2,0.0
+2026-04,Batam Centre,passenger_calls,1988.0,direct,2,0.0
+2026-05,Batam Centre,passenger_calls,2207.0,direct,2,0.0
+2026-06,Batam Centre,passenger_calls,2157.0,direct,1,0.0
+2024-09,Batam Centre terminal,passenger_calls,1959.0,direct,1,0.0
+2024-12,Batam Centre terminal,passenger_calls,2165.0,direct,1,0.0
+2025-01,Batam Centre terminal,passenger_calls,2203.0,direct,1,0.0
+2025-02,Batam Centre terminal,passenger_calls,2006.0,direct,1,0.0
+2025-03,Batam Centre terminal,passenger_calls,2158.0,direct,1,0.0
+2025-04,Batam Centre terminal,passenger_calls,2127.0,direct,1,0.0
+2025-05,Batam Centre terminal,passenger_calls,2163.0,direct,1,0.0
+2025-06,Batam Centre terminal,passenger_calls,2189.0,direct,1,0.0
+2025-07,Batam Centre terminal,passenger_calls,2204.0,derived,1,0.0
+2025-08,Batam Centre terminal,passenger_calls,2214.0,direct,1,0.0
+2025-09,Batam Centre terminal,passenger_calls,2143.0,direct,1,0.0
+2025-10,Batam Centre terminal,passenger_calls,2221.0,derived,1,0.0
+2025-11,Batam Centre terminal,passenger_calls,2214.0,direct,1,0.0
+2025-12,Batam Centre terminal,passenger_calls,2402.0,direct,2,0.0
+2026-01,Batam Centre terminal,passenger_calls,2387.0,direct,2,0.0
+2026-02,Batam Centre terminal,passenger_calls,2163.0,direct,2,0.0
+2026-03,Batam Centre terminal,passenger_calls,2319.0,direct,2,0.0
+2026-04,Batam Centre terminal,passenger_calls,1988.0,direct,2,0.0
+2026-05,Batam Centre terminal,passenger_calls,2207.0,direct,2,0.0
+2026-06,Batam Centre terminal,passenger_calls,2157.0,direct,1,0.0
+2024-09,Batam cargo terminals (all),cargo_calls,2469.0,direct,1,0.0
+2024-12,Batam cargo terminals (all),cargo_calls,2474.0,direct,1,0.0
+2025-01,Batam cargo terminals (all),cargo_calls,2285.0,direct,1,0.0
+2025-02,Batam cargo terminals (all),cargo_calls,2405.0,direct,1,0.0
+2025-03,Batam cargo terminals (all),cargo_calls,2516.0,direct,1,0.0
+2025-04,Batam cargo terminals (all),cargo_calls,2308.0,direct,1,0.0
+2025-05,Batam cargo terminals (all),cargo_calls,2583.0,direct,1,0.0
+2025-06,Batam cargo terminals (all),cargo_calls,2364.0,direct,1,0.0
+2025-07,Batam cargo terminals (all),cargo_calls,2759.0,derived,1,0.0
+2025-08,Batam cargo terminals (all),cargo_calls,2721.0,direct,1,0.0
+2025-09,Batam cargo terminals (all),cargo_calls,2568.0,direct,1,0.0
+2025-10,Batam cargo terminals (all),cargo_calls,2873.0,derived,1,0.0
+2025-11,Batam cargo terminals (all),cargo_calls,2674.0,direct,1,0.0
+2025-12,Batam cargo terminals (all),cargo_calls,2811.0,direct,2,0.0
+2026-01,Batam cargo terminals (all),cargo_calls,2602.0,direct,2,0.0
+2026-02,Batam cargo terminals (all),cargo_calls,2378.0,direct,2,0.0
+2026-03,Batam cargo terminals (all),cargo_calls,2555.0,direct,2,0.0
+2026-04,Batam cargo terminals (all),cargo_calls,2648.0,direct,2,0.0
+2026-05,Batam cargo terminals (all),cargo_calls,2600.0,direct,2,1.0
+2026-06,Batam cargo terminals (all),cargo_calls,2758.0,direct,1,0.0
+2024-09,Batam passenger terminals (all),passenger_calls,5680.0,direct,1,0.0
+2024-12,Batam passenger terminals (all),passenger_calls,6359.0,direct,1,0.0
+2025-01,Batam passenger terminals (all),passenger_calls,6405.0,direct,1,0.0
+2025-02,Batam passenger terminals (all),passenger_calls,6224.0,direct,1,0.0
+2025-03,Batam passenger terminals (all),passenger_calls,6519.0,direct,1,0.0
+2025-04,Batam passenger terminals (all),passenger_calls,6851.0,direct,1,0.0
+2025-05,Batam passenger terminals (all),passenger_calls,6654.0,direct,1,0.0
+2025-06,Batam passenger terminals (all),passenger_calls,6509.0,direct,1,0.0
+2025-07,Batam passenger terminals (all),passenger_calls,8175.0,derived,1,0.0
+2025-08,Batam passenger terminals (all),passenger_calls,6787.0,direct,1,0.0
+2025-09,Batam passenger terminals (all),passenger_calls,6614.0,direct,1,0.0
+2025-10,Batam passenger terminals (all),passenger_calls,4850.0,derived,1,0.0
+2025-11,Batam passenger terminals (all),passenger_calls,6220.0,direct,1,0.0
+2025-12,Batam passenger terminals (all),passenger_calls,6715.0,direct,2,0.0
+2026-01,Batam passenger terminals (all),passenger_calls,6640.0,direct,2,0.0
+2026-02,Batam passenger terminals (all),passenger_calls,6126.0,direct,2,0.0
+2026-03,Batam passenger terminals (all),passenger_calls,6869.0,direct,2,0.0
+2026-04,Batam passenger terminals (all),passenger_calls,5943.0,direct,2,0.0
+2026-05,Batam passenger terminals (all),passenger_calls,6444.0,direct,2,37.0
+2026-06,Batam passenger terminals (all),passenger_calls,6347.0,direct,1,0.0
+2024-09,Batu Ampar,cargo_calls,699.0,direct,1,0.0
+2024-12,Batu Ampar,cargo_calls,689.0,direct,1,0.0
+2025-01,Batu Ampar,cargo_calls,665.0,direct,1,0.0
+2025-02,Batu Ampar,cargo_calls,702.0,direct,1,0.0
+2025-03,Batu Ampar,cargo_calls,725.0,direct,1,0.0
+2025-04,Batu Ampar,cargo_calls,743.0,direct,1,0.0
+2025-05,Batu Ampar,cargo_calls,749.0,direct,1,0.0
+2025-06,Batu Ampar,cargo_calls,723.0,direct,1,0.0
+2025-07,Batu Ampar,cargo_calls,793.0,derived,1,0.0
+2025-08,Batu Ampar,cargo_calls,783.0,direct,1,0.0
+2025-09,Batu Ampar,cargo_calls,756.0,direct,1,0.0
+2025-10,Batu Ampar,cargo_calls,777.0,derived,1,0.0
+2025-11,Batu Ampar,cargo_calls,745.0,direct,1,0.0
+2025-12,Batu Ampar,cargo_calls,772.0,direct,2,0.0
+2026-01,Batu Ampar,cargo_calls,735.0,direct,2,0.0
+2026-02,Batu Ampar,cargo_calls,632.0,direct,2,0.0
+2026-03,Batu Ampar,cargo_calls,739.0,direct,2,0.0
+2026-04,Batu Ampar,cargo_calls,716.0,direct,2,0.0
+2026-05,Batu Ampar,cargo_calls,684.0,direct,2,0.0
+2026-06,Batu Ampar,cargo_calls,728.0,direct,1,0.0
+2024-09,Harbour Bay,passenger_calls,868.0,direct,1,0.0
+2024-12,Harbour Bay,passenger_calls,905.0,direct,1,0.0
+2025-01,Harbour Bay,passenger_calls,992.0,direct,1,0.0
+2025-02,Harbour Bay,passenger_calls,943.0,direct,1,0.0
+2025-03,Harbour Bay,passenger_calls,1028.0,direct,1,0.0
+2025-04,Harbour Bay,passenger_calls,1007.0,direct,1,0.0
+2025-05,Harbour Bay,passenger_calls,1034.0,direct,1,0.0
+2025-06,Harbour Bay,passenger_calls,1019.0,direct,1,0.0
+2025-07,Harbour Bay,passenger_calls,1031.0,derived,1,0.0
+2025-08,Harbour Bay,passenger_calls,1048.0,direct,1,0.0
+2025-09,Harbour Bay,passenger_calls,1013.0,direct,1,0.0
+2025-10,Harbour Bay,passenger_calls,1054.0,derived,1,0.0
+2025-11,Harbour Bay,passenger_calls,1006.0,direct,1,0.0
+2025-12,Harbour Bay,passenger_calls,1091.0,direct,2,0.0
+2026-01,Harbour Bay,passenger_calls,1044.0,direct,2,0.0
+2026-02,Harbour Bay,passenger_calls,963.0,direct,2,0.0
+2026-03,Harbour Bay,passenger_calls,1005.0,direct,2,0.0
+2026-04,Harbour Bay,passenger_calls,966.0,direct,2,0.0
+2026-05,Harbour Bay,passenger_calls,1010.0,direct,2,0.0
+2026-06,Harbour Bay,passenger_calls,990.0,direct,1,0.0
+2024-09,Kabil,cargo_calls,448.0,direct,1,0.0
+2024-12,Kabil,cargo_calls,466.0,direct,1,0.0
+2025-01,Kabil,cargo_calls,449.0,direct,1,0.0
+2025-02,Kabil,cargo_calls,406.0,direct,1,0.0
+2025-03,Kabil,cargo_calls,489.0,direct,1,0.0
+2025-04,Kabil,cargo_calls,386.0,direct,1,0.0
+2025-05,Kabil,cargo_calls,498.0,direct,1,0.0
+2025-06,Kabil,cargo_calls,408.0,direct,1,0.0
+2025-07,Kabil,cargo_calls,505.0,derived,1,0.0
+2025-08,Kabil,cargo_calls,454.0,direct,1,0.0
+2025-09,Kabil,cargo_calls,436.0,direct,1,0.0
+2025-10,Kabil,cargo_calls,491.0,derived,1,0.0
+2025-11,Kabil,cargo_calls,462.0,direct,1,0.0
+2025-12,Kabil,cargo_calls,505.0,direct,2,0.0
+2026-01,Kabil,cargo_calls,447.0,direct,2,0.0
+2026-02,Kabil,cargo_calls,417.0,direct,2,0.0
+2026-03,Kabil,cargo_calls,448.0,direct,2,0.0
+2026-04,Kabil,cargo_calls,439.0,direct,2,0.0
+2026-05,Kabil,cargo_calls,432.0,direct,2,0.0
+2026-06,Kabil,cargo_calls,419.0,direct,1,0.0
+2024-09,Sekupang cargo,cargo_calls,869.0,direct,1,0.0
+2024-12,Sekupang cargo,cargo_calls,923.0,direct,1,0.0
+2025-01,Sekupang cargo,cargo_calls,781.0,direct,1,0.0
+2025-02,Sekupang cargo,cargo_calls,906.0,direct,1,0.0
+2025-03,Sekupang cargo,cargo_calls,932.0,direct,1,0.0
+2025-04,Sekupang cargo,cargo_calls,824.0,direct,1,0.0
+2025-05,Sekupang cargo,cargo_calls,943.0,direct,1,0.0
+2025-06,Sekupang cargo,cargo_calls,828.0,direct,1,0.0
+2025-07,Sekupang cargo,cargo_calls,990.0,derived,1,0.0
+2025-08,Sekupang cargo,cargo_calls,993.0,direct,1,0.0
+2025-09,Sekupang cargo,cargo_calls,870.0,direct,1,0.0
+2025-10,Sekupang cargo,cargo_calls,1075.0,derived,1,0.0
+2025-11,Sekupang cargo,cargo_calls,927.0,direct,1,0.0
+2025-12,Sekupang cargo,cargo_calls,980.0,direct,2,0.0
+2026-01,Sekupang cargo,cargo_calls,924.0,direct,2,0.0
+2026-02,Sekupang cargo,cargo_calls,834.0,direct,2,0.0
+2026-03,Sekupang cargo,cargo_calls,851.0,direct,2,0.0
+2026-04,Sekupang cargo,cargo_calls,953.0,direct,2,0.0
+2026-05,Sekupang cargo,cargo_calls,924.0,direct,2,0.0
+2026-06,Sekupang cargo,cargo_calls,943.0,direct,1,0.0
+2024-09,Sekupang ferry,passenger_calls,1189.0,direct,1,0.0
+2024-12,Sekupang ferry,passenger_calls,1261.0,direct,1,0.0
+2025-01,Sekupang ferry,passenger_calls,1308.0,direct,1,0.0
+2025-02,Sekupang ferry,passenger_calls,1281.0,direct,1,0.0
+2025-03,Sekupang ferry,passenger_calls,1336.0,direct,1,0.0
+2025-04,Sekupang ferry,passenger_calls,1536.0,direct,1,0.0
+2025-05,Sekupang ferry,passenger_calls,1414.0,direct,1,0.0
+2025-06,Sekupang ferry,passenger_calls,1430.0,direct,1,0.0
+2025-07,Sekupang ferry,passenger_calls,1599.0,derived,1,0.0
+2025-08,Sekupang ferry,passenger_calls,1410.0,direct,1,0.0
+2025-09,Sekupang ferry,passenger_calls,1318.0,direct,1,0.0
+2025-10,Sekupang ferry,passenger_calls,1317.0,derived,1,0.0
+2025-11,Sekupang ferry,passenger_calls,1141.0,direct,1,0.0
+2025-12,Sekupang ferry,passenger_calls,1192.0,direct,2,0.0
+2026-01,Sekupang ferry,passenger_calls,1197.0,direct,2,0.0
+2026-02,Sekupang ferry,passenger_calls,1124.0,direct,2,0.0
+2026-03,Sekupang ferry,passenger_calls,1347.0,direct,2,0.0
+2026-04,Sekupang ferry,passenger_calls,1102.0,direct,2,0.0
+2026-05,Sekupang ferry,passenger_calls,1128.0,direct,2,0.0
+2026-06,Sekupang ferry,passenger_calls,1167.0,direct,1,0.0
+2024-09,Telaga Punggur,passenger_calls,1301.0,direct,1,0.0
+2024-12,Telaga Punggur,passenger_calls,1379.0,direct,1,0.0
+2025-01,Telaga Punggur,passenger_calls,1324.0,direct,1,0.0
+2025-02,Telaga Punggur,passenger_calls,1178.0,direct,1,0.0
+2025-03,Telaga Punggur,passenger_calls,1279.0,direct,1,0.0
+2025-04,Telaga Punggur,passenger_calls,1422.0,direct,1,0.0
+2025-05,Telaga Punggur,passenger_calls,1371.0,direct,1,0.0
+2025-06,Telaga Punggur,passenger_calls,1388.0,direct,1,0.0
+2025-07,Telaga Punggur,passenger_calls,1511.0,derived,1,0.0
+2025-08,Telaga Punggur,passenger_calls,1370.0,direct,1,0.0
+2025-09,Telaga Punggur,passenger_calls,1319.0,direct,1,0.0
+2025-10,Telaga Punggur,passenger_calls,1362.0,derived,1,0.0
+2025-11,Telaga Punggur,passenger_calls,1348.0,direct,1,0.0
+2025-12,Telaga Punggur,passenger_calls,1404.0,direct,2,0.0
+2026-01,Telaga Punggur,passenger_calls,1375.0,direct,2,0.0
+2026-02,Telaga Punggur,passenger_calls,1249.0,direct,2,0.0
+2026-03,Telaga Punggur,passenger_calls,1553.0,direct,2,0.0
+2026-04,Telaga Punggur,passenger_calls,1352.0,direct,2,0.0
+2026-05,Telaga Punggur,passenger_calls,1466.0,direct,2,0.0
+2026-06,Telaga Punggur,passenger_calls,1424.0,direct,1,0.0

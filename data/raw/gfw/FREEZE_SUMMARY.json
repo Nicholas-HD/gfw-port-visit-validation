@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-10-16T11:00:49Z",
+  "raw_dir": "<PAPER_A_RAW_ROOT>/output",
+  "events_dataset": "public-global-port-visits-events:latest",
+  "events_dataset_note": "alias ':latest' dipakai saat unduh (fetch_portvisit.py, dulu data.py); versi yang di-resolve GFW belum tercatat",
+  "vessel_identity_versions": {
+    "public-global-vessel-identity:v4.0": 81175,
+    "public-global-vessel-identity:latest": 6
+  },
+  "polygon": {
+    "lon_min": 103.55,
+    "lon_max": 104.2,
+    "lat_min": 0.85,
+    "lat_max": 1.5
+  },
+  "n_files": 68,
+  "total_rows": 713367,
+  "unique_event_ids": 713367,
+  "duplicate_event_rows": 0,
+  "unique_vessel_ids": 82130,
+  "unique_mmsi": 72223,
+  "first_start_utc": "2021-01-01T00:03:15Z",
+  "last_start_utc": "2026-08-19T23:36:36Z",
+  "extraction_window_utc": [
+    "2026-08-22T01:37:10Z",
+    "2026-08-23T06:31:18Z"
+  ],
+  "incomplete_months": [
+    "2026/08/port_visits.csv"
+  ],
+  "python": "3.14.3",
+  "pandas": "2.3.3"
+}

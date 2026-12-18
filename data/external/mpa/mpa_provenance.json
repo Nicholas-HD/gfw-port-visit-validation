@@ -1,0 +1,32 @@
+[
+  {
+    "dataset": "Vessel Arrivals (>75 GT) Total, Monthly",
+    "dataset_id": "d_d48c5a038904f6da3c603cd854b6c191",
+    "url": "https://data.gov.sg/datasets/d_d48c5a038904f6da3c603cd854b6c191/view",
+    "publisher": "Maritime and Port Authority of Singapore (MPA)",
+    "licence": "Singapore Open Data Licence",
+    "release_coverage": "1995-01 to 2026-08",
+    "retrieved": "2026-10-15",
+    "route": "poll-download"
+  },
+  {
+    "dataset": "Vessel Arrivals (>75 GT) Breakdown, Monthly",
+    "dataset_id": "d_8f264219109e61fffa87ac64dd5a9a65",
+    "url": "https://data.gov.sg/datasets/d_8f264219109e61fffa87ac64dd5a9a65/view",
+    "publisher": "Maritime and Port Authority of Singapore (MPA)",
+    "licence": "Singapore Open Data Licence",
+    "release_coverage": "1995-01 to 2026-08",
+    "retrieved": "2026-10-15",
+    "route": "poll-download"
+  },
+  {
+    "dataset": "Tanker Arrivals Breakdown, Monthly",
+    "dataset_id": "d_c9dcfd8b85990669d1e74dd7ad71eb8b",
+    "url": "https://data.gov.sg/datasets/d_c9dcfd8b85990669d1e74dd7ad71eb8b/view",
+    "publisher": "Maritime and Port Authority of Singapore (MPA)",
+    "licence": "Singapore Open Data Licence",
+    "release_coverage": "2002-01 to 2026-08",
+    "retrieved": "2026-10-15",
+    "route": "poll-download"
+  }
+]

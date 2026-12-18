@@ -1,0 +1,6 @@
+step,n_remaining
+raw,701860
+confidence >= 3,687104
+duration <= 720 h,650219
+dock scope = all,650219
+overlap = drop (vessel_ssvid),649938

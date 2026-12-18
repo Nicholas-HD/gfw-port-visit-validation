@@ -1,0 +1,545 @@
+month,vessel_type,number_of_vessels,gross_tonnage,preliminary
+2021-01,Barges,666,1082.16,False
+2021-01,Bulk Carrier,1358,69092.39,False
+2021-01,Container,1198,68405.92,False
+2021-01,Freighter,486,3931.81,False
+2021-01,Miscellaneous,646,11248.32,False
+2021-01,Passenger,167,5711.14,False
+2021-01,Tanker,2316,95689.15,False
+2021-01,Tug,804,172.49,False
+2021-02,Barges,610,976.87,False
+2021-02,Bulk Carrier,1229,66367.4,False
+2021-02,Container,1137,63939.22,False
+2021-02,Freighter,426,3098.9,False
+2021-02,Miscellaneous,621,10996.74,False
+2021-02,Passenger,146,4820.43,False
+2021-02,Tanker,2110,86171.2,False
+2021-02,Tug,711,150.11,False
+2021-03,Barges,783,1396.04,False
+2021-03,Bulk Carrier,1329,66268.49,False
+2021-03,Container,1199,67411.8,False
+2021-03,Freighter,513,3568.29,False
+2021-03,Miscellaneous,708,11410.2,False
+2021-03,Passenger,177,5966.17,False
+2021-03,Tanker,2203,88877.69,False
+2021-03,Tug,876,183.04,False
+2021-04,Barges,759,1499.43,False
+2021-04,Bulk Carrier,1326,67150.7,False
+2021-04,Container,1148,64340.24,False
+2021-04,Freighter,499,3542.31,False
+2021-04,Miscellaneous,660,12080.64,False
+2021-04,Passenger,160,4265.66,False
+2021-04,Tanker,2079,86881.95,False
+2021-04,Tug,869,193.89,False
+2021-05,Barges,682,1335.63,False
+2021-05,Bulk Carrier,1264,63131.46,False
+2021-05,Container,1109,65232.89,False
+2021-05,Freighter,415,2871.26,False
+2021-05,Miscellaneous,733,13342.61,False
+2021-05,Passenger,138,6148.77,False
+2021-05,Tanker,2079,85851.26,False
+2021-05,Tug,791,203.12,False
+2021-06,Barges,747,1518.67,False
+2021-06,Bulk Carrier,1252,64049.38,False
+2021-06,Container,1098,62802.33,False
+2021-06,Freighter,406,2459.9,False
+2021-06,Miscellaneous,755,13553.49,False
+2021-06,Passenger,137,5471.59,False
+2021-06,Tanker,1978,81383.61,False
+2021-06,Tug,874,204.55,False
+2021-07,Barges,752,1547.54,False
+2021-07,Bulk Carrier,1237,62493.52,False
+2021-07,Container,1077,62192.02,False
+2021-07,Freighter,403,2680.47,False
+2021-07,Miscellaneous,795,13519.53,False
+2021-07,Passenger,145,4423.53,False
+2021-07,Tanker,1975,82136.62,False
+2021-07,Tug,862,198.99,False
+2021-08,Barges,777,1567.56,False
+2021-08,Bulk Carrier,1265,65749.01,False
+2021-08,Container,1062,60467.64,False
+2021-08,Freighter,449,3206.83,False
+2021-08,Miscellaneous,751,11769.2,False
+2021-08,Passenger,137,3799.4,False
+2021-08,Tanker,1858,79382.02,False
+2021-08,Tug,879,192.85,False
+2021-09,Barges,733,1193.57,False
+2021-09,Bulk Carrier,1165,59860.56,False
+2021-09,Container,1075,59595.19,False
+2021-09,Freighter,429,2718.77,False
+2021-09,Miscellaneous,747,12122.32,False
+2021-09,Passenger,110,3703.71,False
+2021-09,Tanker,1865,81760.07,False
+2021-09,Tug,794,183.86,False
+2021-10,Barges,734,1160.52,False
+2021-10,Bulk Carrier,1211,67754.94,False
+2021-10,Container,1089,60507.52,False
+2021-10,Freighter,436,2823.58,False
+2021-10,Miscellaneous,771,11507.21,False
+2021-10,Passenger,144,3718.53,False
+2021-10,Tanker,1908,82368.5,False
+2021-10,Tug,805,201.08,False
+2021-11,Barges,740,1193.14,False
+2021-11,Bulk Carrier,1152,61253.76,False
+2021-11,Container,1072,62442.85,False
+2021-11,Freighter,448,2725.23,False
+2021-11,Miscellaneous,819,13100.37,False
+2021-11,Passenger,137,3362.07,False
+2021-11,Tanker,1963,86739.35,False
+2021-11,Tug,799,178.0,False
+2021-12,Barges,771,1249.64,False
+2021-12,Bulk Carrier,1126,58889.8,False
+2021-12,Container,1127,62586.63,False
+2021-12,Freighter,473,3004.97,False
+2021-12,Miscellaneous,804,12664.24,False
+2021-12,Passenger,154,3947.22,False
+2021-12,Tanker,2008,87300.15,False
+2021-12,Tug,823,172.11,False
+2022-01,Barges,700,1104.17,False
+2022-01,Bulk Carrier,1173,60977.16,False
+2022-01,Container,1142,62233.04,False
+2022-01,Freighter,464,3293.2,False
+2022-01,Miscellaneous,798,12241.89,False
+2022-01,Passenger,143,3668.25,False
+2022-01,Tanker,2014,90591.28,False
+2022-01,Tug,779,154.49,False
+2022-02,Barges,618,999.83,False
+2022-02,Bulk Carrier,1038,54271.91,False
+2022-02,Container,1061,57894.29,False
+2022-02,Freighter,399,2870.24,False
+2022-02,Miscellaneous,711,11705.84,False
+2022-02,Passenger,146,3199.32,False
+2022-02,Tanker,1797,76284.37,False
+2022-02,Tug,670,145.99,False
+2022-03,Barges,754,1208.02,False
+2022-03,Bulk Carrier,1175,60207.3,False
+2022-03,Container,1140,60669.44,False
+2022-03,Freighter,483,3031.3,False
+2022-03,Miscellaneous,849,12143.09,False
+2022-03,Passenger,191,3208.58,False
+2022-03,Tanker,1899,82423.17,False
+2022-03,Tug,816,194.39,False
+2022-04,Barges,738,1178.37,False
+2022-04,Bulk Carrier,1207,60326.28,False
+2022-04,Container,1167,62957.48,False
+2022-04,Freighter,465,2997.53,False
+2022-04,Miscellaneous,774,12438.83,False
+2022-04,Passenger,474,2324.79,False
+2022-04,Tanker,1984,83208.73,False
+2022-04,Tug,799,176.61,False
+2022-05,Barges,669,1111.0,False
+2022-05,Bulk Carrier,1344,70434.89,False
+2022-05,Container,1204,65382.84,False
+2022-05,Freighter,427,3056.87,False
+2022-05,Miscellaneous,785,12940.58,False
+2022-05,Passenger,619,1868.45,False
+2022-05,Tanker,2041,84433.42,False
+2022-05,Tug,726,169.58,False
+2022-06,Barges,703,1131.56,False
+2022-06,Bulk Carrier,1198,62456.24,False
+2022-06,Container,1221,65289.36,False
+2022-06,Freighter,448,2991.24,False
+2022-06,Miscellaneous,791,12012.56,False
+2022-06,Passenger,1206,2986.29,False
+2022-06,Tanker,1979,83579.19,False
+2022-06,Tug,755,153.72,False
+2022-07,Barges,706,1134.11,False
+2022-07,Bulk Carrier,1277,69533.94,False
+2022-07,Container,1250,67486.07,False
+2022-07,Freighter,434,3058.72,False
+2022-07,Miscellaneous,789,12276.83,False
+2022-07,Passenger,1797,4333.73,False
+2022-07,Tanker,2030,88810.53,False
+2022-07,Tug,761,161.44,False
+2022-08,Barges,695,1129.99,False
+2022-08,Bulk Carrier,1291,68387.35,False
+2022-08,Container,1289,67854.75,False
+2022-08,Freighter,454,3025.77,False
+2022-08,Miscellaneous,733,11313.82,False
+2022-08,Passenger,1863,4135.92,False
+2022-08,Tanker,2070,88931.28,False
+2022-08,Tug,734,170.97,False
+2022-09,Barges,710,1176.05,False
+2022-09,Bulk Carrier,1224,62451.31,False
+2022-09,Container,1201,64703.29,False
+2022-09,Freighter,466,3064.99,False
+2022-09,Miscellaneous,726,11309.58,False
+2022-09,Passenger,1879,4085.02,False
+2022-09,Tanker,2014,84467.76,False
+2022-09,Tug,756,156.27,False
+2022-10,Barges,703,1142.52,False
+2022-10,Bulk Carrier,1402,74320.21,False
+2022-10,Container,1278,68658.41,False
+2022-10,Freighter,510,3402.92,False
+2022-10,Miscellaneous,606,11020.33,False
+2022-10,Passenger,2068,4256.49,False
+2022-10,Tanker,2121,88236.56,False
+2022-10,Tug,763,163.69,False
+2022-11,Barges,693,1139.82,False
+2022-11,Bulk Carrier,1313,72099.03,False
+2022-11,Container,1249,67015.46,False
+2022-11,Freighter,506,3289.46,False
+2022-11,Miscellaneous,659,11048.79,False
+2022-11,Passenger,2167,4137.37,False
+2022-11,Tanker,2084,89559.33,False
+2022-11,Tug,771,188.72,False
+2022-12,Barges,706,1159.98,False
+2022-12,Bulk Carrier,1286,67968.33,False
+2022-12,Container,1295,70263.41,False
+2022-12,Freighter,529,3749.87,False
+2022-12,Miscellaneous,702,11257.55,False
+2022-12,Passenger,2695,4506.3,False
+2022-12,Tanker,2096,86113.38,False
+2022-12,Tug,772,179.44,False
+2023-01,Barges,601,975.59,False
+2023-01,Bulk Carrier,1413,74993.56,False
+2023-01,Container,1325,71588.69,False
+2023-01,Freighter,484,3278.7,False
+2023-01,Miscellaneous,631,11607.54,False
+2023-01,Passenger,2715,4686.24,False
+2023-01,Tanker,2192,90149.04,False
+2023-01,Tug,674,168.17,False
+2023-02,Barges,631,1021.04,False
+2023-02,Bulk Carrier,1248,66400.43,False
+2023-02,Container,1142,62170.93,False
+2023-02,Freighter,499,3049.96,False
+2023-02,Miscellaneous,659,10579.44,False
+2023-02,Passenger,2367,4313.97,False
+2023-02,Tanker,1968,78939.11,False
+2023-02,Tug,688,190.87,False
+2023-03,Barges,676,1075.53,False
+2023-03,Bulk Carrier,1327,67357.19,False
+2023-03,Container,1361,75950.87,False
+2023-03,Freighter,511,3607.3,False
+2023-03,Miscellaneous,778,11632.53,False
+2023-03,Passenger,2697,5236.57,False
+2023-03,Tanker,2168,89483.63,False
+2023-03,Tug,752,186.0,False
+2023-04,Barges,615,1022.39,False
+2023-04,Bulk Carrier,1496,76605.23,False
+2023-04,Container,1307,75549.58,False
+2023-04,Freighter,432,2793.76,False
+2023-04,Miscellaneous,716,10982.97,False
+2023-04,Passenger,2596,4849.37,False
+2023-04,Tanker,2149,87367.32,False
+2023-04,Tug,676,141.58,False
+2023-05,Barges,675,1144.0,False
+2023-05,Bulk Carrier,1529,79175.0,False
+2023-05,Container,1378,79699.0,False
+2023-05,Freighter,492,3536.0,False
+2023-05,Miscellaneous,725,11107.0,False
+2023-05,Passenger,2662,4715.0,False
+2023-05,Tanker,2125,87119.0,False
+2023-05,Tug,738,201.0,False
+2023-06,Barges,623,1038.0,False
+2023-06,Bulk Carrier,1420,71792.0,False
+2023-06,Container,1290,78206.0,False
+2023-06,Freighter,467,3011.0,False
+2023-06,Miscellaneous,664,9651.0,False
+2023-06,Passenger,2689,4172.0,False
+2023-06,Tanker,2012,82039.0,False
+2023-06,Tug,680,135.0,False
+2023-07,Barges,697,1155.0,False
+2023-07,Bulk Carrier,1492,79497.0,False
+2023-07,Container,1386,81062.0,False
+2023-07,Freighter,487,3642.0,False
+2023-07,Miscellaneous,677,10097.0,False
+2023-07,Passenger,2688,4279.0,False
+2023-07,Tanker,2020,80372.0,False
+2023-07,Tug,749,175.0,False
+2023-08,Barges,680,1099.0,False
+2023-08,Bulk Carrier,1554,83428.0,False
+2023-08,Container,1389,80328.0,False
+2023-08,Freighter,421,3352.0,False
+2023-08,Miscellaneous,673,9784.0,False
+2023-08,Passenger,2632,3368.0,False
+2023-08,Tanker,2003,82170.0,False
+2023-08,Tug,718,148.0,False
+2023-09,Barges,698,1156.0,False
+2023-09,Bulk Carrier,1487,79784.0,False
+2023-09,Container,1351,81577.0,False
+2023-09,Freighter,427,3305.0,False
+2023-09,Miscellaneous,712,10283.0,False
+2023-09,Passenger,2664,3652.0,False
+2023-09,Tanker,1944,80749.0,False
+2023-09,Tug,761,161.0,False
+2023-10,Barges,707,1164.0,False
+2023-10,Bulk Carrier,1590,81955.0,False
+2023-10,Container,1316,74908.0,False
+2023-10,Freighter,485,3689.0,False
+2023-10,Miscellaneous,739,10268.0,False
+2023-10,Passenger,2701,3848.0,False
+2023-10,Tanker,2071,86945.0,False
+2023-10,Tug,755,175.0,False
+2023-11,Barges,685,1186.0,False
+2023-11,Bulk Carrier,1511,79166.0,False
+2023-11,Container,1329,78490.0,False
+2023-11,Freighter,458,3147.0,False
+2023-11,Miscellaneous,764,10787.0,False
+2023-11,Passenger,2777,5655.0,False
+2023-11,Tanker,2046,86616.0,False
+2023-11,Tug,755,177.0,False
+2023-12,Barges,680,1143.0,False
+2023-12,Bulk Carrier,1554,81962.0,False
+2023-12,Container,1350,80234.0,False
+2023-12,Freighter,450,2949.0,False
+2023-12,Miscellaneous,845,11417.0,False
+2023-12,Passenger,3045,5645.0,False
+2023-12,Tanker,2065,82658.0,False
+2023-12,Tug,752,176.0,False
+2024-01,Barges,674,1112.59,False
+2024-01,Bulk Carrier,1702,89328.6,False
+2024-01,Container,1332,76494.32,False
+2024-01,Freighter,474,3583.07,False
+2024-01,Miscellaneous,818,11165.83,False
+2024-01,Passenger,2904,5645.27,False
+2024-01,Tanker,2223,89147.21,False
+2024-01,Tug,745,152.75,False
+2024-02,Barges,558,964.64,False
+2024-02,Bulk Carrier,1485,80913.63,False
+2024-02,Container,1218,69290.97,False
+2024-02,Freighter,436,4006.75,False
+2024-02,Miscellaneous,717,10849.79,False
+2024-02,Passenger,2833,5396.15,False
+2024-02,Tanker,2097,80772.27,False
+2024-02,Tug,643,172.17,False
+2024-03,Barges,700,1183.97,False
+2024-03,Bulk Carrier,1510,79182.85,False
+2024-03,Container,1248,72505.4,False
+2024-03,Freighter,436,3461.56,False
+2024-03,Miscellaneous,832,11622.21,False
+2024-03,Passenger,2994,6604.69,False
+2024-03,Tanker,2197,88871.71,False
+2024-03,Tug,761,194.22,False
+2024-04,Barges,640,1078.64,False
+2024-04,Bulk Carrier,1490,78295.48,False
+2024-04,Container,1173,71135.88,False
+2024-04,Freighter,402,3405.19,False
+2024-04,Miscellaneous,821,11515.18,False
+2024-04,Passenger,2781,3310.68,False
+2024-04,Tanker,2072,81332.41,False
+2024-04,Tug,687,148.11,False
+2024-05,Barges,726,1268.09,False
+2024-05,Bulk Carrier,1584,82957.82,False
+2024-05,Container,1203,74278.96,False
+2024-05,Freighter,433,3373.16,False
+2024-05,Miscellaneous,822,12070.96,False
+2024-05,Passenger,2898,3344.83,False
+2024-05,Tanker,2263,89904.93,False
+2024-05,Tug,788,173.19,False
+2024-06,Barges,653,1123.14,False
+2024-06,Bulk Carrier,1487,75724.49,False
+2024-06,Container,1087,66950.23,False
+2024-06,Freighter,445,3668.66,False
+2024-06,Miscellaneous,750,10357.21,False
+2024-06,Passenger,2886,3256.51,False
+2024-06,Tanker,2089,79740.1,False
+2024-06,Tug,710,146.3,False
+2024-07,Barges,702,1201.29,False
+2024-07,Bulk Carrier,1626,86169.75,False
+2024-07,Container,1214,73685.53,False
+2024-07,Freighter,459,3660.0,False
+2024-07,Miscellaneous,811,12370.79,False
+2024-07,Passenger,2891,2985.3,False
+2024-07,Tanker,2164,84223.03,False
+2024-07,Tug,765,167.36,False
+2024-08,Barges,725,1263.25,False
+2024-08,Bulk Carrier,1560,83877.57,False
+2024-08,Container,1274,74901.47,False
+2024-08,Freighter,464,3747.81,False
+2024-08,Miscellaneous,814,11307.34,False
+2024-08,Passenger,2962,3189.45,False
+2024-08,Tanker,2189,83190.88,False
+2024-08,Tug,808,187.49,False
+2024-09,Barges,702,1228.62,False
+2024-09,Bulk Carrier,1436,74880.33,False
+2024-09,Container,1193,70560.37,False
+2024-09,Freighter,474,3753.19,False
+2024-09,Miscellaneous,789,12841.03,False
+2024-09,Passenger,2855,3097.01,False
+2024-09,Tanker,2078,81089.78,False
+2024-09,Tug,765,182.86,False
+2024-10,Barges,737,1283.16,False
+2024-10,Bulk Carrier,1524,81308.36,False
+2024-10,Container,1300,75808.29,False
+2024-10,Freighter,494,4274.34,False
+2024-10,Miscellaneous,796,11937.18,False
+2024-10,Passenger,2907,3514.38,False
+2024-10,Tanker,2147,85104.64,False
+2024-10,Tug,819,194.41,False
+2024-11,Barges,664,1178.38,False
+2024-11,Bulk Carrier,1433,74955.37,False
+2024-11,Container,1234,73743.03,False
+2024-11,Freighter,461,3921.62,False
+2024-11,Miscellaneous,779,12282.86,False
+2024-11,Passenger,2842,4131.03,False
+2024-11,Tanker,2151,82567.13,False
+2024-11,Tug,756,180.92,False
+2024-12,Barges,683,1224.54,False
+2024-12,Bulk Carrier,1562,85575.69,False
+2024-12,Container,1281,78815.91,False
+2024-12,Freighter,470,4149.79,False
+2024-12,Miscellaneous,783,12618.28,False
+2024-12,Passenger,3076,5414.9,False
+2024-12,Tanker,2132,83380.7,False
+2024-12,Tug,740,185.43,False
+2025-01,Barges,617,1101.82,False
+2025-01,Bulk Carrier,1590,87092.6,False
+2025-01,Container,1291,77760.23,False
+2025-01,Freighter,436,3691.15,False
+2025-01,Miscellaneous,773,11948.97,False
+2025-01,Passenger,3131,5230.49,False
+2025-01,Tanker,2172,82577.57,False
+2025-01,Tug,685,151.76,False
+2025-02,Barges,630,1114.15,False
+2025-02,Bulk Carrier,1288,68970.29,False
+2025-02,Container,1169,69183.06,False
+2025-02,Freighter,398,3159.96,False
+2025-02,Miscellaneous,752,10964.52,False
+2025-02,Passenger,2823,4857.48,False
+2025-02,Tanker,1900,68819.54,False
+2025-02,Tug,700,165.63,False
+2025-03,Barges,672,1233.25,False
+2025-03,Bulk Carrier,1519,77018.68,False
+2025-03,Container,1269,77748.21,False
+2025-03,Freighter,432,3699.46,False
+2025-03,Miscellaneous,823,12406.77,False
+2025-03,Passenger,3135,5733.73,False
+2025-03,Tanker,2078,80083.12,False
+2025-03,Tug,734,168.25,False
+2025-04,Barges,638,1152.42,False
+2025-04,Bulk Carrier,1608,85994.34,False
+2025-04,Container,1254,76166.62,False
+2025-04,Freighter,426,3562.73,False
+2025-04,Miscellaneous,826,12539.41,False
+2025-04,Passenger,3025,4232.99,False
+2025-04,Tanker,2056,77025.59,False
+2025-04,Tug,725,177.63,False
+2025-05,Barges,710,1261.07,False
+2025-05,Bulk Carrier,1634,85111.45,False
+2025-05,Container,1367,84820.66,False
+2025-05,Freighter,463,3783.65,False
+2025-05,Miscellaneous,1036,14566.38,False
+2025-05,Passenger,3161,4154.62,False
+2025-05,Tanker,2181,81774.61,False
+2025-05,Tug,786,172.52,False
+2025-06,Barges,699,1206.16,False
+2025-06,Bulk Carrier,1509,77923.25,False
+2025-06,Container,1294,81359.34,False
+2025-06,Freighter,417,3553.66,False
+2025-06,Miscellaneous,916,14801.69,False
+2025-06,Passenger,3095,3481.9,False
+2025-06,Tanker,2158,80341.85,False
+2025-06,Tug,753,169.04,False
+2025-07,Barges,772,1337.45,False
+2025-07,Bulk Carrier,1628,91040.49,False
+2025-07,Container,1340,82218.31,False
+2025-07,Freighter,457,3537.71,False
+2025-07,Miscellaneous,873,15130.99,False
+2025-07,Passenger,3082,2986.41,False
+2025-07,Tanker,2259,85113.18,False
+2025-07,Tug,831,176.13,False
+2025-08,Barges,743,1308.56,False
+2025-08,Bulk Carrier,1572,85080.34,False
+2025-08,Container,1361,83769.81,False
+2025-08,Freighter,466,3921.84,False
+2025-08,Miscellaneous,821,14373.7,False
+2025-08,Passenger,3131,3173.43,False
+2025-08,Tanker,2269,85252.33,False
+2025-08,Tug,819,178.92,False
+2025-09,Barges,773,1449.03,False
+2025-09,Bulk Carrier,1600,84798.96,False
+2025-09,Container,1285,79456.83,False
+2025-09,Freighter,424,3772.19,False
+2025-09,Miscellaneous,896,16001.52,False
+2025-09,Passenger,3020,2958.99,False
+2025-09,Tanker,2143,76644.9,False
+2025-09,Tug,851,191.94,False
+2025-10,Barges,807,1396.27,False
+2025-10,Bulk Carrier,1697,88911.94,False
+2025-10,Container,1366,84100.08,False
+2025-10,Freighter,442,4520.55,False
+2025-10,Miscellaneous,897,16343.6,False
+2025-10,Passenger,3195,3886.65,False
+2025-10,Tanker,2259,81598.19,False
+2025-10,Tug,889,180.72,False
+2025-11,Barges,777,1364.43,False
+2025-11,Bulk Carrier,1594,85015.73,False
+2025-11,Container,1287,79653.46,False
+2025-11,Freighter,470,4911.37,False
+2025-11,Miscellaneous,939,15360.13,False
+2025-11,Passenger,3139,5893.51,False
+2025-11,Tanker,2171,80902.67,False
+2025-11,Tug,830,168.37,False
+2025-12,Barges,843,1481.41,False
+2025-12,Bulk Carrier,1618,86289.34,False
+2025-12,Container,1324,84452.82,False
+2025-12,Freighter,480,4898.76,False
+2025-12,Miscellaneous,981,17740.09,False
+2025-12,Passenger,3499,6560.55,False
+2025-12,Tanker,2248,86429.94,False
+2025-12,Tug,899,170.3,False
+2026-01,Barges,863,1548.21,False
+2026-01,Bulk Carrier,1695,92751.46,False
+2026-01,Container,1366,87545.85,False
+2026-01,Freighter,485,4869.39,False
+2026-01,Miscellaneous,913,16510.47,False
+2026-01,Passenger,3500,6720.48,False
+2026-01,Tanker,2282,83182.72,False
+2026-01,Tug,927,217.66,False
+2026-02,Barges,766,1372.43,False
+2026-02,Bulk Carrier,1513,81673.43,False
+2026-02,Container,1242,76358.45,False
+2026-02,Freighter,437,4563.98,False
+2026-02,Miscellaneous,787,14596.42,False
+2026-02,Passenger,3238,6165.87,False
+2026-02,Tanker,2084,72165.62,False
+2026-02,Tug,819,159.71,False
+2026-03,Barges,901,1660.69,False
+2026-03,Bulk Carrier,1462,77653.63,False
+2026-03,Container,1372,86647.05,False
+2026-03,Freighter,466,4486.08,False
+2026-03,Miscellaneous,730,13037.12,False
+2026-03,Passenger,3413,6947.96,False
+2026-03,Tanker,2302,85291.88,False
+2026-03,Tug,945,191.72,False
+2026-04,Barges,864,1539.07,False
+2026-04,Bulk Carrier,1525,81506.15,False
+2026-04,Container,1343,82624.87,False
+2026-04,Freighter,482,4382.85,False
+2026-04,Miscellaneous,703,11844.36,False
+2026-04,Passenger,2954,5567.48,False
+2026-04,Tanker,2085,73398.28,False
+2026-04,Tug,917,168.63,False
+2026-05,Barges,867,1571.02,False
+2026-05,Bulk Carrier,1594,84181.96,False
+2026-05,Container,1392,86337.11,False
+2026-05,Freighter,519,5396.21,False
+2026-05,Miscellaneous,883,13723.56,False
+2026-05,Passenger,3217,4932.28,False
+2026-05,Tanker,2332,82280.92,False
+2026-05,Tug,925,199.08,False
+2026-06,Barges,844,1503.74,False
+2026-06,Bulk Carrier,1667,91415.89,False
+2026-06,Container,1319,83193.29,False
+2026-06,Freighter,527,4788.4,False
+2026-06,Miscellaneous,866,14153.96,False
+2026-06,Passenger,3148,5493.22,False
+2026-06,Tanker,2251,79099.34,False
+2026-06,Tug,898,177.51,False
+2026-07,Barges,884,1605.08,False
+2026-07,Bulk Carrier,1671,91069.07,False
+2026-07,Container,1332,82433.77,False
+2026-07,Freighter,494,4148.21,False
+2026-07,Miscellaneous,888,14746.89,False
+2026-07,Passenger,3173,4847.45,False
+2026-07,Tanker,2267,84024.44,False
+2026-07,Tug,946,181.57,False
+2026-08,Barges,920,1634.88,True
+2026-08,Bulk Carrier,1640,89189.32,True
+2026-08,Container,1272,81118.59,True
+2026-08,Freighter,470,4233.95,True
+2026-08,Miscellaneous,920,16674.88,True
+2026-08,Passenger,3235,4763.53,True
+2026-08,Tanker,2203,82190.85,True
+2026-08,Tug,971,186.04,True

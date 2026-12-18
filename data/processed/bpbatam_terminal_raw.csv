@@ -1,0 +1,936 @@
+source_pdf,source_kind,report_year,report_month,table,row_no,terminal_name,terminal_key,column_kind,period,value
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,same_month_last_year,2024-12,635
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,cum_last_year,2024-01..2024-12,7656
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,previous_month,2025-11,699
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,current_month,2025-12,704
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,cum_current_year,2025-01..2025-12,8265
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,2,Terminal Umum Magcobar,magcobar,same_month_last_year,2024-12,21
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,2,Terminal Umum Magcobar,magcobar,cum_last_year,2024-01..2024-12,238
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,2,Terminal Umum Magcobar,magcobar,previous_month,2025-11,21
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,2,Terminal Umum Magcobar,magcobar,current_month,2025-12,25
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,2,Terminal Umum Magcobar,magcobar,cum_current_year,2025-01..2025-12,261
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,same_month_last_year,2024-12,138
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,cum_last_year,2024-01..2024-12,1952
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,previous_month,2025-11,136
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,current_month,2025-12,138
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,cum_current_year,2025-01..2025-12,1706
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,same_month_last_year,2024-12,145
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,cum_last_year,2024-01..2024-12,1640
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,previous_month,2025-11,168
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,current_month,2025-12,147
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,cum_current_year,2025-01..2025-12,1969
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,same_month_last_year,2024-12,213
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,cum_last_year,2024-01..2024-12,1937
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,previous_month,2025-11,217
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,current_month,2025-12,232
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,cum_current_year,2025-01..2025-12,2309
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,same_month_last_year,2024-12,147
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,cum_last_year,2024-01..2024-12,1754
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,previous_month,2025-11,116
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,current_month,2025-12,130
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,cum_current_year,2025-01..2025-12,1504
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,same_month_last_year,2024-12,280
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,cum_last_year,2024-01..2024-12,3406
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,previous_month,2025-11,290
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,current_month,2025-12,333
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,cum_current_year,2025-01..2025-12,3561
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center 10 166,kim_nongsa_batam_center,cum_current_year,2025-01..2025-12,75
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,same_month_last_year,2024-12,150
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,cum_last_year,2024-01..2024-12,1554
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,previous_month,2025-11,129
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,current_month,2025-12,135
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,cum_current_year,2025-01..2025-12,1545
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,same_month_last_year,2024-12,42
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,cum_last_year,2024-01..2024-12,484
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,previous_month,2025-11,50
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,current_month,2025-12,71
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,cum_current_year,2025-01..2025-12,642
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,same_month_last_year,2024-12,274
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,cum_last_year,2024-01..2024-12,3514
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,previous_month,2025-11,283
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,current_month,2025-12,299
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,cum_current_year,2025-01..2025-12,3302
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,same_month_last_year,2024-12,9
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,cum_last_year,2024-01..2024-12,107
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,previous_month,2025-11,12
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,current_month,2025-12,10
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,cum_current_year,2025-01..2025-12,177
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,13,Wilayah Kerja Perairan,perairan,same_month_last_year,2024-12,165
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,13,Wilayah Kerja Perairan,perairan,cum_last_year,2024-01..2024-12,1662
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,13,Wilayah Kerja Perairan,perairan,previous_month,2025-11,247
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,13,Wilayah Kerja Perairan,perairan,current_month,2025-12,266
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,13,Wilayah Kerja Perairan,perairan,cum_current_year,2025-01..2025-12,2374
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,same_month_last_year,2024-12,54
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,cum_last_year,2024-01..2024-12,608
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,previous_month,2025-11,46
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,current_month,2025-12,68
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,cum_current_year,2025-01..2025-12,668
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,same_month_last_year,2024-12,201
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,cum_last_year,2024-01..2024-12,2283
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,previous_month,2025-11,260
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,current_month,2025-12,253
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,cum_current_year,2025-01..2025-12,2509
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,same_month_last_year,2024-12,2165
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,cum_last_year,2024-01..2024-12,21369
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,previous_month,2025-11,2214
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,current_month,2025-12,2402
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,cum_current_year,2025-01..2025-12,26244
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,same_month_last_year,2024-12,429
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,cum_last_year,2024-01..2024-12,5167
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,previous_month,2025-11,426
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,current_month,2025-12,440
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,cum_current_year,2025-01..2025-12,6516
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,same_month_last_year,2024-12,832
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,cum_last_year,2024-01..2024-12,9394
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,previous_month,2025-11,715
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,current_month,2025-12,752
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,cum_current_year,2025-01..2025-12,9766
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,4,Terminal Umum Batu Ampar (PELNI),pelni,same_month_last_year,2024-12,10
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,4,Terminal Umum Batu Ampar (PELNI),pelni,cum_last_year,2024-01..2024-12,103
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,4,Terminal Umum Batu Ampar (PELNI),pelni,previous_month,2025-11,9
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,4,Terminal Umum Batu Ampar (PELNI),pelni,current_month,2025-12,13
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,4,Terminal Umum Batu Ampar (PELNI),pelni,cum_current_year,2025-01..2025-12,110
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,same_month_last_year,2024-12,81
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,cum_last_year,2024-01..2024-12,952
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,previous_month,2025-11,74
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,current_month,2025-12,86
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,cum_current_year,2025-01..2025-12,891
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,same_month_last_year,2024-12,259
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,cum_last_year,2024-01..2024-12,1446
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,previous_month,2025-11,246
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,current_month,2025-12,245
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,cum_current_year,2025-01..2025-12,3257
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,same_month_last_year,2024-12,299
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,cum_last_year,2024-01..2024-12,4608
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,previous_month,2025-11,81
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,current_month,2025-12,64
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,cum_current_year,2025-01..2025-12,1845
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,same_month_last_year,2024-12,1379
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,cum_last_year,2024-01..2024-12,15773
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,previous_month,2025-11,1348
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,current_month,2025-12,1404
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,cum_current_year,2025-01..2025-12,16276
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,same_month_last_year,2024-12,905
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,cum_last_year,2024-01..2024-12,10252
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,previous_month,2025-11,1006
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,current_month,2025-12,1091
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,cum_current_year,2025-01..2025-12,12266
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,previous_month,2025-11,101
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,current_month,2025-12,218
+bpbatam_kinerja_2025_jan-des.pdf,text,2025,12,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,cum_current_year,2025-01..2025-12,1136
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,same_month_last_year,2024-09,631
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,cum_last_year,2024-01..2024-09,5517
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,previous_month,2025-08,731
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,current_month,2025-09,709
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,cum_current_year,2025-01..2025-09,6139
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,2,Terminal Umum Magcobar,magcobar,same_month_last_year,2024-09,26
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,2,Terminal Umum Magcobar,magcobar,cum_last_year,2024-01..2024-09,176
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,2,Terminal Umum Magcobar,magcobar,previous_month,2025-08,21
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,2,Terminal Umum Magcobar,magcobar,current_month,2025-09,24
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,2,Terminal Umum Magcobar,magcobar,cum_current_year,2025-01..2025-09,193
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,same_month_last_year,2024-09,154
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,cum_last_year,2024-01..2024-09,1510
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,previous_month,2025-08,149
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,current_month,2025-09,149
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,cum_current_year,2025-01..2025-09,1292
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,same_month_last_year,2024-09,134
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,cum_last_year,2024-01..2024-09,1202
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,previous_month,2025-08,158
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,current_month,2025-09,79
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,cum_current_year,2025-01..2025-09,1425
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,same_month_last_year,2024-09,150
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,cum_last_year,2024-01..2024-09,1350
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,previous_month,2025-08,239
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,current_month,2025-09,199
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,cum_current_year,2025-01..2025-09,1632
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,same_month_last_year,2024-09,138
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,cum_last_year,2024-01..2024-09,1371
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,previous_month,2025-08,111
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,current_month,2025-09,133
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,cum_current_year,2025-01..2025-09,1131
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,same_month_last_year,2024-09,293
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,cum_last_year,2024-01..2024-09,2536
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,previous_month,2025-08,336
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,current_month,2025-09,310
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,cum_current_year,2025-01..2025-09,2587
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,same_month_last_year,2024-09,20
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,cum_last_year,2024-01..2024-09,124
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,previous_month,2025-08,8
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,current_month,2025-09,4
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,cum_current_year,2025-01..2025-09,75
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,same_month_last_year,2024-09,121
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,cum_last_year,2024-01..2024-09,1128
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,previous_month,2025-08,119
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,current_month,2025-09,119
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,cum_current_year,2025-01..2025-09,1138
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,same_month_last_year,2024-09,43
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,cum_last_year,2024-01..2024-09,351
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,previous_month,2025-08,50
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,current_month,2025-09,62
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,cum_current_year,2025-01..2025-09,450
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,same_month_last_year,2024-09,284
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,cum_last_year,2024-01..2024-09,2554
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,previous_month,2025-08,285
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,current_month,2025-09,255
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,cum_current_year,2025-01..2025-09,2443
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,same_month_last_year,2024-09,13
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,cum_last_year,2024-01..2024-09,83
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,previous_month,2025-08,16
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,current_month,2025-09,22
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,cum_current_year,2025-01..2025-09,123
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,13,Wilayah Kerja Perairan,perairan,same_month_last_year,2024-09,154
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,13,Wilayah Kerja Perairan,perairan,cum_last_year,2024-01..2024-09,1185
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,13,Wilayah Kerja Perairan,perairan,previous_month,2025-08,219
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,13,Wilayah Kerja Perairan,perairan,current_month,2025-09,220
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,13,Wilayah Kerja Perairan,perairan,cum_current_year,2025-01..2025-09,1612
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,same_month_last_year,2024-09,68
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,cum_last_year,2024-01..2024-09,455
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,previous_month,2025-08,52
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,current_month,2025-09,47
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,cum_current_year,2025-01..2025-09,500
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,same_month_last_year,2024-09,240
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,cum_last_year,2024-01..2024-09,1611
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,previous_month,2025-08,227
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,current_month,2025-09,236
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,cum_current_year,2025-01..2025-09,1769
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,same_month_last_year,2024-09,1959
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,cum_last_year,2024-01..2024-09,15028
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,previous_month,2025-08,2214
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,current_month,2025-09,2143
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,cum_current_year,2025-01..2025-09,19407
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,same_month_last_year,2024-09,400
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,cum_last_year,2024-01..2024-09,3899
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,previous_month,2025-08,600
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,current_month,2025-09,570
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,cum_current_year,2025-01..2025-09,5102
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,same_month_last_year,2024-09,789
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,cum_last_year,2024-01..2024-09,7025
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,previous_month,2025-08,810
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,current_month,2025-09,748
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,cum_current_year,2025-01..2025-09,7530
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,4,Terminal Umum Batu Ampar (PELNI),pelni,same_month_last_year,2024-09,4
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,4,Terminal Umum Batu Ampar (PELNI),pelni,cum_last_year,2024-01..2024-09,81
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,4,Terminal Umum Batu Ampar (PELNI),pelni,previous_month,2025-08,9
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,4,Terminal Umum Batu Ampar (PELNI),pelni,current_month,2025-09,3
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,4,Terminal Umum Batu Ampar (PELNI),pelni,cum_current_year,2025-01..2025-09,80
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,same_month_last_year,2024-09,78
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,cum_last_year,2024-01..2024-09,714
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,previous_month,2025-08,74
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,current_month,2025-09,68
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,cum_current_year,2025-01..2025-09,655
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,same_month_last_year,2024-09,103
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,cum_last_year,2024-01..2024-09,972
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,previous_month,2025-08,466
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,current_month,2025-09,513
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,cum_current_year,2025-01..2025-09,4168
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,same_month_last_year,2024-09,178
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,cum_last_year,2024-01..2024-09,3653
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,previous_month,2025-08,74
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,current_month,2025-09,139
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,cum_current_year,2025-01..2025-09,1582
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,same_month_last_year,2024-09,1301
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,cum_last_year,2024-01..2024-09,11785
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,previous_month,2025-08,1370
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,current_month,2025-09,1319
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,cum_current_year,2025-01..2025-09,12162
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,same_month_last_year,2024-09,868
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,cum_last_year,2024-01..2024-09,7711
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,previous_month,2025-08,1048
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,current_month,2025-09,1013
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,cum_current_year,2025-01..2025-09,9115
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,previous_month,2025-08,122
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,current_month,2025-09,98
+bpbatam_kinerja_2025_jan-sep.pdf,text,2025,9,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,cum_current_year,2025-01..2025-09,721
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,same_month_last_year,2025-03,2158
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,cum_last_year,2025-01..2025-03,6367
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,previous_month,2026-02,2163
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,current_month,2026-03,2319
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,cum_current_year,2026-01..2026-03,6869
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,same_month_last_year,2025-03,424
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,cum_last_year,2025-01..2025-03,1392
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,previous_month,2026-02,393
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,current_month,2026-03,434
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,cum_current_year,2026-01..2026-03,1257
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,same_month_last_year,2025-03,912
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,cum_last_year,2025-01..2025-03,2533
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,previous_month,2026-02,731
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,current_month,2026-03,913
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,cum_current_year,2026-01..2026-03,2411
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,same_month_last_year,2025-03,13
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,cum_last_year,2025-01..2025-03,34
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,previous_month,2026-02,8
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,current_month,2026-03,13
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,cum_current_year,2026-01..2026-03,33
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,same_month_last_year,2025-03,75
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,cum_last_year,2025-01..2025-03,228
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,previous_month,2026-02,70
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,current_month,2026-03,69
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,cum_current_year,2026-01..2026-03,215
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,same_month_last_year,2025-03,282
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,cum_last_year,2025-01..2025-03,810
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,previous_month,2026-02,231
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,current_month,2026-03,273
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,cum_current_year,2026-01..2026-03,755
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,same_month_last_year,2025-03,315
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,cum_last_year,2025-01..2025-03,773
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,previous_month,2026-02,69
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,current_month,2026-03,64
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,cum_current_year,2026-01..2026-03,181
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,same_month_last_year,2025-03,1279
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,cum_last_year,2025-01..2025-03,3781
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,previous_month,2026-02,1249
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,current_month,2026-03,1553
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,cum_current_year,2026-01..2026-03,4177
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,same_month_last_year,2025-03,1028
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,cum_last_year,2025-01..2025-03,2963
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,previous_month,2026-02,963
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,current_month,2026-03,1005
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,cum_current_year,2026-01..2026-03,3012
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,same_month_last_year,2025-03,33
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,cum_last_year,2025-01..2025-03,51
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,previous_month,2026-02,249
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,current_month,2026-03,226
+bpbatam_kinerja_2026_jan-mar.pdf,text,2026,3,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,cum_current_year,2026-01..2026-03,725
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,same_month_last_year,2025-06,375
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,cum_last_year,2025-01..2025-06,2127
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,previous_month,2026-05,347
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,current_month,2026-06,365
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,cum_current_year,2026-01..2026-06,2076
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,2,Terminal Umum Magcobar,magcobar,same_month_last_year,2025-06,25
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,2,Terminal Umum Magcobar,magcobar,cum_last_year,2025-01..2025-06,123
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,2,Terminal Umum Magcobar,magcobar,previous_month,2026-05,24
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,2,Terminal Umum Magcobar,magcobar,current_month,2026-06,20
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,2,Terminal Umum Magcobar,magcobar,cum_current_year,2026-01..2026-06,138
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,same_month_last_year,2025-06,133
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,cum_last_year,2025-01..2025-06,843
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,previous_month,2026-05,130
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,current_month,2026-06,134
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,cum_current_year,2026-01..2026-06,814
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,same_month_last_year,2025-06,177
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,cum_last_year,2025-01..2025-06,1030
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,previous_month,2026-05,169
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,current_month,2026-06,176
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,cum_current_year,2026-01..2026-06,934
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,same_month_last_year,2025-06,148
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,cum_last_year,2025-01..2025-06,987
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,previous_month,2026-05,214
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,current_month,2026-06,197
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,cum_current_year,2026-01..2026-06,1209
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,same_month_last_year,2025-06,128
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,cum_last_year,2025-01..2025-06,757
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,previous_month,2026-05,109
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,current_month,2026-06,135
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,cum_current_year,2026-01..2026-06,716
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,same_month_last_year,2025-06,242
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,cum_last_year,2025-01..2025-06,1597
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,previous_month,2026-05,302
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,current_month,2026-06,301
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,cum_current_year,2026-01..2026-06,1756
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,same_month_last_year,2025-06,9
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,cum_last_year,2025-01..2025-06,52
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,same_month_last_year,2025-06,121
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,cum_last_year,2025-01..2025-06,753
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,previous_month,2026-05,134
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,current_month,2026-06,125
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,cum_current_year,2026-01..2026-06,759
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,same_month_last_year,2025-06,41
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,cum_last_year,2025-01..2025-06,277
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,previous_month,2026-05,62
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,current_month,2026-06,41
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,cum_current_year,2026-01..2026-06,311
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,same_month_last_year,2025-06,246
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,cum_last_year,2025-01..2025-06,1606
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,previous_month,2026-05,236
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,current_month,2026-06,253
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,cum_current_year,2026-01..2026-06,1532
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,same_month_last_year,2025-06,19
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,cum_last_year,2025-01..2025-06,75
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,previous_month,2026-05,67
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,current_month,2026-06,127
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,cum_current_year,2026-01..2026-06,231
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,13,Wilayah Kerja Perairan,perairan,same_month_last_year,2025-06,172
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,13,Wilayah Kerja Perairan,perairan,cum_last_year,2025-01..2025-06,960
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,13,Wilayah Kerja Perairan,perairan,previous_month,2026-05,278
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,13,Wilayah Kerja Perairan,perairan,current_month,2026-06,276
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,13,Wilayah Kerja Perairan,perairan,cum_current_year,2026-01..2026-06,1668
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,same_month_last_year,2025-06,42
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,cum_last_year,2025-01..2025-06,327
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,previous_month,2026-05,45
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,current_month,2026-06,65
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,cum_current_year,2026-01..2026-06,349
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,same_month_last_year,2025-06,180
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,cum_last_year,2025-01..2025-06,1094
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,previous_month,2026-05,191
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,current_month,2026-06,245
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,cum_current_year,2026-01..2026-06,1239
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,16,Terminal Peti Kemas Batu Ampar,tpk_batu_ampar,same_month_last_year,2025-06,306
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,16,Terminal Peti Kemas Batu Ampar,tpk_batu_ampar,cum_last_year,2025-01..2025-06,1853
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,16,Terminal Peti Kemas Batu Ampar,tpk_batu_ampar,previous_month,2026-05,292
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,16,Terminal Peti Kemas Batu Ampar,tpk_batu_ampar,current_month,2026-06,298
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,cargo_calls,16,Terminal Peti Kemas Batu Ampar,tpk_batu_ampar,cum_current_year,2026-01..2026-06,1809
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,same_month_last_year,2025-06,2189
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,cum_last_year,2025-01..2025-06,12846
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,previous_month,2026-05,2207
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,current_month,2026-06,2157
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,cum_current_year,2026-01..2026-06,13221
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,same_month_last_year,2025-06,591
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,cum_last_year,2025-01..2025-06,3176
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,previous_month,2026-05,441
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,current_month,2026-06,454
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,cum_current_year,2026-01..2026-06,2547
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,same_month_last_year,2025-06,839
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,cum_last_year,2025-01..2025-06,5129
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,previous_month,2026-05,687
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,current_month,2026-06,713
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,cum_current_year,2026-01..2026-06,4518
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,4,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),pelni,same_month_last_year,2025-06,9
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,4,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),pelni,cum_last_year,2025-01..2025-06,62
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,4,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),pelni,previous_month,2026-05,9
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,4,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),pelni,current_month,2026-06,8
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,4,Terminal Umum Bintang Sembilan Sembilan Persada (PELNI),pelni,cum_current_year,2026-01..2026-06,60
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,same_month_last_year,2025-06,74
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,cum_last_year,2025-01..2025-06,440
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,previous_month,2026-05,59
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,current_month,2026-06,66
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,cum_current_year,2026-01..2026-06,396
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,same_month_last_year,2025-06,274
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,cum_last_year,2025-01..2025-06,1641
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,previous_month,2026-05,295
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,current_month,2026-06,279
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,cum_current_year,2026-01..2026-06,1564
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,same_month_last_year,2025-06,11
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,cum_last_year,2025-01..2025-06,1287
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,previous_month,2026-05,61
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,current_month,2026-06,53
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,cum_current_year,2026-01..2026-06,378
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,same_month_last_year,2025-06,1388
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,cum_last_year,2025-01..2025-06,7962
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,previous_month,2026-05,1466
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,current_month,2026-06,1424
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,cum_current_year,2026-01..2026-06,8419
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,same_month_last_year,2025-06,1019
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,cum_last_year,2025-01..2025-06,6023
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,previous_month,2026-05,1010
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,current_month,2026-06,990
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,cum_current_year,2026-01..2026-06,5978
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,10,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,gold_coast,same_month_last_year,2025-06,115
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,10,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,gold_coast,cum_last_year,2025-01..2025-06,380
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,10,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,gold_coast,previous_month,2026-05,172
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,10,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,gold_coast,current_month,2026-06,166
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,10,Terminal Khusus Penumpang Internasional Gold Coast Bengkong,gold_coast,cum_current_year,2026-01..2026-06,1214
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,11,Terminal Khusus Penumpang Internasional PT. Tritunas Sinar Benua (Ferry),tritunas_ferry,previous_month,2026-05,23
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,11,Terminal Khusus Penumpang Internasional PT. Tritunas Sinar Benua (Ferry),tritunas_ferry,current_month,2026-06,21
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,11,Terminal Khusus Penumpang Internasional PT. Tritunas Sinar Benua (Ferry),tritunas_ferry,cum_current_year,2026-01..2026-06,44
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,12,Terminal Khusus Penumpang Internasional PT. Tritunas Sinar Benua (Yacht),tritunas_yacht,previous_month,2026-05,14
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,12,Terminal Khusus Penumpang Internasional PT. Tritunas Sinar Benua (Yacht),tritunas_yacht,current_month,2026-06,16
+bpbatam_capaian_2026_jan-jun.pdf,transcribed,2026,6,passenger_calls,12,Terminal Khusus Penumpang Internasional PT. Tritunas Sinar Benua (Yacht),tritunas_yacht,cum_current_year,2026-01..2026-06,30
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,same_month_last_year,2025-04,678
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,cum_last_year,2025-01..2025-04,2616
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,previous_month,2026-03,652
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,current_month,2026-04,656
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,cum_current_year,2026-01..2026-04,2583
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,2,Terminal Umum Magcobar,magcobar,same_month_last_year,2025-04,19
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,2,Terminal Umum Magcobar,magcobar,cum_last_year,2025-01..2025-04,76
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,2,Terminal Umum Magcobar,magcobar,previous_month,2026-03,27
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,2,Terminal Umum Magcobar,magcobar,current_month,2026-04,24
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,2,Terminal Umum Magcobar,magcobar,cum_current_year,2026-01..2026-04,94
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,same_month_last_year,2025-04,135
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,cum_last_year,2025-01..2025-04,555
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,previous_month,2026-03,128
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,current_month,2026-04,132
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,cum_current_year,2026-01..2026-04,550
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,same_month_last_year,2025-04,157
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,cum_last_year,2025-01..2025-04,653
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,previous_month,2026-03,145
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,current_month,2026-04,163
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,cum_current_year,2026-01..2026-04,589
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,same_month_last_year,2025-04,162
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,cum_last_year,2025-01..2025-04,653
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,previous_month,2026-03,184
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,current_month,2026-04,211
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,cum_current_year,2026-01..2026-04,798
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,same_month_last_year,2025-04,127
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,cum_last_year,2025-01..2025-04,496
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,previous_month,2026-03,124
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,current_month,2026-04,112
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,cum_current_year,2026-01..2026-04,472
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,same_month_last_year,2025-04,243
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,cum_last_year,2025-01..2025-04,1086
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,previous_month,2026-03,270
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,current_month,2026-04,335
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,cum_current_year,2026-01..2026-04,1153
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,same_month_last_year,2025-04,6
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,cum_last_year,2025-01..2025-04,35
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,same_month_last_year,2025-04,119
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,cum_last_year,2025-01..2025-04,488
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,previous_month,2026-03,145
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,current_month,2026-04,120
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,cum_current_year,2026-01..2026-04,500
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,same_month_last_year,2025-04,38
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,cum_last_year,2025-01..2025-04,179
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,previous_month,2026-03,48
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,current_month,2026-04,37
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,cum_current_year,2026-01..2026-04,208
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,same_month_last_year,2025-04,229
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,cum_last_year,2025-01..2025-04,1063
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,previous_month,2026-03,255
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,current_month,2026-04,282
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,cum_current_year,2026-01..2026-04,1043
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,same_month_last_year,2025-04,12
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,cum_last_year,2025-01..2025-04,45
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,previous_month,2026-03,7
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,current_month,2026-04,13
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,cum_current_year,2026-01..2026-04,37
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,13,Wilayah Kerja Perairan,perairan,same_month_last_year,2025-04,155
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,13,Wilayah Kerja Perairan,perairan,cum_last_year,2025-01..2025-04,643
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,13,Wilayah Kerja Perairan,perairan,previous_month,2026-03,289
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,13,Wilayah Kerja Perairan,perairan,current_month,2026-04,299
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,13,Wilayah Kerja Perairan,perairan,cum_current_year,2026-01..2026-04,1114
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,same_month_last_year,2025-04,65
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,cum_last_year,2025-01..2025-04,219
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,previous_month,2026-03,87
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,current_month,2026-04,60
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,cum_current_year,2026-01..2026-04,239
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,same_month_last_year,2025-04,163
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,cum_last_year,2025-01..2025-04,707
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,previous_month,2026-03,194
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,current_month,2026-04,204
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,cum_current_year,2026-01..2026-04,803
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,same_month_last_year,2025-04,2127
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,cum_last_year,2025-01..2025-04,8494
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,previous_month,2026-03,2319
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,current_month,2026-04,1988
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,cum_current_year,2026-01..2026-04,8857
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,same_month_last_year,2025-04,587
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,cum_last_year,2025-01..2025-04,1979
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,previous_month,2026-03,434
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,current_month,2026-04,395
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,cum_current_year,2026-01..2026-04,1652
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,same_month_last_year,2025-04,949
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,cum_last_year,2025-01..2025-04,3482
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,previous_month,2026-03,913
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,current_month,2026-04,707
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,cum_current_year,2026-01..2026-04,3118
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,same_month_last_year,2025-04,11
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,cum_last_year,2025-01..2025-04,45
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,previous_month,2026-03,13
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,current_month,2026-04,10
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,cum_current_year,2026-01..2026-04,43
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,same_month_last_year,2025-04,69
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,cum_last_year,2025-01..2025-04,297
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,previous_month,2026-03,69
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,current_month,2026-04,56
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,cum_current_year,2026-01..2026-04,271
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,same_month_last_year,2025-04,271
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,cum_last_year,2025-01..2025-04,1081
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,previous_month,2026-03,273
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,current_month,2026-04,235
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,cum_current_year,2026-01..2026-04,990
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,same_month_last_year,2025-04,315
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,cum_last_year,2025-01..2025-04,1088
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,previous_month,2026-03,64
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,current_month,2026-04,83
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,cum_current_year,2026-01..2026-04,264
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,same_month_last_year,2025-04,1422
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,cum_last_year,2025-01..2025-04,5203
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,previous_month,2026-03,1553
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,current_month,2026-04,1352
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,cum_current_year,2026-01..2026-04,5529
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,same_month_last_year,2025-04,1007
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,cum_last_year,2025-01..2025-04,3970
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,previous_month,2026-03,1005
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,current_month,2026-04,966
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,cum_current_year,2026-01..2026-04,3978
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,same_month_last_year,2025-04,93
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,cum_last_year,2025-01..2025-04,144
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,previous_month,2026-03,226
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,current_month,2026-04,151
+bpbatam_kinerja_2026_jan-apr.pdf,transcribed,2026,4,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,cum_current_year,2026-01..2026-04,876
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,same_month_last_year,2025-02,647
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,cum_last_year,2025-01..2025-02,1269
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,previous_month,2026-01,685
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,current_month,2026-02,590
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,cum_current_year,2026-01..2026-02,1275
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,2,Terminal Umum Magcobar,magcobar,same_month_last_year,2025-02,20
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,2,Terminal Umum Magcobar,magcobar,cum_last_year,2025-01..2025-02,35
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,2,Terminal Umum Magcobar,magcobar,previous_month,2026-01,21
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,2,Terminal Umum Magcobar,magcobar,current_month,2026-02,22
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,2,Terminal Umum Magcobar,magcobar,cum_current_year,2026-01..2026-02,43
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,same_month_last_year,2025-02,139
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,cum_last_year,2025-01..2025-02,275
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,previous_month,2026-01,140
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,current_month,2026-02,150
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,cum_current_year,2026-01..2026-02,290
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,same_month_last_year,2025-02,160
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,cum_last_year,2025-01..2025-02,319
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,previous_month,2026-01,152
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,current_month,2026-02,129
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,cum_current_year,2026-01..2026-02,281
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,same_month_last_year,2025-02,190
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,cum_last_year,2025-01..2025-02,331
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,previous_month,2026-01,215
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,current_month,2026-02,188
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,cum_current_year,2026-01..2026-02,403
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,same_month_last_year,2025-02,126
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,cum_last_year,2025-01..2025-02,223
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,previous_month,2026-01,122
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,current_month,2026-02,114
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,cum_current_year,2026-01..2026-02,236
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,same_month_last_year,2025-02,291
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,cum_last_year,2025-01..2025-02,539
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,previous_month,2026-01,295
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,current_month,2026-02,253
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,cum_current_year,2026-01..2026-02,548
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,same_month_last_year,2025-02,18
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,cum_last_year,2025-01..2025-02,24
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,same_month_last_year,2025-02,121
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,cum_last_year,2025-01..2025-02,241
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,previous_month,2026-01,112
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,current_month,2026-02,123
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,cum_current_year,2026-01..2026-02,235
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,same_month_last_year,2025-02,44
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,cum_last_year,2025-01..2025-02,93
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,previous_month,2026-01,71
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,current_month,2026-02,52
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,cum_current_year,2026-01..2026-02,123
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,same_month_last_year,2025-02,241
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,cum_last_year,2025-01..2025-02,521
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,previous_month,2026-01,264
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,current_month,2026-02,242
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,cum_current_year,2026-01..2026-02,506
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,same_month_last_year,2025-02,15
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,cum_last_year,2025-01..2025-02,30
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,previous_month,2026-01,10
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,current_month,2026-02,7
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,cum_current_year,2026-01..2026-02,17
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,13,Wilayah Kerja Perairan,perairan,same_month_last_year,2025-02,171
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,13,Wilayah Kerja Perairan,perairan,cum_last_year,2025-01..2025-02,335
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,13,Wilayah Kerja Perairan,perairan,previous_month,2026-01,265
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,13,Wilayah Kerja Perairan,perairan,current_month,2026-02,261
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,13,Wilayah Kerja Perairan,perairan,cum_current_year,2026-01..2026-02,526
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,same_month_last_year,2025-02,55
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,cum_last_year,2025-01..2025-02,98
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,previous_month,2026-01,50
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,current_month,2026-02,42
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,cum_current_year,2026-01..2026-02,92
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,same_month_last_year,2025-02,167
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,cum_last_year,2025-01..2025-02,357
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,previous_month,2026-01,200
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,current_month,2026-02,205
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,cum_current_year,2026-01..2026-02,405
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,same_month_last_year,2025-02,2006
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,cum_last_year,2025-01..2025-02,4209
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,previous_month,2026-01,2387
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,current_month,2026-02,2163
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,cum_current_year,2026-01..2026-02,4550
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,same_month_last_year,2025-02,530
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,cum_last_year,2025-01..2025-02,959
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,previous_month,2026-01,430
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,current_month,2026-02,393
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,cum_current_year,2026-01..2026-02,823
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,same_month_last_year,2025-02,751
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,cum_last_year,2025-01..2025-02,1621
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,previous_month,2026-01,767
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,current_month,2026-02,731
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,cum_current_year,2026-01..2026-02,1498
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,same_month_last_year,2025-02,8
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,cum_last_year,2025-01..2025-02,18
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,previous_month,2026-01,12
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,current_month,2026-02,8
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,cum_current_year,2026-01..2026-02,20
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,same_month_last_year,2025-02,71
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,cum_last_year,2025-01..2025-02,153
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,previous_month,2026-01,76
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,current_month,2026-02,70
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,cum_current_year,2026-01..2026-02,146
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,same_month_last_year,2025-02,466
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,cum_last_year,2025-01..2025-02,953
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,previous_month,2026-01,251
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,current_month,2026-02,231
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,cum_current_year,2026-01..2026-02,482
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,same_month_last_year,2025-02,253
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,cum_last_year,2025-01..2025-02,458
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,previous_month,2026-01,48
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,current_month,2026-02,69
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,cum_current_year,2026-01..2026-02,117
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,same_month_last_year,2025-02,1178
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,cum_last_year,2025-01..2025-02,2502
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,previous_month,2026-01,1375
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,current_month,2026-02,1249
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,cum_current_year,2026-01..2026-02,2624
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,9,Terminal Umum Penumpang Internasional dan Domestik Harbour Bay,harbour_bay,same_month_last_year,2025-02,943
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,9,Terminal Umum Penumpang Internasional dan Domestik Harbour Bay,harbour_bay,cum_last_year,2025-01..2025-02,1935
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,9,Terminal Umum Penumpang Internasional dan Domestik Harbour Bay,harbour_bay,previous_month,2026-01,1044
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,9,Terminal Umum Penumpang Internasional dan Domestik Harbour Bay,harbour_bay,current_month,2026-02,963
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,9,Terminal Umum Penumpang Internasional dan Domestik Harbour Bay,harbour_bay,cum_current_year,2026-01..2026-02,2007
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,same_month_last_year,2025-02,18
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,cum_last_year,2025-01..2025-02,18
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,previous_month,2026-01,250
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,current_month,2026-02,249
+bpbatam_kinerja_2026_jan-feb.pdf,transcribed,2026,2,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,cum_current_year,2026-01..2026-02,499
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,same_month_last_year,2025-03,669
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,cum_last_year,2025-01..2025-03,1938
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,previous_month,2026-02,590
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,current_month,2026-03,652
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,cum_current_year,2026-01..2026-03,1927
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,2,Terminal Umum Magcobar,magcobar,same_month_last_year,2025-03,22
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,2,Terminal Umum Magcobar,magcobar,cum_last_year,2025-01..2025-03,57
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,2,Terminal Umum Magcobar,magcobar,previous_month,2026-02,22
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,2,Terminal Umum Magcobar,magcobar,current_month,2026-03,27
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,2,Terminal Umum Magcobar,magcobar,cum_current_year,2026-01..2026-03,70
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,same_month_last_year,2025-03,145
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,cum_last_year,2025-01..2025-03,420
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,previous_month,2026-02,150
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,current_month,2026-03,128
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,cum_current_year,2026-01..2026-03,418
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,same_month_last_year,2025-03,177
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,cum_last_year,2025-01..2025-03,496
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,previous_month,2026-02,129
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,current_month,2026-03,145
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,cum_current_year,2026-01..2026-03,426
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,same_month_last_year,2025-03,160
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,cum_last_year,2025-01..2025-03,491
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,previous_month,2026-02,188
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,current_month,2026-03,184
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,cum_current_year,2026-01..2026-03,587
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,same_month_last_year,2025-03,146
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,cum_last_year,2025-01..2025-03,369
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,previous_month,2026-02,114
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,current_month,2026-03,124
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,cum_current_year,2026-01..2026-03,360
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,same_month_last_year,2025-03,304
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,cum_last_year,2025-01..2025-03,843
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,previous_month,2026-02,253
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,current_month,2026-03,270
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,cum_current_year,2026-01..2026-03,818
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,same_month_last_year,2025-03,5
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,cum_last_year,2025-01..2025-03,29
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,same_month_last_year,2025-03,128
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,cum_last_year,2025-01..2025-03,369
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,previous_month,2026-02,123
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,current_month,2026-03,145
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,cum_current_year,2026-01..2026-03,380
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,same_month_last_year,2025-03,48
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,cum_last_year,2025-01..2025-03,141
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,previous_month,2026-02,52
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,current_month,2026-03,48
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,cum_current_year,2026-01..2026-03,171
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,same_month_last_year,2025-03,313
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,cum_last_year,2025-01..2025-03,834
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,previous_month,2026-02,242
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,current_month,2026-03,255
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,cum_current_year,2026-01..2026-03,761
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,same_month_last_year,2025-03,3
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,cum_last_year,2025-01..2025-03,33
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,previous_month,2026-02,7
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,current_month,2026-03,7
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,cum_current_year,2026-01..2026-03,24
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,13,Wilayah Kerja Perairan,perairan,same_month_last_year,2025-03,153
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,13,Wilayah Kerja Perairan,perairan,cum_last_year,2025-01..2025-03,488
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,13,Wilayah Kerja Perairan,perairan,previous_month,2026-02,261
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,13,Wilayah Kerja Perairan,perairan,current_month,2026-03,289
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,13,Wilayah Kerja Perairan,perairan,cum_current_year,2026-01..2026-03,815
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,same_month_last_year,2025-03,56
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,cum_last_year,2025-01..2025-03,154
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,previous_month,2026-02,42
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,current_month,2026-03,87
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,cum_current_year,2026-01..2026-03,179
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,same_month_last_year,2025-03,187
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,cum_last_year,2025-01..2025-03,544
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,previous_month,2026-02,205
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,current_month,2026-03,194
+bpbatam_kinerja_2026_jan-mar.pdf,transcribed,2026,3,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,cum_current_year,2026-01..2026-03,599
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,same_month_last_year,2025-05,683
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,cum_last_year,2025-01..2025-05,3299
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,previous_month,2026-04,656
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,current_month,2026-05,639
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,cum_current_year,2026-01..2026-05,3222
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,2,Terminal Umum Magcobar,magcobar,same_month_last_year,2025-05,22
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,2,Terminal Umum Magcobar,magcobar,cum_last_year,2025-01..2025-05,98
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,2,Terminal Umum Magcobar,magcobar,previous_month,2026-04,24
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,2,Terminal Umum Magcobar,magcobar,current_month,2026-05,24
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,2,Terminal Umum Magcobar,magcobar,cum_current_year,2026-01..2026-05,118
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,same_month_last_year,2025-05,155
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,cum_last_year,2025-01..2025-05,710
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,previous_month,2026-04,132
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,current_month,2026-05,130
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,cum_current_year,2026-01..2026-05,680
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,same_month_last_year,2025-05,200
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,cum_last_year,2025-01..2025-05,853
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,previous_month,2026-04,163
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,current_month,2026-05,169
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,cum_current_year,2026-01..2026-05,758
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,same_month_last_year,2025-05,186
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,cum_last_year,2025-01..2025-05,839
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,previous_month,2026-04,211
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,current_month,2026-05,214
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,cum_current_year,2026-01..2026-05,1012
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,same_month_last_year,2025-05,133
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,cum_last_year,2025-01..2025-05,629
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,previous_month,2026-04,112
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,current_month,2026-05,109
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,cum_current_year,2026-01..2026-05,581
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,same_month_last_year,2025-05,269
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,cum_last_year,2025-01..2025-05,1355
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,previous_month,2026-04,335
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,current_month,2026-05,302
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,cum_current_year,2026-01..2026-05,1455
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,same_month_last_year,2025-05,8
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,cum_last_year,2025-01..2025-05,43
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,same_month_last_year,2025-05,144
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,cum_last_year,2025-01..2025-05,632
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,previous_month,2026-04,120
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,current_month,2026-05,134
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,cum_current_year,2026-01..2026-05,634
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,same_month_last_year,2025-05,57
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,cum_last_year,2025-01..2025-05,236
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,previous_month,2026-04,37
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,current_month,2026-05,62
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,cum_current_year,2026-01..2026-05,270
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,same_month_last_year,2025-05,297
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,cum_last_year,2025-01..2025-05,1360
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,previous_month,2026-04,282
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,current_month,2026-05,236
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,cum_current_year,2026-01..2026-05,1279
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,same_month_last_year,2025-05,11
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,cum_last_year,2025-01..2025-05,56
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,previous_month,2026-04,13
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,current_month,2026-05,66
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,cum_current_year,2026-01..2026-05,103
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,13,Wilayah Kerja Perairan,perairan,same_month_last_year,2025-05,145
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,13,Wilayah Kerja Perairan,perairan,cum_last_year,2025-01..2025-05,788
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,13,Wilayah Kerja Perairan,perairan,previous_month,2026-04,299
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,13,Wilayah Kerja Perairan,perairan,current_month,2026-05,278
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,13,Wilayah Kerja Perairan,perairan,cum_current_year,2026-01..2026-05,1392
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,same_month_last_year,2025-05,66
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,cum_last_year,2025-01..2025-05,285
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,previous_month,2026-04,60
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,current_month,2026-05,45
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,cum_current_year,2026-01..2026-05,284
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,same_month_last_year,2025-05,207
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,cum_last_year,2025-01..2025-05,914
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,previous_month,2026-04,204
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,current_month,2026-05,191
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,cum_current_year,2026-01..2026-05,994
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,same_month_last_year,2025-05,2163
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,cum_last_year,2025-01..2025-05,10657
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,previous_month,2026-04,1988
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,current_month,2026-05,2207
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,cum_current_year,2026-01..2026-05,11064
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,same_month_last_year,2025-05,606
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,cum_last_year,2025-01..2025-05,2585
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,previous_month,2026-04,395
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,current_month,2026-05,441
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,cum_current_year,2026-01..2026-05,2093
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,same_month_last_year,2025-05,808
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,cum_last_year,2025-01..2025-05,4290
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,previous_month,2026-04,707
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,current_month,2026-05,687
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,cum_current_year,2026-01..2026-05,3805
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,same_month_last_year,2025-05,8
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,cum_last_year,2025-01..2025-05,53
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,previous_month,2026-04,10
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,current_month,2026-05,9
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,4,Terminal Umum Bintang 99 Persada (PELNI),pelni,cum_current_year,2026-01..2026-05,52
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,same_month_last_year,2025-05,69
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,cum_last_year,2025-01..2025-05,366
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,previous_month,2026-04,56
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,current_month,2026-05,59
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,cum_current_year,2026-01..2026-05,330
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,same_month_last_year,2025-05,286
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,cum_last_year,2025-01..2025-05,1367
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,previous_month,2026-04,235
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,current_month,2026-05,295
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,cum_current_year,2026-01..2026-05,1285
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,same_month_last_year,2025-05,188
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,cum_last_year,2025-01..2025-05,1276
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,previous_month,2026-04,83
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,current_month,2026-05,61
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,cum_current_year,2026-01..2026-05,325
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,same_month_last_year,2025-05,1371
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,cum_last_year,2025-01..2025-05,6574
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,previous_month,2026-04,1352
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,current_month,2026-05,1466
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,cum_current_year,2026-01..2026-05,6995
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,same_month_last_year,2025-05,1034
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,cum_last_year,2025-01..2025-05,5004
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,previous_month,2026-04,966
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,current_month,2026-05,1010
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,cum_current_year,2026-01..2026-05,4988
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,same_month_last_year,2025-05,121
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,cum_last_year,2025-01..2025-05,265
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,previous_month,2026-04,151
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,current_month,2026-05,172
+bpbatam_kinerja_2026_jan-mei.pdf,transcribed,2026,5,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,cum_current_year,2026-01..2026-05,1048
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,same_month_last_year,2025-01,622
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,previous_month,2025-12,704
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,1,Terminal Umum Batu Ampar,batu_ampar_umum,current_month,2026-01,685
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,2,Terminal Umum Magcobar,magcobar,same_month_last_year,2025-01,15
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,2,Terminal Umum Magcobar,magcobar,previous_month,2025-12,25
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,2,Terminal Umum Magcobar,magcobar,current_month,2026-01,21
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,same_month_last_year,2025-01,136
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,previous_month,2025-12,138
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,3,Terminal Umum Sekupang,sekupang_umum,current_month,2026-01,140
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,same_month_last_year,2025-01,159
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,previous_month,2025-12,147
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,4,Terminal Umum Roro Sekupang,roro_sekupang,current_month,2026-01,152
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,same_month_last_year,2025-01,141
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,previous_month,2025-12,232
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,5,Tersus di Kawasan Industri Maritim Sekupang Sektor 1 dan 6,kim_sekupang_1_6,current_month,2026-01,215
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,same_month_last_year,2025-01,97
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,previous_month,2025-12,130
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,6,Tersus di Kawasan Industri Maritim Sekupang Sektor 2,kim_sekupang_2,current_month,2026-01,122
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,same_month_last_year,2025-01,248
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,previous_month,2025-12,333
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,7,"Tersus di Kawasan Industri Maritim Sekupang Sektor 3,4,5",kim_sekupang_3_5,current_month,2026-01,295
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,8,Tersus di Kawasan Industri Maritim Nongsa - Batam Center,kim_nongsa_batam_center,same_month_last_year,2025-01,6
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,same_month_last_year,2025-01,120
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,previous_month,2025-12,135
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,9,Terminal Umum Curah Cair Kabil,curah_cair_kabil,current_month,2026-01,112
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,same_month_last_year,2025-01,49
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,previous_month,2025-12,71
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,10,Terminal Umum Sarana Citra Nusa Kabil,citra_nusa_kabil,current_month,2026-01,71
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,same_month_last_year,2025-01,280
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,previous_month,2025-12,299
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,11,Tersus di Kawasan Industri Maritim Kabil,kim_kabil,current_month,2026-01,264
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,same_month_last_year,2025-01,15
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,previous_month,2025-12,10
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,12,Wilayah Kerja Rempang Galang,rempang_galang,current_month,2026-01,10
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,13,Wilayah Kerja Perairan,perairan,same_month_last_year,2025-01,164
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,13,Wilayah Kerja Perairan,perairan,previous_month,2025-12,266
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,13,Wilayah Kerja Perairan,perairan,current_month,2026-01,265
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,same_month_last_year,2025-01,43
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,previous_month,2025-12,68
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,14,Tersus di Kawasan Industri Martitim Batu Ampar,kim_batu_ampar,current_month,2026-01,50
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,same_month_last_year,2025-01,190
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,previous_month,2025-12,253
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,cargo_calls,15,Terminal Umum Bintang Sembilan-Sembilan,bintang_99,current_month,2026-01,200
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,same_month_last_year,2025-01,2203
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,previous_month,2025-12,2402
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,1,Terminal Umum Penumpang Internasional Batam Centre,batam_centre_intl,current_month,2026-01,2387
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,same_month_last_year,2025-01,438
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,previous_month,2025-12,440
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,2,Terminal Umum Penumpang Internasional Sekupang,sekupang_intl,current_month,2026-01,430
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,same_month_last_year,2025-01,870
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,previous_month,2025-12,752
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,3,Terminal Umum Penumpang Domestik Sekupang,sekupang_dom,current_month,2026-01,767
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,4,Terminal Umum Batu Ampar (PELNI),pelni,same_month_last_year,2025-01,13
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,4,Terminal Umum Batu Ampar (PELNI),pelni,previous_month,2025-12,13
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,4,Terminal Umum Batu Ampar (PELNI),pelni,current_month,2026-01,12
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,same_month_last_year,2025-01,82
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,previous_month,2025-12,86
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,5,Terminal Khusus Penumpang Internasional Teluk Senimba,teluk_senimba,current_month,2026-01,76
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,same_month_last_year,2025-01,278
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,previous_month,2025-12,245
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,6,Terminal Khusus Penumpang Internasional Nongsa (Ferry),nongsa_ferry,current_month,2026-01,251
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,same_month_last_year,2025-01,205
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,previous_month,2025-12,64
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,7,Terminal Khusus Penumpang Internasional Nongsa (Yacht),nongsa_yacht,current_month,2026-01,48
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,same_month_last_year,2025-01,1324
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,previous_month,2025-12,1404
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,8,Terminal Umum Penumpang Domestik Telaga Punggur,telaga_punggur,current_month,2026-01,1375
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,same_month_last_year,2025-01,992
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,previous_month,2025-12,1091
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,9,Terminal Khusus Penumpang Internasional Harbour Bay,harbour_bay,current_month,2026-01,1044
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,previous_month,2025-12,218
+bpbatam_kinerja_2026_jan.pdf,transcribed,2026,1,passenger_calls,10,Terminal Khusus Gold Coast,gold_coast,current_month,2026-01,250

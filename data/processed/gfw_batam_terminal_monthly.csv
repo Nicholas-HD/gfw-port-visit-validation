@@ -1,0 +1,918 @@
+month,facility_name,facility_match_quality,ships,n_events
+2021-01,Batam Centre,Tunggal,passenger,82
+2021-01,Batu Ampar,Jelas,non_passenger,3
+2021-01,Batu Ampar,Jelas,passenger,1
+2021-01,Batu Ampar,Tunggal,non_passenger,235
+2021-01,Batu Ampar,Tunggal,passenger,28
+2021-01,Harbour Bay,Jelas,non_passenger,3
+2021-01,Harbour Bay,Jelas,passenger,1
+2021-01,Sekupang,Jelas,non_passenger,2
+2021-01,Sekupang,Jelas,passenger,5
+2021-01,Sekupang,Tunggal,non_passenger,15
+2021-01,Sekupang,Tunggal,passenger,39
+2021-01,Telaga Punggur,Ambigu,non_passenger,1
+2021-01,Telaga Punggur,Tunggal,non_passenger,32
+2021-01,Telaga Punggur,Tunggal,passenger,57
+2021-02,Batam Centre,Tunggal,passenger,71
+2021-02,Batu Ampar,Jelas,non_passenger,2
+2021-02,Batu Ampar,Tunggal,non_passenger,198
+2021-02,Batu Ampar,Tunggal,passenger,19
+2021-02,Harbour Bay,Jelas,non_passenger,2
+2021-02,Harbour Bay,Jelas,passenger,1
+2021-02,Kabil (Citranusa) Port,Tunggal,non_passenger,2
+2021-02,Sekupang,Jelas,non_passenger,2
+2021-02,Sekupang,Jelas,passenger,7
+2021-02,Sekupang,Tunggal,non_passenger,12
+2021-02,Sekupang,Tunggal,passenger,46
+2021-02,Telaga Punggur,Ambigu,non_passenger,1
+2021-02,Telaga Punggur,Tunggal,non_passenger,27
+2021-02,Telaga Punggur,Tunggal,passenger,48
+2021-03,Batam Centre,Tunggal,passenger,82
+2021-03,Batu Ampar,Jelas,non_passenger,7
+2021-03,Batu Ampar,Jelas,passenger,1
+2021-03,Batu Ampar,Tunggal,non_passenger,231
+2021-03,Batu Ampar,Tunggal,passenger,29
+2021-03,Harbour Bay,Jelas,non_passenger,3
+2021-03,Harbour Bay,Jelas,passenger,10
+2021-03,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2021-03,Sekupang,Jelas,non_passenger,6
+2021-03,Sekupang,Jelas,passenger,8
+2021-03,Sekupang,Tunggal,non_passenger,4
+2021-03,Sekupang,Tunggal,passenger,56
+2021-03,Telaga Punggur,Ambigu,non_passenger,1
+2021-03,Telaga Punggur,Tunggal,non_passenger,14
+2021-03,Telaga Punggur,Tunggal,passenger,40
+2021-04,Batam Centre,Tunggal,passenger,94
+2021-04,Batu Ampar,Jelas,non_passenger,4
+2021-04,Batu Ampar,Jelas,passenger,1
+2021-04,Batu Ampar,Tunggal,non_passenger,230
+2021-04,Batu Ampar,Tunggal,passenger,21
+2021-04,Harbour Bay,Jelas,passenger,5
+2021-04,Sekupang,Jelas,non_passenger,15
+2021-04,Sekupang,Jelas,passenger,3
+2021-04,Sekupang,Tunggal,non_passenger,3
+2021-04,Sekupang,Tunggal,passenger,52
+2021-04,Telaga Punggur,Tunggal,non_passenger,15
+2021-04,Telaga Punggur,Tunggal,passenger,52
+2021-05,Batam Centre,Tunggal,passenger,90
+2021-05,Batu Ampar,Jelas,non_passenger,2
+2021-05,Batu Ampar,Tunggal,non_passenger,256
+2021-05,Batu Ampar,Tunggal,passenger,33
+2021-05,Harbour Bay,Jelas,non_passenger,1
+2021-05,Harbour Bay,Jelas,passenger,1
+2021-05,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2021-05,Sekupang,Jelas,non_passenger,16
+2021-05,Sekupang,Tunggal,non_passenger,9
+2021-05,Sekupang,Tunggal,passenger,28
+2021-05,Telaga Punggur,Ambigu,non_passenger,1
+2021-05,Telaga Punggur,Tunggal,non_passenger,18
+2021-05,Telaga Punggur,Tunggal,passenger,39
+2021-06,Batam Centre,Tunggal,passenger,84
+2021-06,Batu Ampar,Jelas,non_passenger,8
+2021-06,Batu Ampar,Jelas,passenger,1
+2021-06,Batu Ampar,Tunggal,non_passenger,243
+2021-06,Batu Ampar,Tunggal,passenger,26
+2021-06,Harbour Bay,Jelas,non_passenger,4
+2021-06,Harbour Bay,Jelas,passenger,10
+2021-06,Kabil (Citranusa) Port,Tunggal,non_passenger,3
+2021-06,Sekupang,Jelas,non_passenger,7
+2021-06,Sekupang,Tunggal,non_passenger,13
+2021-06,Sekupang,Tunggal,passenger,51
+2021-06,Telaga Punggur,Tunggal,non_passenger,42
+2021-06,Telaga Punggur,Tunggal,passenger,63
+2021-07,Batam Centre,Tunggal,non_passenger,2
+2021-07,Batam Centre,Tunggal,passenger,84
+2021-07,Batu Ampar,Jelas,non_passenger,1
+2021-07,Batu Ampar,Tunggal,non_passenger,207
+2021-07,Batu Ampar,Tunggal,passenger,34
+2021-07,Harbour Bay,Jelas,non_passenger,2
+2021-07,Harbour Bay,Jelas,passenger,8
+2021-07,Sekupang,Jelas,non_passenger,7
+2021-07,Sekupang,Jelas,passenger,1
+2021-07,Sekupang,Tunggal,non_passenger,11
+2021-07,Sekupang,Tunggal,passenger,17
+2021-07,Telaga Punggur,Ambigu,non_passenger,3
+2021-07,Telaga Punggur,Tunggal,non_passenger,14
+2021-07,Telaga Punggur,Tunggal,passenger,22
+2021-08,Batam Centre,Tunggal,passenger,89
+2021-08,Batu Ampar,Jelas,non_passenger,4
+2021-08,Batu Ampar,Tunggal,non_passenger,236
+2021-08,Batu Ampar,Tunggal,passenger,31
+2021-08,Harbour Bay,Jelas,non_passenger,4
+2021-08,Harbour Bay,Jelas,passenger,1
+2021-08,Kabil (Citranusa) Port,Tunggal,non_passenger,2
+2021-08,Sekupang,Jelas,non_passenger,3
+2021-08,Sekupang,Jelas,passenger,2
+2021-08,Sekupang,Tunggal,non_passenger,4
+2021-08,Sekupang,Tunggal,passenger,21
+2021-08,Telaga Punggur,Ambigu,non_passenger,1
+2021-08,Telaga Punggur,Tunggal,non_passenger,22
+2021-08,Telaga Punggur,Tunggal,passenger,20
+2021-09,Batam Centre,Tunggal,non_passenger,1
+2021-09,Batam Centre,Tunggal,passenger,83
+2021-09,Batu Ampar,Jelas,non_passenger,4
+2021-09,Batu Ampar,Tunggal,non_passenger,202
+2021-09,Batu Ampar,Tunggal,passenger,18
+2021-09,Harbour Bay,Jelas,non_passenger,5
+2021-09,Harbour Bay,Jelas,passenger,2
+2021-09,Sekupang,Jelas,non_passenger,3
+2021-09,Sekupang,Tunggal,non_passenger,4
+2021-09,Sekupang,Tunggal,passenger,14
+2021-09,Telaga Punggur,Ambigu,non_passenger,1
+2021-09,Telaga Punggur,Tunggal,non_passenger,19
+2021-09,Telaga Punggur,Tunggal,passenger,17
+2021-10,Batam Centre,Tunggal,non_passenger,2
+2021-10,Batam Centre,Tunggal,passenger,84
+2021-10,Batu Ampar,Jelas,non_passenger,5
+2021-10,Batu Ampar,Tunggal,non_passenger,251
+2021-10,Batu Ampar,Tunggal,passenger,20
+2021-10,Harbour Bay,Jelas,non_passenger,3
+2021-10,Harbour Bay,Jelas,passenger,4
+2021-10,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2021-10,Sekupang,Jelas,non_passenger,3
+2021-10,Sekupang,Jelas,passenger,2
+2021-10,Sekupang,Tunggal,non_passenger,2
+2021-10,Sekupang,Tunggal,passenger,11
+2021-10,Telaga Punggur,Ambigu,non_passenger,1
+2021-10,Telaga Punggur,Ambigu,passenger,1
+2021-10,Telaga Punggur,Tunggal,non_passenger,24
+2021-10,Telaga Punggur,Tunggal,passenger,46
+2021-11,Batam Centre,Tunggal,non_passenger,4
+2021-11,Batam Centre,Tunggal,passenger,91
+2021-11,Batu Ampar,Jelas,non_passenger,3
+2021-11,Batu Ampar,Tunggal,non_passenger,240
+2021-11,Batu Ampar,Tunggal,passenger,28
+2021-11,Harbour Bay,Jelas,non_passenger,5
+2021-11,Harbour Bay,Jelas,passenger,3
+2021-11,Sekupang,Jelas,non_passenger,8
+2021-11,Sekupang,Tunggal,non_passenger,7
+2021-11,Sekupang,Tunggal,passenger,5
+2021-11,Telaga Punggur,Ambigu,non_passenger,3
+2021-11,Telaga Punggur,Tunggal,non_passenger,19
+2021-11,Telaga Punggur,Tunggal,passenger,54
+2021-12,Batam Centre,Tunggal,passenger,105
+2021-12,Batu Ampar,Jelas,non_passenger,3
+2021-12,Batu Ampar,Jelas,passenger,1
+2021-12,Batu Ampar,Tunggal,non_passenger,261
+2021-12,Batu Ampar,Tunggal,passenger,16
+2021-12,Harbour Bay,Jelas,non_passenger,2
+2021-12,Harbour Bay,Jelas,passenger,1
+2021-12,Sekupang,Jelas,non_passenger,5
+2021-12,Sekupang,Jelas,passenger,2
+2021-12,Sekupang,Tunggal,non_passenger,4
+2021-12,Sekupang,Tunggal,passenger,22
+2021-12,Telaga Punggur,Tunggal,non_passenger,118
+2021-12,Telaga Punggur,Tunggal,passenger,308
+2022-01,Batam Centre,Tunggal,passenger,90
+2022-01,Batu Ampar,Jelas,non_passenger,7
+2022-01,Batu Ampar,Jelas,passenger,2
+2022-01,Batu Ampar,Tunggal,non_passenger,231
+2022-01,Batu Ampar,Tunggal,passenger,17
+2022-01,Harbour Bay,Jelas,non_passenger,2
+2022-01,Harbour Bay,Jelas,passenger,4
+2022-01,Kabil (Citranusa) Port,Tunggal,non_passenger,4
+2022-01,Sekupang,Jelas,non_passenger,1
+2022-01,Sekupang,Jelas,passenger,4
+2022-01,Sekupang,Tunggal,non_passenger,9
+2022-01,Sekupang,Tunggal,passenger,25
+2022-01,Telaga Punggur,Ambigu,non_passenger,2
+2022-01,Telaga Punggur,Tunggal,non_passenger,87
+2022-01,Telaga Punggur,Tunggal,passenger,327
+2022-02,Batam Centre,Tunggal,passenger,85
+2022-02,Batu Ampar,Jelas,non_passenger,3
+2022-02,Batu Ampar,Tunggal,non_passenger,222
+2022-02,Batu Ampar,Tunggal,passenger,15
+2022-02,Harbour Bay,Jelas,non_passenger,2
+2022-02,Harbour Bay,Jelas,passenger,3
+2022-02,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2022-02,Sekupang,Tunggal,non_passenger,5
+2022-02,Sekupang,Tunggal,passenger,16
+2022-02,Telaga Punggur,Ambigu,non_passenger,1
+2022-02,Telaga Punggur,Tunggal,non_passenger,58
+2022-02,Telaga Punggur,Tunggal,passenger,305
+2022-03,Batam Centre,Tunggal,passenger,104
+2022-03,Batu Ampar,Jelas,non_passenger,6
+2022-03,Batu Ampar,Jelas,passenger,3
+2022-03,Batu Ampar,Tunggal,non_passenger,250
+2022-03,Batu Ampar,Tunggal,passenger,20
+2022-03,Harbour Bay,Jelas,non_passenger,5
+2022-03,Harbour Bay,Jelas,passenger,2
+2022-03,Sekupang,Jelas,non_passenger,2
+2022-03,Sekupang,Jelas,passenger,5
+2022-03,Sekupang,Tunggal,non_passenger,11
+2022-03,Sekupang,Tunggal,passenger,27
+2022-03,Telaga Punggur,Ambigu,non_passenger,2
+2022-03,Telaga Punggur,Tunggal,non_passenger,84
+2022-03,Telaga Punggur,Tunggal,passenger,280
+2022-04,Batam Centre,Tunggal,non_passenger,11
+2022-04,Batam Centre,Tunggal,passenger,302
+2022-04,Batu Ampar,Jelas,non_passenger,7
+2022-04,Batu Ampar,Tunggal,non_passenger,273
+2022-04,Batu Ampar,Tunggal,passenger,63
+2022-04,Harbour Bay,Jelas,non_passenger,3
+2022-04,Harbour Bay,Jelas,passenger,2
+2022-04,Sekupang,Jelas,non_passenger,1
+2022-04,Sekupang,Jelas,passenger,2
+2022-04,Sekupang,Tunggal,non_passenger,5
+2022-04,Sekupang,Tunggal,passenger,18
+2022-04,Telaga Punggur,Ambigu,non_passenger,6
+2022-04,Telaga Punggur,Tunggal,non_passenger,92
+2022-04,Telaga Punggur,Tunggal,passenger,302
+2022-05,Batam Centre,Tunggal,non_passenger,34
+2022-05,Batam Centre,Tunggal,passenger,389
+2022-05,Batu Ampar,Jelas,non_passenger,5
+2022-05,Batu Ampar,Jelas,passenger,2
+2022-05,Batu Ampar,Tunggal,non_passenger,217
+2022-05,Batu Ampar,Tunggal,passenger,95
+2022-05,Harbour Bay,Jelas,non_passenger,4
+2022-05,Harbour Bay,Jelas,passenger,5
+2022-05,Sekupang,Jelas,non_passenger,2
+2022-05,Sekupang,Jelas,passenger,2
+2022-05,Sekupang,Tunggal,non_passenger,6
+2022-05,Sekupang,Tunggal,passenger,24
+2022-05,Telaga Punggur,Ambigu,non_passenger,1
+2022-05,Telaga Punggur,Tunggal,non_passenger,98
+2022-05,Telaga Punggur,Tunggal,passenger,342
+2022-06,Batam Centre,Tunggal,non_passenger,63
+2022-06,Batam Centre,Tunggal,passenger,720
+2022-06,Batu Ampar,Jelas,non_passenger,10
+2022-06,Batu Ampar,Jelas,passenger,1
+2022-06,Batu Ampar,Tunggal,non_passenger,286
+2022-06,Batu Ampar,Tunggal,passenger,448
+2022-06,Harbour Bay,Jelas,non_passenger,3
+2022-06,Harbour Bay,Jelas,passenger,3
+2022-06,Sekupang,Jelas,non_passenger,1
+2022-06,Sekupang,Jelas,passenger,6
+2022-06,Sekupang,Tunggal,non_passenger,8
+2022-06,Sekupang,Tunggal,passenger,13
+2022-06,Telaga Punggur,Ambigu,non_passenger,1
+2022-06,Telaga Punggur,Tunggal,non_passenger,98
+2022-06,Telaga Punggur,Tunggal,passenger,355
+2022-07,Batam Centre,Tunggal,non_passenger,75
+2022-07,Batam Centre,Tunggal,passenger,1174
+2022-07,Batu Ampar,Jelas,non_passenger,6
+2022-07,Batu Ampar,Tunggal,non_passenger,248
+2022-07,Batu Ampar,Tunggal,passenger,828
+2022-07,Harbour Bay,Jelas,non_passenger,5
+2022-07,Harbour Bay,Jelas,passenger,6
+2022-07,Sekupang,Jelas,non_passenger,2
+2022-07,Sekupang,Jelas,passenger,5
+2022-07,Sekupang,Tunggal,non_passenger,10
+2022-07,Sekupang,Tunggal,passenger,18
+2022-07,Telaga Punggur,Ambigu,non_passenger,1
+2022-07,Telaga Punggur,Tunggal,non_passenger,93
+2022-07,Telaga Punggur,Tunggal,passenger,377
+2022-08,Batam Centre,Tunggal,non_passenger,79
+2022-08,Batam Centre,Tunggal,passenger,1159
+2022-08,Batu Ampar,Jelas,non_passenger,7
+2022-08,Batu Ampar,Jelas,passenger,1
+2022-08,Batu Ampar,Tunggal,non_passenger,251
+2022-08,Batu Ampar,Tunggal,passenger,818
+2022-08,Harbour Bay,Jelas,non_passenger,7
+2022-08,Harbour Bay,Jelas,passenger,10
+2022-08,Sekupang,Jelas,non_passenger,1
+2022-08,Sekupang,Jelas,passenger,9
+2022-08,Sekupang,Tunggal,non_passenger,11
+2022-08,Sekupang,Tunggal,passenger,25
+2022-08,Telaga Punggur,Ambigu,non_passenger,4
+2022-08,Telaga Punggur,Tunggal,non_passenger,112
+2022-08,Telaga Punggur,Tunggal,passenger,334
+2022-09,Batam Centre,Tunggal,non_passenger,65
+2022-09,Batam Centre,Tunggal,passenger,1126
+2022-09,Batu Ampar,Jelas,non_passenger,9
+2022-09,Batu Ampar,Tunggal,non_passenger,246
+2022-09,Batu Ampar,Tunggal,passenger,800
+2022-09,Harbour Bay,Jelas,non_passenger,5
+2022-09,Harbour Bay,Jelas,passenger,9
+2022-09,Sekupang,Jelas,non_passenger,2
+2022-09,Sekupang,Jelas,passenger,6
+2022-09,Sekupang,Tunggal,non_passenger,11
+2022-09,Sekupang,Tunggal,passenger,12
+2022-09,Telaga Punggur,Ambigu,non_passenger,6
+2022-09,Telaga Punggur,Tunggal,non_passenger,95
+2022-09,Telaga Punggur,Tunggal,passenger,345
+2022-10,Batam Centre,Tunggal,non_passenger,70
+2022-10,Batam Centre,Tunggal,passenger,1264
+2022-10,Batu Ampar,Jelas,non_passenger,11
+2022-10,Batu Ampar,Jelas,passenger,3
+2022-10,Batu Ampar,Tunggal,non_passenger,274
+2022-10,Batu Ampar,Tunggal,passenger,883
+2022-10,Harbour Bay,Jelas,non_passenger,5
+2022-10,Harbour Bay,Jelas,passenger,17
+2022-10,Sekupang,Jelas,non_passenger,5
+2022-10,Sekupang,Jelas,passenger,3
+2022-10,Sekupang,Tunggal,non_passenger,9
+2022-10,Sekupang,Tunggal,passenger,12
+2022-10,Telaga Punggur,Ambigu,non_passenger,3
+2022-10,Telaga Punggur,Tunggal,non_passenger,111
+2022-10,Telaga Punggur,Tunggal,passenger,402
+2022-11,Batam Centre,Tunggal,non_passenger,54
+2022-11,Batam Centre,Tunggal,passenger,1468
+2022-11,Batu Ampar,Jelas,non_passenger,5
+2022-11,Batu Ampar,Jelas,passenger,1
+2022-11,Batu Ampar,Tunggal,non_passenger,250
+2022-11,Batu Ampar,Tunggal,passenger,972
+2022-11,Harbour Bay,Jelas,non_passenger,5
+2022-11,Harbour Bay,Jelas,passenger,10
+2022-11,Sekupang,Jelas,non_passenger,3
+2022-11,Sekupang,Tunggal,non_passenger,9
+2022-11,Sekupang,Tunggal,passenger,16
+2022-11,Telaga Punggur,Ambigu,non_passenger,2
+2022-11,Telaga Punggur,Tunggal,non_passenger,126
+2022-11,Telaga Punggur,Tunggal,passenger,380
+2022-12,Batam Centre,Tunggal,non_passenger,54
+2022-12,Batam Centre,Tunggal,passenger,1544
+2022-12,Batu Ampar,Jelas,non_passenger,2
+2022-12,Batu Ampar,Jelas,passenger,1
+2022-12,Batu Ampar,Tunggal,non_passenger,255
+2022-12,Batu Ampar,Tunggal,passenger,1005
+2022-12,Harbour Bay,Jelas,non_passenger,3
+2022-12,Harbour Bay,Jelas,passenger,5
+2022-12,Sekupang,Jelas,non_passenger,2
+2022-12,Sekupang,Tunggal,non_passenger,9
+2022-12,Sekupang,Tunggal,passenger,15
+2022-12,Telaga Punggur,Ambigu,non_passenger,2
+2022-12,Telaga Punggur,Tunggal,non_passenger,94
+2022-12,Telaga Punggur,Tunggal,passenger,432
+2023-01,Batam Centre,Tunggal,non_passenger,65
+2023-01,Batam Centre,Tunggal,passenger,1555
+2023-01,Batu Ampar,Jelas,non_passenger,7
+2023-01,Batu Ampar,Tunggal,non_passenger,233
+2023-01,Batu Ampar,Tunggal,passenger,1006
+2023-01,Harbour Bay,Jelas,non_passenger,3
+2023-01,Harbour Bay,Jelas,passenger,2
+2023-01,Sekupang,Jelas,non_passenger,2
+2023-01,Sekupang,Tunggal,non_passenger,9
+2023-01,Sekupang,Tunggal,passenger,11
+2023-01,Telaga Punggur,Ambigu,non_passenger,1
+2023-01,Telaga Punggur,Tunggal,non_passenger,90
+2023-01,Telaga Punggur,Tunggal,passenger,402
+2023-02,Batam Centre,Tunggal,non_passenger,41
+2023-02,Batam Centre,Tunggal,passenger,1328
+2023-02,Batu Ampar,Jelas,non_passenger,6
+2023-02,Batu Ampar,Tunggal,non_passenger,199
+2023-02,Batu Ampar,Tunggal,passenger,787
+2023-02,Harbour Bay,Jelas,non_passenger,5
+2023-02,Harbour Bay,Jelas,passenger,4
+2023-02,Sekupang,Jelas,non_passenger,1
+2023-02,Sekupang,Jelas,passenger,1
+2023-02,Sekupang,Tunggal,non_passenger,12
+2023-02,Sekupang,Tunggal,passenger,9
+2023-02,Telaga Punggur,Ambigu,non_passenger,2
+2023-02,Telaga Punggur,Tunggal,non_passenger,93
+2023-02,Telaga Punggur,Tunggal,passenger,336
+2023-03,Batam Centre,Tunggal,non_passenger,61
+2023-03,Batam Centre,Tunggal,passenger,1562
+2023-03,Batu Ampar,Jelas,non_passenger,5
+2023-03,Batu Ampar,Tunggal,non_passenger,255
+2023-03,Batu Ampar,Tunggal,passenger,929
+2023-03,Harbour Bay,Jelas,non_passenger,2
+2023-03,Harbour Bay,Jelas,passenger,1
+2023-03,Sekupang,Jelas,non_passenger,2
+2023-03,Sekupang,Jelas,passenger,2
+2023-03,Sekupang,Tunggal,non_passenger,11
+2023-03,Sekupang,Tunggal,passenger,5
+2023-03,Telaga Punggur,Ambigu,non_passenger,1
+2023-03,Telaga Punggur,Tunggal,non_passenger,81
+2023-03,Telaga Punggur,Tunggal,passenger,353
+2023-04,Batam Centre,Tunggal,non_passenger,61
+2023-04,Batam Centre,Tunggal,passenger,1559
+2023-04,Batu Ampar,Jelas,non_passenger,3
+2023-04,Batu Ampar,Tunggal,non_passenger,240
+2023-04,Batu Ampar,Tunggal,passenger,1022
+2023-04,Harbour Bay,Jelas,non_passenger,3
+2023-04,Harbour Bay,Jelas,passenger,4
+2023-04,Sekupang,Jelas,non_passenger,1
+2023-04,Sekupang,Jelas,passenger,1
+2023-04,Sekupang,Tunggal,non_passenger,8
+2023-04,Sekupang,Tunggal,passenger,8
+2023-04,Telaga Punggur,Ambigu,non_passenger,2
+2023-04,Telaga Punggur,Tunggal,non_passenger,84
+2023-04,Telaga Punggur,Tunggal,passenger,431
+2023-05,Batam Centre,Tunggal,non_passenger,80
+2023-05,Batam Centre,Tunggal,passenger,1615
+2023-05,Batu Ampar,Jelas,non_passenger,12
+2023-05,Batu Ampar,Tunggal,non_passenger,239
+2023-05,Batu Ampar,Tunggal,passenger,1074
+2023-05,Harbour Bay,Jelas,non_passenger,3
+2023-05,Harbour Bay,Jelas,passenger,1
+2023-05,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2023-05,Sekupang,Jelas,non_passenger,2
+2023-05,Sekupang,Tunggal,non_passenger,4
+2023-05,Sekupang,Tunggal,passenger,13
+2023-05,Telaga Punggur,Tunggal,non_passenger,99
+2023-05,Telaga Punggur,Tunggal,passenger,398
+2023-06,Batam Centre,Tunggal,non_passenger,97
+2023-06,Batam Centre,Tunggal,passenger,1586
+2023-06,Batu Ampar,Jelas,non_passenger,4
+2023-06,Batu Ampar,Tunggal,non_passenger,249
+2023-06,Batu Ampar,Tunggal,passenger,989
+2023-06,Harbour Bay,Jelas,non_passenger,6
+2023-06,Harbour Bay,Jelas,passenger,4
+2023-06,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2023-06,Sekupang,Jelas,non_passenger,1
+2023-06,Sekupang,Jelas,passenger,1
+2023-06,Sekupang,Tunggal,non_passenger,7
+2023-06,Sekupang,Tunggal,passenger,12
+2023-06,Telaga Punggur,Tunggal,non_passenger,102
+2023-06,Telaga Punggur,Tunggal,passenger,346
+2023-07,Batam Centre,Tunggal,non_passenger,27
+2023-07,Batam Centre,Tunggal,passenger,1689
+2023-07,Batu Ampar,Jelas,non_passenger,6
+2023-07,Batu Ampar,Tunggal,non_passenger,240
+2023-07,Batu Ampar,Tunggal,passenger,1019
+2023-07,Harbour Bay,Jelas,non_passenger,8
+2023-07,Harbour Bay,Jelas,passenger,2
+2023-07,Sekupang,Jelas,non_passenger,1
+2023-07,Sekupang,Tunggal,non_passenger,7
+2023-07,Sekupang,Tunggal,passenger,9
+2023-07,Telaga Punggur,Ambigu,non_passenger,3
+2023-07,Telaga Punggur,Tunggal,non_passenger,109
+2023-07,Telaga Punggur,Tunggal,passenger,400
+2023-08,Batam Centre,Tunggal,non_passenger,71
+2023-08,Batam Centre,Tunggal,passenger,1648
+2023-08,Batu Ampar,Jelas,non_passenger,10
+2023-08,Batu Ampar,Tunggal,non_passenger,262
+2023-08,Batu Ampar,Tunggal,passenger,1002
+2023-08,Harbour Bay,Jelas,non_passenger,10
+2023-08,Harbour Bay,Jelas,passenger,3
+2023-08,Sekupang,Jelas,non_passenger,3
+2023-08,Sekupang,Tunggal,non_passenger,16
+2023-08,Sekupang,Tunggal,passenger,4
+2023-08,Telaga Punggur,Ambigu,non_passenger,2
+2023-08,Telaga Punggur,Tunggal,non_passenger,115
+2023-08,Telaga Punggur,Tunggal,passenger,352
+2023-09,Batam Centre,Tunggal,non_passenger,1
+2023-09,Batam Centre,Tunggal,passenger,1707
+2023-09,Batu Ampar,Jelas,non_passenger,5
+2023-09,Batu Ampar,Jelas,passenger,1
+2023-09,Batu Ampar,Tunggal,non_passenger,260
+2023-09,Batu Ampar,Tunggal,passenger,1067
+2023-09,Harbour Bay,Jelas,non_passenger,5
+2023-09,Harbour Bay,Jelas,passenger,3
+2023-09,Sekupang,Tunggal,non_passenger,7
+2023-09,Sekupang,Tunggal,passenger,2
+2023-09,Telaga Punggur,Ambigu,non_passenger,1
+2023-09,Telaga Punggur,Tunggal,non_passenger,121
+2023-09,Telaga Punggur,Tunggal,passenger,371
+2023-10,Batam Centre,Tunggal,non_passenger,34
+2023-10,Batam Centre,Tunggal,passenger,1710
+2023-10,Batu Ampar,Jelas,non_passenger,6
+2023-10,Batu Ampar,Jelas,passenger,3
+2023-10,Batu Ampar,Tunggal,non_passenger,264
+2023-10,Batu Ampar,Tunggal,passenger,1056
+2023-10,Harbour Bay,Jelas,non_passenger,11
+2023-10,Harbour Bay,Jelas,passenger,3
+2023-10,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2023-10,Sekupang,Tunggal,non_passenger,11
+2023-10,Sekupang,Tunggal,passenger,18
+2023-10,Telaga Punggur,Ambigu,non_passenger,1
+2023-10,Telaga Punggur,Tunggal,non_passenger,119
+2023-10,Telaga Punggur,Tunggal,passenger,391
+2023-11,Batam Centre,Tunggal,non_passenger,39
+2023-11,Batam Centre,Tunggal,passenger,1555
+2023-11,Batu Ampar,Jelas,non_passenger,6
+2023-11,Batu Ampar,Tunggal,non_passenger,258
+2023-11,Batu Ampar,Tunggal,passenger,976
+2023-11,Harbour Bay,Jelas,non_passenger,6
+2023-11,Harbour Bay,Jelas,passenger,4
+2023-11,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2023-11,Sekupang,Jelas,non_passenger,2
+2023-11,Sekupang,Jelas,passenger,3
+2023-11,Sekupang,Tunggal,non_passenger,8
+2023-11,Sekupang,Tunggal,passenger,10
+2023-11,Telaga Punggur,Ambigu,non_passenger,6
+2023-11,Telaga Punggur,Tunggal,non_passenger,97
+2023-11,Telaga Punggur,Tunggal,passenger,367
+2023-12,Batam Centre,Tunggal,non_passenger,39
+2023-12,Batam Centre,Tunggal,passenger,1922
+2023-12,Batu Ampar,Jelas,non_passenger,9
+2023-12,Batu Ampar,Jelas,passenger,3
+2023-12,Batu Ampar,Tunggal,non_passenger,291
+2023-12,Batu Ampar,Tunggal,passenger,1112
+2023-12,Harbour Bay,Jelas,non_passenger,6
+2023-12,Harbour Bay,Jelas,passenger,5
+2023-12,Sekupang,Jelas,non_passenger,1
+2023-12,Sekupang,Jelas,passenger,4
+2023-12,Sekupang,Tunggal,non_passenger,8
+2023-12,Sekupang,Tunggal,passenger,12
+2023-12,Telaga Punggur,Ambigu,non_passenger,2
+2023-12,Telaga Punggur,Tunggal,non_passenger,125
+2023-12,Telaga Punggur,Tunggal,passenger,388
+2024-01,Batam Centre,Tunggal,non_passenger,39
+2024-01,Batam Centre,Tunggal,passenger,1956
+2024-01,Batu Ampar,Jelas,non_passenger,6
+2024-01,Batu Ampar,Tunggal,non_passenger,294
+2024-01,Batu Ampar,Tunggal,passenger,956
+2024-01,Harbour Bay,Jelas,non_passenger,6
+2024-01,Harbour Bay,Jelas,passenger,3
+2024-01,Sekupang,Jelas,non_passenger,2
+2024-01,Sekupang,Jelas,passenger,5
+2024-01,Sekupang,Tunggal,non_passenger,13
+2024-01,Sekupang,Tunggal,passenger,7
+2024-01,Telaga Punggur,Ambigu,non_passenger,2
+2024-01,Telaga Punggur,Tunggal,non_passenger,109
+2024-01,Telaga Punggur,Tunggal,passenger,352
+2024-02,Batam Centre,Tunggal,non_passenger,54
+2024-02,Batam Centre,Tunggal,passenger,1893
+2024-02,Batu Ampar,Jelas,non_passenger,15
+2024-02,Batu Ampar,Tunggal,non_passenger,266
+2024-02,Batu Ampar,Tunggal,passenger,990
+2024-02,Harbour Bay,Jelas,non_passenger,6
+2024-02,Harbour Bay,Jelas,passenger,3
+2024-02,Sekupang,Jelas,non_passenger,3
+2024-02,Sekupang,Jelas,passenger,2
+2024-02,Sekupang,Tunggal,non_passenger,17
+2024-02,Sekupang,Tunggal,passenger,7
+2024-02,Telaga Punggur,Ambigu,non_passenger,4
+2024-02,Telaga Punggur,Tunggal,non_passenger,94
+2024-02,Telaga Punggur,Tunggal,passenger,228
+2024-03,Batam Centre,Tunggal,non_passenger,51
+2024-03,Batam Centre,Tunggal,passenger,1950
+2024-03,Batu Ampar,Jelas,non_passenger,10
+2024-03,Batu Ampar,Tunggal,non_passenger,313
+2024-03,Batu Ampar,Tunggal,passenger,1025
+2024-03,Harbour Bay,Jelas,non_passenger,9
+2024-03,Harbour Bay,Jelas,passenger,3
+2024-03,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2024-03,Sekupang,Jelas,non_passenger,1
+2024-03,Sekupang,Jelas,passenger,6
+2024-03,Sekupang,Tunggal,non_passenger,16
+2024-03,Sekupang,Tunggal,passenger,28
+2024-03,Telaga Punggur,Ambigu,non_passenger,1
+2024-03,Telaga Punggur,Tunggal,non_passenger,120
+2024-03,Telaga Punggur,Tunggal,passenger,259
+2024-04,Batam Centre,Tunggal,non_passenger,58
+2024-04,Batam Centre,Tunggal,passenger,1940
+2024-04,Batu Ampar,Jelas,non_passenger,3
+2024-04,Batu Ampar,Tunggal,non_passenger,264
+2024-04,Batu Ampar,Tunggal,passenger,1143
+2024-04,Harbour Bay,Jelas,non_passenger,14
+2024-04,Sekupang,Jelas,passenger,3
+2024-04,Sekupang,Tunggal,non_passenger,4
+2024-04,Sekupang,Tunggal,passenger,16
+2024-04,Telaga Punggur,Tunggal,non_passenger,95
+2024-04,Telaga Punggur,Tunggal,passenger,389
+2024-05,Batam Centre,Tunggal,non_passenger,44
+2024-05,Batam Centre,Tunggal,passenger,1889
+2024-05,Batu Ampar,Jelas,non_passenger,6
+2024-05,Batu Ampar,Tunggal,non_passenger,347
+2024-05,Batu Ampar,Tunggal,passenger,1195
+2024-05,Harbour Bay,Jelas,non_passenger,8
+2024-05,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2024-05,Sekupang,Jelas,non_passenger,2
+2024-05,Sekupang,Jelas,passenger,3
+2024-05,Sekupang,Tunggal,non_passenger,8
+2024-05,Sekupang,Tunggal,passenger,13
+2024-05,Telaga Punggur,Tunggal,non_passenger,87
+2024-05,Telaga Punggur,Tunggal,passenger,331
+2024-06,Batam Centre,Tunggal,non_passenger,38
+2024-06,Batam Centre,Tunggal,passenger,1981
+2024-06,Batu Ampar,Jelas,non_passenger,7
+2024-06,Batu Ampar,Tunggal,non_passenger,313
+2024-06,Batu Ampar,Tunggal,passenger,1252
+2024-06,Harbour Bay,Jelas,non_passenger,8
+2024-06,Harbour Bay,Jelas,passenger,6
+2024-06,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2024-06,Sekupang,Jelas,passenger,2
+2024-06,Sekupang,Tunggal,non_passenger,19
+2024-06,Sekupang,Tunggal,passenger,18
+2024-06,Telaga Punggur,Ambigu,non_passenger,4
+2024-06,Telaga Punggur,Tunggal,non_passenger,115
+2024-06,Telaga Punggur,Tunggal,passenger,385
+2024-07,Batam Centre,Tunggal,non_passenger,41
+2024-07,Batam Centre,Tunggal,passenger,2026
+2024-07,Batu Ampar,Jelas,non_passenger,9
+2024-07,Batu Ampar,Tunggal,non_passenger,363
+2024-07,Batu Ampar,Tunggal,passenger,1260
+2024-07,Harbour Bay,Jelas,non_passenger,10
+2024-07,Harbour Bay,Jelas,passenger,2
+2024-07,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2024-07,Sekupang,Jelas,passenger,2
+2024-07,Sekupang,Tunggal,non_passenger,10
+2024-07,Sekupang,Tunggal,passenger,28
+2024-07,Telaga Punggur,Ambigu,non_passenger,1
+2024-07,Telaga Punggur,Tunggal,non_passenger,102
+2024-07,Telaga Punggur,Tunggal,passenger,478
+2024-08,Batam Centre,Tunggal,non_passenger,64
+2024-08,Batam Centre,Tunggal,passenger,2166
+2024-08,Batu Ampar,Jelas,non_passenger,9
+2024-08,Batu Ampar,Tunggal,non_passenger,353
+2024-08,Batu Ampar,Tunggal,passenger,1252
+2024-08,Harbour Bay,Jelas,non_passenger,13
+2024-08,Harbour Bay,Jelas,passenger,3
+2024-08,Sekupang,Jelas,non_passenger,3
+2024-08,Sekupang,Jelas,passenger,2
+2024-08,Sekupang,Tunggal,non_passenger,15
+2024-08,Sekupang,Tunggal,passenger,23
+2024-08,Telaga Punggur,Tunggal,non_passenger,121
+2024-08,Telaga Punggur,Tunggal,passenger,430
+2024-09,Batam Centre,Tunggal,non_passenger,42
+2024-09,Batam Centre,Tunggal,passenger,1986
+2024-09,Batu Ampar,Jelas,non_passenger,8
+2024-09,Batu Ampar,Jelas,passenger,1
+2024-09,Batu Ampar,Tunggal,non_passenger,347
+2024-09,Batu Ampar,Tunggal,passenger,1107
+2024-09,Harbour Bay,Jelas,non_passenger,9
+2024-09,Harbour Bay,Jelas,passenger,1
+2024-09,Kabil (Citranusa) Port,Tunggal,non_passenger,3
+2024-09,Sekupang,Jelas,non_passenger,2
+2024-09,Sekupang,Jelas,passenger,4
+2024-09,Sekupang,Tunggal,non_passenger,12
+2024-09,Sekupang,Tunggal,passenger,11
+2024-09,Telaga Punggur,Tunggal,non_passenger,111
+2024-09,Telaga Punggur,Tunggal,passenger,408
+2024-10,Batam Centre,Tunggal,non_passenger,45
+2024-10,Batam Centre,Tunggal,passenger,1994
+2024-10,Batu Ampar,Jelas,non_passenger,9
+2024-10,Batu Ampar,Tunggal,non_passenger,377
+2024-10,Batu Ampar,Tunggal,passenger,1115
+2024-10,Harbour Bay,Jelas,non_passenger,13
+2024-10,Harbour Bay,Jelas,passenger,6
+2024-10,Sekupang,Jelas,non_passenger,1
+2024-10,Sekupang,Jelas,passenger,6
+2024-10,Sekupang,Tunggal,non_passenger,13
+2024-10,Sekupang,Tunggal,passenger,22
+2024-10,Telaga Punggur,Ambigu,non_passenger,1
+2024-10,Telaga Punggur,Tunggal,non_passenger,120
+2024-10,Telaga Punggur,Tunggal,passenger,392
+2024-11,Batam Centre,Tunggal,non_passenger,30
+2024-11,Batam Centre,Tunggal,passenger,2138
+2024-11,Batu Ampar,Jelas,non_passenger,9
+2024-11,Batu Ampar,Tunggal,non_passenger,350
+2024-11,Batu Ampar,Tunggal,passenger,1119
+2024-11,Harbour Bay,Jelas,non_passenger,14
+2024-11,Harbour Bay,Jelas,passenger,3
+2024-11,Sekupang,Jelas,non_passenger,3
+2024-11,Sekupang,Jelas,passenger,4
+2024-11,Sekupang,Tunggal,non_passenger,19
+2024-11,Sekupang,Tunggal,passenger,20
+2024-11,Telaga Punggur,Ambigu,non_passenger,2
+2024-11,Telaga Punggur,Ambigu,passenger,1
+2024-11,Telaga Punggur,Tunggal,non_passenger,116
+2024-11,Telaga Punggur,Tunggal,passenger,419
+2024-12,Batam Centre,Tunggal,non_passenger,47
+2024-12,Batam Centre,Tunggal,passenger,2121
+2024-12,Batu Ampar,Jelas,non_passenger,8
+2024-12,Batu Ampar,Tunggal,non_passenger,360
+2024-12,Batu Ampar,Tunggal,passenger,1168
+2024-12,Harbour Bay,Jelas,non_passenger,11
+2024-12,Harbour Bay,Jelas,passenger,5
+2024-12,Sekupang,Jelas,non_passenger,4
+2024-12,Sekupang,Jelas,passenger,5
+2024-12,Sekupang,Tunggal,non_passenger,14
+2024-12,Sekupang,Tunggal,passenger,19
+2024-12,Telaga Punggur,Ambigu,non_passenger,1
+2024-12,Telaga Punggur,Tunggal,non_passenger,124
+2024-12,Telaga Punggur,Tunggal,passenger,482
+2025-01,Batam Centre,Tunggal,non_passenger,50
+2025-01,Batam Centre,Tunggal,passenger,2097
+2025-01,Batu Ampar,Jelas,non_passenger,5
+2025-01,Batu Ampar,Tunggal,non_passenger,359
+2025-01,Batu Ampar,Tunggal,passenger,1081
+2025-01,Harbour Bay,Jelas,non_passenger,13
+2025-01,Harbour Bay,Jelas,passenger,1
+2025-01,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2025-01,Sekupang,Jelas,passenger,4
+2025-01,Sekupang,Tunggal,non_passenger,15
+2025-01,Sekupang,Tunggal,passenger,20
+2025-01,Telaga Punggur,Ambigu,non_passenger,2
+2025-01,Telaga Punggur,Tunggal,non_passenger,115
+2025-01,Telaga Punggur,Tunggal,passenger,456
+2025-02,Batam Centre,Tunggal,non_passenger,23
+2025-02,Batam Centre,Tunggal,passenger,1970
+2025-02,Batu Ampar,Jelas,non_passenger,5
+2025-02,Batu Ampar,Tunggal,non_passenger,392
+2025-02,Batu Ampar,Tunggal,passenger,933
+2025-02,Harbour Bay,Jelas,non_passenger,16
+2025-02,Harbour Bay,Jelas,passenger,1
+2025-02,Sekupang,Jelas,passenger,1
+2025-02,Sekupang,Tunggal,non_passenger,12
+2025-02,Sekupang,Tunggal,passenger,13
+2025-02,Telaga Punggur,Ambigu,non_passenger,1
+2025-02,Telaga Punggur,Tunggal,non_passenger,84
+2025-02,Telaga Punggur,Tunggal,passenger,371
+2025-03,Batam Centre,Tunggal,non_passenger,85
+2025-03,Batam Centre,Tunggal,passenger,2034
+2025-03,Batu Ampar,Jelas,non_passenger,7
+2025-03,Batu Ampar,Tunggal,non_passenger,381
+2025-03,Batu Ampar,Tunggal,passenger,1050
+2025-03,Harbour Bay,Jelas,non_passenger,4
+2025-03,Harbour Bay,Jelas,passenger,5
+2025-03,Sekupang,Jelas,non_passenger,2
+2025-03,Sekupang,Tunggal,non_passenger,11
+2025-03,Sekupang,Tunggal,passenger,30
+2025-03,Telaga Punggur,Ambigu,non_passenger,1
+2025-03,Telaga Punggur,Tunggal,non_passenger,103
+2025-03,Telaga Punggur,Tunggal,passenger,409
+2025-04,Batam Centre,Tunggal,non_passenger,40
+2025-04,Batam Centre,Tunggal,passenger,2096
+2025-04,Batu Ampar,Jelas,non_passenger,10
+2025-04,Batu Ampar,Tunggal,non_passenger,314
+2025-04,Batu Ampar,Tunggal,passenger,1158
+2025-04,Harbour Bay,Jelas,non_passenger,7
+2025-04,Harbour Bay,Jelas,passenger,2
+2025-04,Sekupang,Jelas,non_passenger,5
+2025-04,Sekupang,Jelas,passenger,3
+2025-04,Sekupang,Tunggal,non_passenger,10
+2025-04,Sekupang,Tunggal,passenger,25
+2025-04,Telaga Punggur,Tunggal,non_passenger,77
+2025-04,Telaga Punggur,Tunggal,passenger,447
+2025-05,Batam Centre,Tunggal,non_passenger,37
+2025-05,Batam Centre,Tunggal,passenger,2137
+2025-05,Batu Ampar,Jelas,non_passenger,3
+2025-05,Batu Ampar,Tunggal,non_passenger,381
+2025-05,Batu Ampar,Tunggal,passenger,1255
+2025-05,Harbour Bay,Jelas,non_passenger,6
+2025-05,Harbour Bay,Jelas,passenger,2
+2025-05,Sekupang,Jelas,non_passenger,3
+2025-05,Sekupang,Jelas,passenger,1
+2025-05,Sekupang,Tunggal,non_passenger,5
+2025-05,Sekupang,Tunggal,passenger,15
+2025-05,Telaga Punggur,Tunggal,non_passenger,86
+2025-05,Telaga Punggur,Tunggal,passenger,429
+2025-06,Batam Centre,Tunggal,non_passenger,70
+2025-06,Batam Centre,Tunggal,passenger,2175
+2025-06,Batu Ampar,Jelas,non_passenger,6
+2025-06,Batu Ampar,Tunggal,non_passenger,326
+2025-06,Batu Ampar,Tunggal,passenger,1308
+2025-06,Harbour Bay,Jelas,non_passenger,6
+2025-06,Harbour Bay,Jelas,passenger,3
+2025-06,Sekupang,Jelas,passenger,3
+2025-06,Sekupang,Tunggal,non_passenger,8
+2025-06,Sekupang,Tunggal,passenger,26
+2025-06,Telaga Punggur,Ambigu,non_passenger,2
+2025-06,Telaga Punggur,Tunggal,non_passenger,83
+2025-06,Telaga Punggur,Tunggal,passenger,458
+2025-07,Batam Centre,Tunggal,non_passenger,80
+2025-07,Batam Centre,Tunggal,passenger,2165
+2025-07,Batu Ampar,Jelas,non_passenger,6
+2025-07,Batu Ampar,Tunggal,non_passenger,344
+2025-07,Batu Ampar,Tunggal,passenger,1321
+2025-07,Harbour Bay,Jelas,non_passenger,10
+2025-07,Harbour Bay,Jelas,passenger,2
+2025-07,Sekupang,Jelas,non_passenger,2
+2025-07,Sekupang,Jelas,passenger,3
+2025-07,Sekupang,Tunggal,non_passenger,9
+2025-07,Sekupang,Tunggal,passenger,29
+2025-07,Telaga Punggur,Tunggal,non_passenger,94
+2025-07,Telaga Punggur,Tunggal,passenger,451
+2025-08,Batam Centre,Tunggal,non_passenger,87
+2025-08,Batam Centre,Tunggal,passenger,2213
+2025-08,Batu Ampar,Jelas,non_passenger,19
+2025-08,Batu Ampar,Tunggal,non_passenger,336
+2025-08,Batu Ampar,Tunggal,passenger,1351
+2025-08,Harbour Bay,Jelas,non_passenger,18
+2025-08,Harbour Bay,Jelas,passenger,1
+2025-08,Sekupang,Jelas,non_passenger,7
+2025-08,Sekupang,Tunggal,non_passenger,21
+2025-08,Sekupang,Tunggal,passenger,18
+2025-08,Telaga Punggur,Tunggal,non_passenger,99
+2025-08,Telaga Punggur,Tunggal,passenger,378
+2025-09,Batam Centre,Tunggal,non_passenger,64
+2025-09,Batam Centre,Tunggal,passenger,2116
+2025-09,Batu Ampar,Jelas,non_passenger,7
+2025-09,Batu Ampar,Tunggal,non_passenger,326
+2025-09,Batu Ampar,Tunggal,passenger,1258
+2025-09,Harbour Bay,Jelas,non_passenger,13
+2025-09,Harbour Bay,Jelas,passenger,1
+2025-09,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2025-09,Sekupang,Jelas,non_passenger,9
+2025-09,Sekupang,Jelas,passenger,1
+2025-09,Sekupang,Tunggal,non_passenger,14
+2025-09,Sekupang,Tunggal,passenger,11
+2025-09,Telaga Punggur,Ambigu,non_passenger,1
+2025-09,Telaga Punggur,Tunggal,non_passenger,96
+2025-09,Telaga Punggur,Tunggal,passenger,384
+2025-10,Batam Centre,Tunggal,non_passenger,42
+2025-10,Batam Centre,Tunggal,passenger,2222
+2025-10,Batu Ampar,Jelas,non_passenger,13
+2025-10,Batu Ampar,Tunggal,non_passenger,321
+2025-10,Batu Ampar,Tunggal,passenger,1314
+2025-10,Harbour Bay,Jelas,non_passenger,16
+2025-10,Harbour Bay,Jelas,passenger,1
+2025-10,Sekupang,Jelas,non_passenger,2
+2025-10,Sekupang,Jelas,passenger,1
+2025-10,Sekupang,Tunggal,non_passenger,13
+2025-10,Sekupang,Tunggal,passenger,9
+2025-10,Telaga Punggur,Ambigu,non_passenger,4
+2025-10,Telaga Punggur,Tunggal,non_passenger,107
+2025-10,Telaga Punggur,Tunggal,passenger,383
+2025-11,Batam Centre,Tunggal,non_passenger,37
+2025-11,Batam Centre,Tunggal,passenger,2215
+2025-11,Batu Ampar,Jelas,non_passenger,4
+2025-11,Batu Ampar,Tunggal,non_passenger,314
+2025-11,Batu Ampar,Tunggal,passenger,1158
+2025-11,Harbour Bay,Jelas,non_passenger,7
+2025-11,Harbour Bay,Jelas,passenger,1
+2025-11,Sekupang,Jelas,non_passenger,1
+2025-11,Sekupang,Tunggal,non_passenger,13
+2025-11,Sekupang,Tunggal,passenger,8
+2025-11,Telaga Punggur,Ambigu,non_passenger,1
+2025-11,Telaga Punggur,Tunggal,non_passenger,100
+2025-11,Telaga Punggur,Tunggal,passenger,429
+2025-12,Batam Centre,Tunggal,non_passenger,54
+2025-12,Batam Centre,Tunggal,passenger,2390
+2025-12,Batu Ampar,Jelas,non_passenger,11
+2025-12,Batu Ampar,Tunggal,non_passenger,363
+2025-12,Batu Ampar,Tunggal,passenger,1142
+2025-12,Harbour Bay,Jelas,non_passenger,19
+2025-12,Harbour Bay,Jelas,passenger,2
+2025-12,Sekupang,Jelas,non_passenger,1
+2025-12,Sekupang,Jelas,passenger,1
+2025-12,Sekupang,Tunggal,non_passenger,24
+2025-12,Sekupang,Tunggal,passenger,19
+2025-12,Telaga Punggur,Tunggal,non_passenger,120
+2025-12,Telaga Punggur,Tunggal,passenger,502
+2026-01,Batam Centre,Tunggal,non_passenger,82
+2026-01,Batam Centre,Tunggal,passenger,2336
+2026-01,Batu Ampar,Jelas,non_passenger,8
+2026-01,Batu Ampar,Tunggal,non_passenger,296
+2026-01,Batu Ampar,Tunggal,passenger,1067
+2026-01,Harbour Bay,Jelas,non_passenger,8
+2026-01,Harbour Bay,Jelas,passenger,1
+2026-01,Sekupang,Jelas,non_passenger,2
+2026-01,Sekupang,Jelas,passenger,1
+2026-01,Sekupang,Tunggal,non_passenger,11
+2026-01,Sekupang,Tunggal,passenger,21
+2026-01,Telaga Punggur,Tunggal,non_passenger,109
+2026-01,Telaga Punggur,Tunggal,passenger,464
+2026-02,Batam Centre,Tunggal,non_passenger,73
+2026-02,Batam Centre,Tunggal,passenger,2070
+2026-02,Batu Ampar,Jelas,non_passenger,7
+2026-02,Batu Ampar,Tunggal,non_passenger,369
+2026-02,Batu Ampar,Tunggal,passenger,887
+2026-02,Harbour Bay,Jelas,non_passenger,9
+2026-02,Sekupang,Jelas,non_passenger,2
+2026-02,Sekupang,Jelas,passenger,1
+2026-02,Sekupang,Tunggal,non_passenger,9
+2026-02,Sekupang,Tunggal,passenger,10
+2026-02,Telaga Punggur,Ambigu,non_passenger,1
+2026-02,Telaga Punggur,Tunggal,non_passenger,83
+2026-02,Telaga Punggur,Tunggal,passenger,420
+2026-03,Batam Centre,Tunggal,non_passenger,66
+2026-03,Batam Centre,Tunggal,passenger,2150
+2026-03,Batu Ampar,Jelas,non_passenger,6
+2026-03,Batu Ampar,Tunggal,non_passenger,386
+2026-03,Batu Ampar,Tunggal,passenger,924
+2026-03,Harbour Bay,Jelas,non_passenger,8
+2026-03,Sekupang,Jelas,passenger,2
+2026-03,Sekupang,Tunggal,non_passenger,7
+2026-03,Sekupang,Tunggal,passenger,16
+2026-03,Telaga Punggur,Tunggal,non_passenger,86
+2026-03,Telaga Punggur,Tunggal,passenger,498
+2026-04,Batam Centre,Tunggal,non_passenger,36
+2026-04,Batam Centre,Tunggal,passenger,1811
+2026-04,Batu Ampar,Jelas,non_passenger,4
+2026-04,Batu Ampar,Tunggal,non_passenger,372
+2026-04,Batu Ampar,Tunggal,passenger,808
+2026-04,Harbour Bay,Jelas,non_passenger,10
+2026-04,Harbour Bay,Jelas,passenger,7
+2026-04,Sekupang,Jelas,non_passenger,1
+2026-04,Sekupang,Jelas,passenger,1
+2026-04,Sekupang,Tunggal,non_passenger,10
+2026-04,Sekupang,Tunggal,passenger,12
+2026-04,Telaga Punggur,Ambigu,non_passenger,3
+2026-04,Telaga Punggur,Tunggal,non_passenger,107
+2026-04,Telaga Punggur,Tunggal,passenger,358
+2026-05,Batam Centre,Tunggal,non_passenger,51
+2026-05,Batam Centre,Tunggal,passenger,2199
+2026-05,Batu Ampar,Jelas,non_passenger,7
+2026-05,Batu Ampar,Jelas,passenger,2
+2026-05,Batu Ampar,Tunggal,non_passenger,372
+2026-05,Batu Ampar,Tunggal,passenger,901
+2026-05,Harbour Bay,Jelas,non_passenger,3
+2026-05,Harbour Bay,Jelas,passenger,3
+2026-05,Sekupang,Jelas,non_passenger,1
+2026-05,Sekupang,Jelas,passenger,1
+2026-05,Sekupang,Tunggal,non_passenger,14
+2026-05,Sekupang,Tunggal,passenger,15
+2026-05,Telaga Punggur,Ambigu,non_passenger,2
+2026-05,Telaga Punggur,Tunggal,non_passenger,85
+2026-05,Telaga Punggur,Tunggal,passenger,453
+2026-06,Batam Centre,Tunggal,non_passenger,76
+2026-06,Batam Centre,Tunggal,passenger,2097
+2026-06,Batu Ampar,Jelas,non_passenger,5
+2026-06,Batu Ampar,Tunggal,non_passenger,388
+2026-06,Batu Ampar,Tunggal,passenger,837
+2026-06,Harbour Bay,Jelas,non_passenger,6
+2026-06,Harbour Bay,Jelas,passenger,2
+2026-06,Sekupang,Jelas,passenger,4
+2026-06,Sekupang,Tunggal,non_passenger,19
+2026-06,Sekupang,Tunggal,passenger,30
+2026-06,Telaga Punggur,Ambigu,non_passenger,1
+2026-06,Telaga Punggur,Tunggal,non_passenger,101
+2026-06,Telaga Punggur,Tunggal,passenger,432
+2026-07,Batam Centre,Tunggal,non_passenger,143
+2026-07,Batam Centre,Tunggal,passenger,1917
+2026-07,Batu Ampar,Jelas,non_passenger,3
+2026-07,Batu Ampar,Tunggal,non_passenger,406
+2026-07,Batu Ampar,Tunggal,passenger,810
+2026-07,Harbour Bay,Jelas,non_passenger,8
+2026-07,Kabil (Citranusa) Port,Tunggal,non_passenger,1
+2026-07,Sekupang,Jelas,non_passenger,1
+2026-07,Sekupang,Jelas,passenger,1
+2026-07,Sekupang,Tunggal,non_passenger,16
+2026-07,Sekupang,Tunggal,passenger,24
+2026-07,Telaga Punggur,Tunggal,non_passenger,121
+2026-07,Telaga Punggur,Tunggal,passenger,448

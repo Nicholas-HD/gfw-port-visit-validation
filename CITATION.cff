@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived data, please cite the article below."
+title: "Code and derived data for: External Validation and Cleaning-Rule Sensitivity of Global Fishing Watch Port Visit Events in the Singapore Strait"
+type: software
+authors:
+  - given-names: Nicholas
+    family-names: Susanto
+    affiliation: "Universitas Tarumanagara"
+  - given-names: Dedi
+    family-names: Trisnawarman
+    affiliation: "Universitas Tarumanagara"
+  - given-names: Hugeng
+    family-names: Hugeng
+    affiliation: "Universitas Tarumanagara"
+repository-code: "https://github.com/Nicholas-HD/gfw-port-visit-validation"
+license: MIT
+keywords:
+  - Automatic Identification System
+  - Global Fishing Watch
+  - port calls
+  - data quality
+  - sensitivity analysis
+  - Singapore Strait
+preferred-citation:
+  type: article
+  title: "External Validation and Cleaning-Rule Sensitivity of Global Fishing Watch Port Visit Events in the Singapore Strait"
+  authors:
+    - given-names: Nicholas
+      family-names: Susanto
+      affiliation: "Universitas Tarumanagara"
+    - given-names: Dedi
+      family-names: Trisnawarman
+      affiliation: "Universitas Tarumanagara"
+    - given-names: Hugeng
+      family-names: Hugeng
+      affiliation: "Universitas Tarumanagara"
+  journal: "International Journal of Advanced Computer Science and Applications"
+  year: 2026
+  status: in-press

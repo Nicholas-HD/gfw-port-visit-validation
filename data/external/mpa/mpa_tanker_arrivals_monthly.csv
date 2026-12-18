@@ -1,0 +1,205 @@
+month,category,number_of_tankers,gross_tonnage,preliminary
+2021-01,Chemical Tankers,403,5576.85,False
+2021-01,LNG & LPG Tankers,223,14742.26,False
+2021-01,Oil Tankers,1690,75370.04,False
+2021-02,Chemical Tankers,383,5125.61,False
+2021-02,LNG & LPG Tankers,207,12299.99,False
+2021-02,Oil Tankers,1520,68745.61,False
+2021-03,Chemical Tankers,396,5577.99,False
+2021-03,LNG & LPG Tankers,207,11618.49,False
+2021-03,Oil Tankers,1600,71681.21,False
+2021-04,Chemical Tankers,361,4733.78,False
+2021-04,LNG & LPG Tankers,181,9365.04,False
+2021-04,Oil Tankers,1537,72783.13,False
+2021-05,Chemical Tankers,380,4952.07,False
+2021-05,LNG & LPG Tankers,197,10846.88,False
+2021-05,Oil Tankers,1502,70052.32,False
+2021-06,Chemical Tankers,362,5028.42,False
+2021-06,LNG & LPG Tankers,187,10508.31,False
+2021-06,Oil Tankers,1429,65846.88,False
+2021-07,Chemical Tankers,379,5123.37,False
+2021-07,LNG & LPG Tankers,183,11061.24,False
+2021-07,Oil Tankers,1413,65952.0,False
+2021-08,Chemical Tankers,341,4716.0,False
+2021-08,LNG & LPG Tankers,187,9376.0,False
+2021-08,Oil Tankers,1330,65291.0,False
+2021-09,Chemical Tankers,354,4972.83,False
+2021-09,LNG & LPG Tankers,173,11018.87,False
+2021-09,Oil Tankers,1338,65768.36,False
+2021-10,Chemical Tankers,337,4901.22,False
+2021-10,LNG & LPG Tankers,200,12560.45,False
+2021-10,Oil Tankers,1371,64906.84,False
+2021-11,Chemical Tankers,374,5735.0,False
+2021-11,LNG & LPG Tankers,183,10662.0,False
+2021-11,Oil Tankers,1406,70342.0,False
+2021-12,Chemical Tankers,365,5118.7,False
+2021-12,LNG & LPG Tankers,210,13129.48,False
+2021-12,Oil Tankers,1433,69051.97,False
+2022-01,Chemical Tankers,360,4989.32,False
+2022-01,LNG & LPG Tankers,218,14003.49,False
+2022-01,Oil Tankers,1436,71598.47,False
+2022-02,Chemical Tankers,341,4942.27,False
+2022-02,LNG & LPG Tankers,183,10951.13,False
+2022-02,Oil Tankers,1273,60390.97,False
+2022-03,Chemical Tankers,354,4836.97,False
+2022-03,LNG & LPG Tankers,226,14199.37,False
+2022-03,Oil Tankers,1319,63386.84,False
+2022-04,Chemical Tankers,363,5238.98,False
+2022-04,LNG & LPG Tankers,230,12756.26,False
+2022-04,Oil Tankers,1391,65213.48,False
+2022-05,Chemical Tankers,375,5134.81,False
+2022-05,LNG & LPG Tankers,224,12212.41,False
+2022-05,Oil Tankers,1442,67086.2,False
+2022-06,Chemical Tankers,380,5027.23,False
+2022-06,LNG & LPG Tankers,212,12359.27,False
+2022-06,Oil Tankers,1387,66192.69,False
+2022-07,Chemical Tankers,372,4898.65,False
+2022-07,LNG & LPG Tankers,207,12779.02,False
+2022-07,Oil Tankers,1451,71132.87,False
+2022-08,Chemical Tankers,367,5281.0,False
+2022-08,LNG & LPG Tankers,211,12869.86,False
+2022-08,Oil Tankers,1492,70780.42,False
+2022-09,Chemical Tankers,332,4558.44,False
+2022-09,LNG & LPG Tankers,212,12508.32,False
+2022-09,Oil Tankers,1470,67401.0,False
+2022-10,Chemical Tankers,372,5309.71,False
+2022-10,LNG & LPG Tankers,188,11523.64,False
+2022-10,Oil Tankers,1561,71403.22,False
+2022-11,Chemical Tankers,355,4913.1,False
+2022-11,LNG & LPG Tankers,199,12308.45,False
+2022-11,Oil Tankers,1530,72337.78,False
+2022-12,Chemical Tankers,369,5053.07,False
+2022-12,LNG & LPG Tankers,191,10826.35,False
+2022-12,Oil Tankers,1536,70234.0,False
+2023-01,Chemical Tankers,397,5756.01,False
+2023-01,LNG & LPG Tankers,195,11624.68,False
+2023-01,Oil Tankers,1600,72768.35,False
+2023-02,Chemical Tankers,364,5246.47,False
+2023-02,LNG & LPG Tankers,191,10883.25,False
+2023-02,Oil Tankers,1413,62809.38,False
+2023-03,Chemical Tankers,391,5752.8,False
+2023-03,LNG & LPG Tankers,179,11034.99,False
+2023-03,Oil Tankers,1598,72695.84,False
+2023-04,Chemical Tankers,371,5276.86,False
+2023-04,LNG & LPG Tankers,217,11998.45,False
+2023-04,Oil Tankers,1561,70092.01,False
+2023-05,Chemical Tankers,394,5656.55,False
+2023-05,LNG & LPG Tankers,206,11272.26,False
+2023-05,Oil Tankers,1525,70190.09,False
+2023-06,Chemical Tankers,394,5618.07,False
+2023-06,LNG & LPG Tankers,201,11008.75,False
+2023-06,Oil Tankers,1417,65412.3,False
+2023-07,Chemical Tankers,367,5016.62,False
+2023-07,LNG & LPG Tankers,192,10900.09,False
+2023-07,Oil Tankers,1461,64455.63,False
+2023-08,Chemical Tankers,410,5909.79,False
+2023-08,LNG & LPG Tankers,220,13526.67,False
+2023-08,Oil Tankers,1373,62733.43,False
+2023-09,Chemical Tankers,368,5382.81,False
+2023-09,LNG & LPG Tankers,193,12044.02,False
+2023-09,Oil Tankers,1383,63322.49,False
+2023-10,Chemical Tankers,372,5265.95,False
+2023-10,LNG & LPG Tankers,216,13469.09,False
+2023-10,Oil Tankers,1483,68209.97,False
+2023-11,Chemical Tankers,357,5165.32,False
+2023-11,LNG & LPG Tankers,187,12187.94,False
+2023-11,Oil Tankers,1502,69262.97,False
+2023-12,Chemical Tankers,372,5248.05,False
+2023-12,LNG & LPG Tankers,231,14102.1,False
+2023-12,Oil Tankers,1462,63307.41,False
+2024-01,Chemical Tankers,396,5678.92,False
+2024-01,LNG & LPG Tankers,225,14147.06,False
+2024-01,Oil Tankers,1602,69321.23,False
+2024-02,Chemical Tankers,360,5201.36,False
+2024-02,LNG & LPG Tankers,229,13542.84,False
+2024-02,Oil Tankers,1508,62028.06,False
+2024-03,Chemical Tankers,360,5017.45,False
+2024-03,LNG & LPG Tankers,236,12750.64,False
+2024-03,Oil Tankers,1476,71103.62,False
+2024-04,Chemical Tankers,360,4948.59,False
+2024-04,LNG & LPG Tankers,236,14219.4,False
+2024-04,Oil Tankers,1476,62164.42,False
+2024-05,Chemical Tankers,358,4686.2,False
+2024-05,LNG & LPG Tankers,213,12941.0,False
+2024-05,Oil Tankers,1692,72277.72,False
+2024-06,Chemical Tankers,375,5169.24,False
+2024-06,LNG & LPG Tankers,217,11521.6,False
+2024-06,Oil Tankers,1497,63049.27,False
+2024-07,Chemical Tankers,334,4743.74,False
+2024-07,LNG & LPG Tankers,215,14891.33,False
+2024-07,Oil Tankers,1615,64587.97,False
+2024-08,Chemical Tankers,425,5605.58,False
+2024-08,LNG & LPG Tankers,209,12382.03,False
+2024-08,Oil Tankers,1555,65203.28,False
+2024-09,Chemical Tankers,386,5534.96,False
+2024-09,LNG & LPG Tankers,196,11389.08,False
+2024-09,Oil Tankers,1496,64165.74,False
+2024-10,Chemical Tankers,367,5779.06,False
+2024-10,LNG & LPG Tankers,209,13717.05,False
+2024-10,Oil Tankers,1571,65608.53,False
+2024-11,Chemical Tankers,347,5251.45,False
+2024-11,LNG & LPG Tankers,194,11719.68,False
+2024-11,Oil Tankers,1610,65596.0,False
+2024-12,Chemical Tankers,368,5838.85,False
+2024-12,LNG & LPG Tankers,188,11463.56,False
+2024-12,Oil Tankers,1576,66078.29,False
+2025-01,Chemical Tankers,371,5524.22,False
+2025-01,LNG & LPG Tankers,214,12231.31,False
+2025-01,Oil Tankers,1587,64822.04,False
+2025-02,Chemical Tankers,348,5190.85,False
+2025-02,LNG & LPG Tankers,175,10277.71,False
+2025-02,Oil Tankers,1377,53350.99,False
+2025-03,Chemical Tankers,371,5330.63,False
+2025-03,LNG & LPG Tankers,203,11856.35,False
+2025-03,Oil Tankers,1504,62896.14,False
+2025-04,Chemical Tankers,361,5072.48,False
+2025-04,LNG & LPG Tankers,212,12193.03,False
+2025-04,Oil Tankers,1483,59760.09,False
+2025-05,Chemical Tankers,376,5625.6,False
+2025-05,LNG & LPG Tankers,219,13173.82,False
+2025-05,Oil Tankers,1586,62975.19,False
+2025-06,Chemical Tankers,358,5091.19,False
+2025-06,LNG & LPG Tankers,210,12572.77,False
+2025-06,Oil Tankers,1590,62677.89,False
+2025-07,Chemical Tankers,366,5230.75,False
+2025-07,LNG & LPG Tankers,211,12850.8,False
+2025-07,Oil Tankers,1682,67031.63,False
+2025-08,Chemical Tankers,363,5437.22,False
+2025-08,LNG & LPG Tankers,217,13735.55,False
+2025-08,Oil Tankers,1689,66079.56,False
+2025-09,Chemical Tankers,393,5467.78,False
+2025-09,LNG & LPG Tankers,196,12717.23,False
+2025-09,Oil Tankers,1554,58459.88,False
+2025-10,Chemical Tankers,361,5207.8,False
+2025-10,LNG & LPG Tankers,183,10152.89,False
+2025-10,Oil Tankers,1715,66237.51,False
+2025-11,Chemical Tankers,380,5556.06,False
+2025-11,LNG & LPG Tankers,194,11527.27,False
+2025-11,Oil Tankers,1597,63819.34,False
+2025-12,Chemical Tankers,406,6250.64,False
+2025-12,LNG & LPG Tankers,224,14467.44,False
+2025-12,Oil Tankers,1618,65711.86,False
+2026-01,Chemical Tankers,396,5480.65,False
+2026-01,LNG & LPG Tankers,198,11558.31,False
+2026-01,Oil Tankers,1688,66143.75,False
+2026-02,Chemical Tankers,418,6328.89,False
+2026-02,LNG & LPG Tankers,163,8827.75,False
+2026-02,Oil Tankers,1503,57008.97,False
+2026-03,Chemical Tankers,431,6149.94,False
+2026-03,LNG & LPG Tankers,220,11807.54,False
+2026-03,Oil Tankers,1651,67334.4,False
+2026-04,Chemical Tankers,447,6475.62,False
+2026-04,LNG & LPG Tankers,206,12676.57,False
+2026-04,Oil Tankers,1432,54246.09,False
+2026-05,Chemical Tankers,457,6364.3,False
+2026-05,LNG & LPG Tankers,217,14104.76,False
+2026-05,Oil Tankers,1658,61811.86,False
+2026-06,Chemical Tankers,463,6238.64,False
+2026-06,LNG & LPG Tankers,197,13120.5,False
+2026-06,Oil Tankers,1591,59740.2,False
+2026-07,Chemical Tankers,468,6382.84,False
+2026-07,LNG & LPG Tankers,231,15029.37,False
+2026-07,Oil Tankers,1568,62612.22,False
+2026-08,Chemical Tankers,458,6347.36,True
+2026-08,LNG & LPG Tankers,203,12310.93,True
+2026-08,Oil Tankers,1542,63532.56,True

@@ -1,0 +1,5 @@
+rule,filter,removed_marginal,pct_marginal,removed_sequential,pct_sequential
+Confidence ≥ 3,confidence,14756,2.102413586755193,14756,2.102413586755193
+Duration ≤ 720 h,duration,44234,6.302396489328356,36885,5.255321574103098
+Dock scope: all visits kept,dock_scope,0,0.0,0,0.0
+Same-MMSI overlaps removed,overlap,25582,3.6448864445900893,281,0.04003647451058616

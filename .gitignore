@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Files you download yourself (not redistributed here; see data/README.md)
+data/external/bpbatam/pdf/*.pdf
+data/external/naturalearth/*.zip
+
+# Intermediate text and images extracted from the BP Batam reports
+data/processed/bpbatam_text/
+data/processed/bpbatam_images/
+
+# GFW downloads (CC BY-NC 4.0, not redistributed), if you keep them inside the repository
+gfw_raw/
+
+# Tables that hold GFW event rows, written by artifact_diagnostics.py and check_gfw_version.py (not redistributed)
+outputs/tables/rq3_visual_check_sample.csv
+outputs/tables/gfw_version_diff_events.csv
+
+# Marker written by the export script of the authors' workspace
+.export_public_repo

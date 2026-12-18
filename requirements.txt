@@ -1,0 +1,22 @@
+# Library versions used to produce outputs/ (recorded 3 November 2026; Python 3.14.3, Windows 10).
+# Install:  python -m pip install -r requirements.txt
+# External tool: pdftotext 4.00 (Poppler/Xpdf) for the text of the BP Batam reports (extract_bpbatam_tables.py, integrity_checks.py).
+
+# analysis
+pandas==2.3.3
+numpy==2.5.1
+scipy==1.18.1
+statsmodels==0.15.0
+
+# figures and map
+matplotlib==3.11.1
+geopandas==1.1.4
+pyogrio==0.13.0
+shapely==2.1.2
+pyproj==3.7.2
+xlsxwriter==3.2.9          # figure data as .xlsx (pandas writer)
+
+# downloads (MPA, GFW), images of the BP Batam tables, draft
+requests==2.34.2
+Pillow==12.3.0
+python-docx==1.2.0

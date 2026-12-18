@@ -1,0 +1,5 @@
+pool,n_configs,selected,selected_desc,train_r,test_r,test_rank,test_best,test_best_desc,test_best_r,spearman_train_test,diff_r,ci_low,ci_high
+all,48.0,C34,"confidence = 4, duration ≤ 168 h, all visits and overlaps removed",0.31668434080147156,0.5888350298511634,2.0,C33,"confidence = 4, duration ≤ 168 h, all visits and overlaps kept",0.5890032289443021,0.6840719735468994,,,
+keep_all,24.0,C34,"confidence = 4, duration ≤ 168 h, all visits and overlaps removed",0.31668434080147156,0.5888350298511634,2.0,C33,"confidence = 4, duration ≤ 168 h, all visits and overlaps kept",0.5890032289443021,0.84,,,
+conf4_vs_baseline_train,,,,,,,,,,,0.17302676730001249,0.11090338892059282,0.26813107551790555
+conf4_vs_baseline_test,,,,,,,,,,,0.188184633225651,0.044119349734405844,0.221766944091502

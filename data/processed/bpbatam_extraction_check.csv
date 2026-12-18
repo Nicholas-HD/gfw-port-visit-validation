@@ -1,0 +1,70 @@
+source_pdf,table,source_kind,check,expected,observed,ok,note
+bpbatam_kinerja_2025_jan-des.pdf,cargo_calls,text,block total,30867,30867,True,total kumulatif juga tertulis di narasi
+bpbatam_kinerja_2025_jan-des.pdf,passenger_calls,text,block total,78307,78307,True,total kumulatif juga tertulis di narasi
+bpbatam_kinerja_2025_jan-sep.pdf,cargo_calls,text,block total,22509,22509,True,total kumulatif juga tertulis di narasi
+bpbatam_kinerja_2025_jan-sep.pdf,passenger_calls,text,block total,60522,60522,True,total kumulatif juga tertulis di narasi
+bpbatam_kinerja_2026_jan-mar.pdf,passenger_calls,text,block total,19635,19635,True,total kumulatif juga tertulis di narasi
+bpbatam_capaian_2026_jan-jun.pdf,cargo_calls,transcribed,sum rows = total row (same_month_last_year),2364,2364,True,
+bpbatam_capaian_2026_jan-jun.pdf,cargo_calls,transcribed,sum rows = total row (cum_last_year),14461,14461,True,
+bpbatam_capaian_2026_jan-jun.pdf,cargo_calls,transcribed,sum rows = total row (previous_month),2600,2600,True,
+bpbatam_capaian_2026_jan-jun.pdf,cargo_calls,transcribed,sum rows = total row (current_month),2758,2758,True,
+bpbatam_capaian_2026_jan-jun.pdf,cargo_calls,transcribed,sum rows = total row (cum_current_year),15541,15541,True,
+bpbatam_capaian_2026_jan-jun.pdf,passenger_calls,transcribed,sum rows = total row (same_month_last_year),6509,6509,True,
+bpbatam_capaian_2026_jan-jun.pdf,passenger_calls,transcribed,sum rows = total row (cum_last_year),38946,38946,True,
+bpbatam_capaian_2026_jan-jun.pdf,passenger_calls,transcribed,sum rows = total row (previous_month),6444,6444,True,
+bpbatam_capaian_2026_jan-jun.pdf,passenger_calls,transcribed,sum rows = total row (current_month),6347,6347,True,
+bpbatam_capaian_2026_jan-jun.pdf,passenger_calls,transcribed,sum rows = total row (cum_current_year),38369,38369,True,
+bpbatam_kinerja_2026_jan-apr.pdf,cargo_calls,transcribed,sum rows = total row (same_month_last_year),2308,2308,True,
+bpbatam_kinerja_2026_jan-apr.pdf,cargo_calls,transcribed,sum rows = total row (cum_last_year),9514,9514,True,
+bpbatam_kinerja_2026_jan-apr.pdf,cargo_calls,transcribed,sum rows = total row (previous_month),2555,2555,True,
+bpbatam_kinerja_2026_jan-apr.pdf,cargo_calls,transcribed,sum rows = total row (current_month),2648,2648,True,
+bpbatam_kinerja_2026_jan-apr.pdf,cargo_calls,transcribed,sum rows = total row (cum_current_year),10183,10183,True,
+bpbatam_kinerja_2026_jan-apr.pdf,passenger_calls,transcribed,sum rows = total row (same_month_last_year),6851,6851,True,
+bpbatam_kinerja_2026_jan-apr.pdf,passenger_calls,transcribed,sum rows = total row (cum_last_year),25783,25783,True,
+bpbatam_kinerja_2026_jan-apr.pdf,passenger_calls,transcribed,sum rows = total row (previous_month),6869,6869,True,
+bpbatam_kinerja_2026_jan-apr.pdf,passenger_calls,transcribed,sum rows = total row (current_month),5943,5943,True,
+bpbatam_kinerja_2026_jan-apr.pdf,passenger_calls,transcribed,sum rows = total row (cum_current_year),25578,25578,True,
+bpbatam_kinerja_2026_jan-feb.pdf,cargo_calls,transcribed,sum rows = total row (same_month_last_year),2405,2405,True,
+bpbatam_kinerja_2026_jan-feb.pdf,cargo_calls,transcribed,sum rows = total row (cum_last_year),4690,4690,True,
+bpbatam_kinerja_2026_jan-feb.pdf,cargo_calls,transcribed,sum rows = total row (previous_month),2602,2602,True,
+bpbatam_kinerja_2026_jan-feb.pdf,cargo_calls,transcribed,sum rows = total row (current_month),2378,2378,True,
+bpbatam_kinerja_2026_jan-feb.pdf,cargo_calls,transcribed,sum rows = total row (cum_current_year),4980,4980,True,
+bpbatam_kinerja_2026_jan-feb.pdf,passenger_calls,transcribed,sum rows = total row (same_month_last_year),6224,6224,True,
+bpbatam_kinerja_2026_jan-feb.pdf,passenger_calls,transcribed,sum rows = total row (cum_last_year),12826,12826,True,
+bpbatam_kinerja_2026_jan-feb.pdf,passenger_calls,transcribed,sum rows = total row (previous_month),6640,6640,True,
+bpbatam_kinerja_2026_jan-feb.pdf,passenger_calls,transcribed,sum rows = total row (current_month),6126,6126,True,
+bpbatam_kinerja_2026_jan-feb.pdf,passenger_calls,transcribed,sum rows = total row (cum_current_year),12766,12766,True,
+bpbatam_kinerja_2026_jan-mar.pdf,cargo_calls,transcribed,sum rows = total row (same_month_last_year),2516,2516,True,
+bpbatam_kinerja_2026_jan-mar.pdf,cargo_calls,transcribed,sum rows = total row (cum_last_year),7206,7206,True,
+bpbatam_kinerja_2026_jan-mar.pdf,cargo_calls,transcribed,sum rows = total row (previous_month),2378,2378,True,
+bpbatam_kinerja_2026_jan-mar.pdf,cargo_calls,transcribed,sum rows = total row (current_month),2555,2555,True,
+bpbatam_kinerja_2026_jan-mar.pdf,cargo_calls,transcribed,sum rows = total row (cum_current_year),7535,7535,True,
+bpbatam_kinerja_2026_jan-mei.pdf,cargo_calls,transcribed,sum rows = total row (same_month_last_year),2583,2583,True,
+bpbatam_kinerja_2026_jan-mei.pdf,cargo_calls,transcribed,sum rows = total row (cum_last_year),12097,12097,True,
+bpbatam_kinerja_2026_jan-mei.pdf,cargo_calls,transcribed,sum rows = total row (previous_month),2648,2648,True,
+bpbatam_kinerja_2026_jan-mei.pdf,cargo_calls,transcribed,sum rows = total row (current_month),2599,2599,True,
+bpbatam_kinerja_2026_jan-mei.pdf,cargo_calls,transcribed,sum rows = total row (cum_current_year),12782,12782,True,
+bpbatam_kinerja_2026_jan-mei.pdf,passenger_calls,transcribed,sum rows = total row (same_month_last_year),6654,6654,True,
+bpbatam_kinerja_2026_jan-mei.pdf,passenger_calls,transcribed,sum rows = total row (cum_last_year),32437,32437,True,
+bpbatam_kinerja_2026_jan-mei.pdf,passenger_calls,transcribed,sum rows = total row (previous_month),5943,5943,True,
+bpbatam_kinerja_2026_jan-mei.pdf,passenger_calls,transcribed,sum rows = total row (current_month),6407,6407,True,
+bpbatam_kinerja_2026_jan-mei.pdf,passenger_calls,transcribed,sum rows = total row (cum_current_year),31985,31985,True,
+bpbatam_kinerja_2026_jan.pdf,cargo_calls,transcribed,sum rows = total row (same_month_last_year),2285,2285,True,
+bpbatam_kinerja_2026_jan.pdf,cargo_calls,transcribed,sum rows = total row (previous_month),2811,2811,True,
+bpbatam_kinerja_2026_jan.pdf,cargo_calls,transcribed,sum rows = total row (current_month),2602,2602,True,
+bpbatam_kinerja_2026_jan.pdf,passenger_calls,transcribed,sum rows = total row (same_month_last_year),6405,6405,True,
+bpbatam_kinerja_2026_jan.pdf,passenger_calls,transcribed,sum rows = total row (previous_month),6497,6715,False,
+bpbatam_kinerja_2026_jan.pdf,passenger_calls,transcribed,sum rows = total row (current_month),6640,6640,True,
+bpbatam_kinerja_2026_jan-mei.pdf; bpbatam_capaian_2026_jan-jun.pdf,cargo_calls,cross-report,batu_ampar_umum 2026-05,347,639,False,"bulan sama, nilai beda antar-laporan (pemisahan Terminal Peti Kemas Batu Ampar)"
+bpbatam_capaian_2026_jan-jun.pdf,cargo_calls,cumulative identity,batu_ampar_umum 2025 bulan 6-6,375,-1172,False,selisih kumulatif != jumlah bulanan (pemisahan Terminal Peti Kemas Batu Ampar)
+bpbatam_kinerja_2026_jan-mei.pdf,cargo_calls,cumulative identity,batu_ampar_umum 2026 bulan 5-5,347,639,False,selisih kumulatif != jumlah bulanan (pemisahan Terminal Peti Kemas Batu Ampar)
+bpbatam_capaian_2026_jan-jun.pdf,cargo_calls,cumulative identity,batu_ampar_umum 2026 bulan 6-6,365,-1146,False,selisih kumulatif != jumlah bulanan (pemisahan Terminal Peti Kemas Batu Ampar)
+bpbatam_kinerja_2026_jan-mei.pdf; bpbatam_capaian_2026_jan-jun.pdf,cargo_calls,cross-report,rempang_galang 2026-05,67,66,False,"bulan sama, nilai beda antar-laporan"
+bpbatam_kinerja_2026_jan-mei.pdf,cargo_calls,cumulative identity,rempang_galang 2026 bulan 5-5,67,66,False,selisih kumulatif != jumlah bulanan
+bpbatam_capaian_2026_jan-jun.pdf,cargo_calls,cumulative identity,rempang_galang 2026 bulan 6-6,127,128,False,selisih kumulatif != jumlah bulanan
+bpbatam_kinerja_2026_jan-feb.pdf,passenger_calls,cumulative identity,nongsa_ferry 2025 bulan 1-2,744,953,False,selisih kumulatif != jumlah bulanan
+bpbatam_kinerja_2026_jan-mar.pdf,passenger_calls,cumulative identity,nongsa_ferry 2025 bulan 3-3,282,-143,False,selisih kumulatif != jumlah bulanan
+bpbatam_kinerja_2026_jan-feb.pdf,passenger_calls,cumulative identity,pelni 2025 bulan 1-2,21,18,False,selisih kumulatif != jumlah bulanan
+bpbatam_kinerja_2026_jan-mar.pdf,passenger_calls,cumulative identity,pelni 2025 bulan 3-3,13,16,False,selisih kumulatif != jumlah bulanan
+bpbatam_kinerja_2026_jan-feb.pdf,passenger_calls,cumulative identity,sekupang_intl 2025 bulan 1-2,968,959,False,selisih kumulatif != jumlah bulanan
+bpbatam_kinerja_2026_jan-mar.pdf,passenger_calls,cumulative identity,sekupang_intl 2025 bulan 3-3,424,433,False,selisih kumulatif != jumlah bulanan
